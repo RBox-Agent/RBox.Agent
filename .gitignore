@@ -1,0 +1,5 @@
+__pycache__/
+scripts/new/
+scripts/existing_urls.txt
+scripts/items.json
+node_modules/
