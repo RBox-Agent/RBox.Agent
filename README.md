@@ -89,3 +89,8 @@ The exact URLs are in `scripts/fetch_feeds.py`. Schneier's feed sometimes return
 ## Requirements for the scripts
 
 Python 3 and `requests`.
+
+
+## License
+
+MIT. Free to use, just credit RickintheBox. See [LICENSE](LICENSE).
