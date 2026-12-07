@@ -1149,7 +1149,7 @@
    "source": "The Hacker News",
    "date": "2026-12-07T21:42:42+05:30",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring",
+   "summary": "Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring",
    "why": "How much can go wrong while you're doing everything you're supposed to?"
   },
   "cyber-138887a2ef": {
@@ -1158,7 +1158,7 @@
    "source": "The Hacker News",
    "date": "2026-12-07T19:14:30+05:30",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change t",
+   "summary": "An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change t",
    "why": "Attackers using AI only have to change one thing to beat a single-stage detection."
   },
   "cyber-96c0b2e9be": {
@@ -1168,7 +1168,7 @@
    "date": "2026-12-07T18:26:26+05:30",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CV",
-   "why": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical..."
+   "why": ""
   },
   "cyber-ec95402e44": {
    "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
@@ -1177,7 +1177,7 @@
    "date": "2026-12-07T17:09:40+05:30",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on",
-   "why": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus..."
+   "why": ""
   },
   "cyber-a4330164b8": {
    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
@@ -1186,7 +1186,7 @@
    "date": "2026-12-07T13:58:10+05:30",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and",
-   "why": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus..."
+   "why": ""
   },
   "cyber-21cec63788": {
    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
@@ -1195,7 +1195,7 @@
    "date": "2026-12-07T11:46:21+05:30",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious Jav",
-   "why": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of..."
+   "why": ""
   },
   "cyber-a8d91b3007": {
    "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
@@ -1204,7 +1204,7 @@
    "date": "2026-12-07T11:12:14+05:30",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817,",
-   "why": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning..."
+   "why": ""
   },
   "cyber-50afcaf81d": {
    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
@@ -1212,7 +1212,7 @@
    "source": "The Hacker News",
    "date": "2026-12-05T23:42:30+05:30",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased",
+   "summary": "government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased",
    "why": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S."
   },
   "cyber-adfec11ac3": {
@@ -1221,8 +1221,8 @@
    "source": "The Hacker News",
    "date": "2026-12-05T22:58:53+05:30",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warne",
-   "why": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement..."
+   "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement , and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warne",
+   "why": ""
   },
   "cyber-2ce1bfce29": {
    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
@@ -1231,7 +1231,7 @@
    "date": "2026-12-05T16:47:01+05:30",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date,",
-   "why": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA)..."
+   "why": ""
   },
   "cyber-1e1c5e767d": {
    "title": "UN Refugee Agency says 660,000 impacted by data breach",
@@ -1240,7 +1240,7 @@
    "date": "2026-12-07T16:22:00+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other personal details and, for some people, information about their health and the care they received.”",
-   "why": "A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other..."
+   "why": ""
   },
   "cyber-784b618051": {
    "title": "Greece takes tax portal offline amid investigation into cyberattack",
@@ -1248,7 +1248,7 @@
    "source": "The Record",
    "date": "2026-12-07T14:32:00+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.",
+   "summary": "Officials have so far found no evidence that citizens’ personal data was leaked.",
    "why": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday."
   },
   "cyber-70d763dd11": {
@@ -1258,7 +1258,7 @@
    "date": "2026-12-07T14:30:00+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from the U.K.’s data protection regulator for allegedly failing to protect children from harm.",
-   "why": "The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from..."
+   "why": ""
   },
   "cyber-4df7c60d90": {
    "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
@@ -1267,7 +1267,7 @@
    "date": "2026-12-07T13:00:00+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide.",
-   "why": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after..."
+   "why": ""
   },
   "cyber-bad1ff8f8e": {
    "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
@@ -1276,7 +1276,7 @@
    "date": "2026-12-04T21:00:00+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
-   "why": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November..."
+   "why": ""
   },
   "cyber-d4c9551921": {
    "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
@@ -1285,7 +1285,7 @@
    "date": "2026-12-07T10:00:10-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how comp",
-   "why": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and..."
+   "why": ""
   },
   "cyber-c1f1a6b542": {
    "title": "DoorDash hack allegedly exposed 274 million email addresses",
@@ -1294,7 +1294,7 @@
    "date": "2026-12-07T09:51:42-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week.",
-   "why": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly..."
+   "why": ""
   },
   "cyber-bbf24016da": {
    "title": "TeamViewer urges customers to patch max severity RCE chain",
@@ -1303,7 +1303,7 @@
    "date": "2026-12-07T07:21:42-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems.",
-   "why": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of..."
+   "why": ""
   },
   "cyber-1d7f5690f8": {
    "title": "NRG Energy discloses data breach exposing customer information",
@@ -1312,7 +1312,7 @@
    "date": "2026-12-07T06:18:27-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers.",
-   "why": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of..."
+   "why": ""
   },
   "cyber-228aa6490b": {
    "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
@@ -1321,7 +1321,7 @@
    "date": "2026-12-07T04:34:17-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API creden",
-   "why": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a..."
+   "why": ""
   },
   "cyber-6bc3eb69a2": {
    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
@@ -1330,7 +1330,7 @@
    "date": "2026-12-07T03:30:41-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users.",
-   "why": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in..."
+   "why": ""
   },
   "cyber-dabedca5e8": {
    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
@@ -1339,7 +1339,7 @@
    "date": "2026-12-06T16:27:55-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment.",
-   "why": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a..."
+   "why": ""
   },
   "cyber-be05db5493": {
    "title": "Liberty Mutual investigates data breach after hackers email customers",
@@ -1348,7 +1348,7 @@
    "date": "2026-12-06T16:01:30-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...",
-   "why": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group..."
+   "why": ""
   },
   "cyber-88fbf62a11": {
    "title": "Principal Financial Group hit by cyberattack, takes systems offline",
@@ -1357,7 +1357,7 @@
    "date": "2026-12-06T13:36:49-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.",
-   "why": "Principal Financial Group suffered a security breach that prompted the company to take all its systems..."
+   "why": ""
   },
   "cyber-0208bd2989": {
    "title": "FBI urges automated defenses against AI-powered cyberattacks",
@@ -1366,7 +1366,7 @@
    "date": "2026-12-06T12:23:14-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter",
-   "why": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government..."
+   "why": ""
   },
   "cyber-be01ac543a": {
    "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
@@ -1375,7 +1375,7 @@
    "date": "2026-12-07T14:26:42+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared f",
-   "why": "The company will expand its engineering and deployment teams to reach more finance and national security..."
+   "why": ""
   },
   "cyber-385687bc8c": {
    "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
@@ -1384,7 +1384,7 @@
    "date": "2026-12-07T13:25:47+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared firs",
-   "why": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when..."
+   "why": ""
   },
   "cyber-e0d6fefaf9": {
    "title": "US Power Giant NRG Reveals Customer Data Theft",
@@ -1392,7 +1392,7 @@
    "source": "SecurityWeek",
    "date": "2026-12-07T12:49:10+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .",
+   "summary": "The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .",
    "why": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier."
   },
   "cyber-e33ba0228e": {
@@ -1401,7 +1401,7 @@
    "source": "SecurityWeek",
    "date": "2026-12-07T12:00:38+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek .",
+   "summary": "The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek .",
    "why": "Hackers exploited a vulnerability in third-party, open source software to access its systems."
   },
   "cyber-2bbe318f7c": {
@@ -1411,7 +1411,7 @@
    "date": "2026-12-07T11:03:36+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on Secur",
-   "why": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with..."
+   "why": ""
   },
   "cyber-f00ae0f654": {
    "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
@@ -1419,7 +1419,7 @@
    "source": "SecurityWeek",
    "date": "2026-12-07T10:49:47+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+   "summary": "The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
    "why": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server."
   },
   "cyber-a461da2caa": {
@@ -1429,7 +1429,7 @@
    "date": "2026-12-07T09:35:00+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-   "why": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers..."
+   "why": ""
   },
   "cyber-7fdfeff710": {
    "title": "Microsoft Warns of Exploited Exchange Zero-Day",
@@ -1437,7 +1437,7 @@
    "source": "SecurityWeek",
    "date": "2026-12-07T07:48:45+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek .",
+   "summary": "The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek .",
    "why": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf."
   },
   "cyber-cd02a77fd4": {
@@ -1447,7 +1447,7 @@
    "date": "2026-12-05T18:48:22+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first o",
-   "why": "She urged developers to open their labs and technologies to testing and keep humans involved in all key..."
+   "why": ""
   },
   "cyber-74de8baae4": {
    "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
@@ -1455,8 +1455,8 @@
    "source": "SecurityWeek",
    "date": "2026-12-04T15:13:53+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, A",
-   "why": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI..."
+   "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI , Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, A",
+   "why": ""
   },
   "cyber-6200219baf": {
    "title": "Privacy Violations in LLMs",
@@ -1465,7 +1465,7 @@
    "date": "2026-12-07T12:03:20+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches,",
-   "why": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable..."
+   "why": ""
   },
   "cyber-d341a5302e": {
    "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
@@ -1473,7 +1473,7 @@
    "source": "Schneier on Security",
    "date": "2026-12-04T22:03:12+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
+   "summary": "As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
    "why": "The two have an interesting history ."
   },
   "cyber-b15295eb6d": {
@@ -1483,7 +1483,7 @@
    "date": "2026-12-04T12:02:30+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: “SØPHIA observes wireless information available to your phone. Some drones, cameras, ve",
-   "why": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More..."
+   "why": ""
   },
   "ai-7afd873653": {
    "title": "Welcome to the age of AI paranoia",
@@ -1492,7 +1492,7 @@
    "date": "2026-12-07T07:30:00-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when th",
-   "why": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support..."
+   "why": ""
   },
   "ai-de9e873ad9": {
    "title": "Apple could build an App Store for AI agents",
@@ -1501,7 +1501,7 @@
    "date": "2026-12-06T14:11:59-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t",
-   "why": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with..."
+   "why": ""
   },
   "ai-59c6f2f7c7": {
    "title": "YouTube is demonetizing AI music",
@@ -1509,7 +1509,7 @@
    "source": "The Verge AI",
    "date": "2026-12-06T11:21:15-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools",
+   "summary": "The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools",
    "why": "YouTube is demonetizing AI-generated music across its platforms."
   },
   "ai-f9c8f6bb2c": {
@@ -1519,7 +1519,7 @@
    "date": "2026-12-05T17:46:47-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have",
-   "why": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced..."
+   "why": ""
   },
   "ai-aa094c6772": {
    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
@@ -1528,7 +1528,7 @@
    "date": "2026-12-05T14:49:32-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptograph",
-   "why": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the..."
+   "why": ""
   },
   "ai-84099a80f3": {
    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
@@ -1537,7 +1537,7 @@
    "date": "2026-12-05T10:00:00-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots an",
-   "why": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver..."
+   "why": ""
   },
   "ai-4e02ed2490": {
    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
@@ -1545,7 +1545,7 @@
    "source": "The Verge AI",
    "date": "2026-12-04T13:45:03-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the heari",
+   "summary": "Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the heari",
    "why": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now."
   },
   "ai-3acae8b228": {
@@ -1555,7 +1555,7 @@
    "date": "2026-12-04T08:57:34-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems u",
-   "why": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being..."
+   "why": ""
   },
   "ai-d344f88211": {
    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
@@ -1563,7 +1563,7 @@
    "source": "The Verge AI",
    "date": "2026-12-04T07:00:00-05:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The la",
+   "summary": "But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The la",
    "why": "AI-generated video isn't real."
   },
   "ai-1a18577788": {
@@ -1572,7 +1572,7 @@
    "source": "Ars Technica AI",
    "date": "2026-12-07T17:52:54+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+   "summary": "",
    "why": "Admission highlights how Steam's AI disclosure rules can be insufficient."
   },
   "ai-8a585589d4": {
@@ -1581,7 +1581,7 @@
    "source": "Ars Technica AI",
    "date": "2026-12-07T16:00:39+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+   "summary": "",
    "why": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
   },
   "ai-4c56423b6e": {
@@ -1590,7 +1590,7 @@
    "source": "Ars Technica AI",
    "date": "2026-12-07T14:27:44+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+   "summary": "",
    "why": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen."
   },
   "ai-75242ab176": {
@@ -1599,7 +1599,7 @@
    "source": "Ars Technica AI",
    "date": "2026-12-04T20:37:49+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+   "summary": "",
    "why": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”"
   },
   "ai-dde32f4c69": {
@@ -1609,7 +1609,7 @@
    "date": "2026-12-07T15:47:33+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-   "why": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a..."
+   "why": ""
   },
   "ai-89b592d257": {
    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
@@ -1617,7 +1617,7 @@
    "source": "TechCrunch AI",
    "date": "2026-12-07T14:09:15+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+   "summary": "",
    "why": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
   },
   "ai-9f4d02c551": {
@@ -1626,7 +1626,7 @@
    "source": "TechCrunch AI",
    "date": "2026-12-07T14:00:00+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+   "summary": "",
    "why": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation"
   },
   "ai-768d5fffc4": {
@@ -1635,7 +1635,7 @@
    "source": "TechCrunch AI",
    "date": "2026-12-07T13:00:00+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+   "summary": "",
    "why": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
   },
   "ai-7e6dd98f87": {
@@ -1644,7 +1644,7 @@
    "source": "TechCrunch AI",
    "date": "2026-12-06T21:42:49+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "summary": "",
    "why": "Anything is recommending that its app-building customers migrate to rival Replit."
   },
   "ai-57f715b733": {
@@ -1653,7 +1653,7 @@
    "source": "TechCrunch AI",
    "date": "2026-12-06T21:03:40+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "This was probably inevitable.",
+   "summary": "",
    "why": "This was probably inevitable."
   },
   "ai-2a38e38936": {
@@ -1662,7 +1662,7 @@
    "source": "TechCrunch AI",
    "date": "2026-12-06T20:29:22+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+   "summary": "attorney general appeared on multiple Sunday news shows to defend Nvidia.",
    "why": "The U.S."
   },
   "ai-fb3623615b": {
@@ -1672,7 +1672,7 @@
    "date": "2026-12-06T16:32:36+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-   "why": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as..."
+   "why": ""
   },
   "ai-4e3a8ed43e": {
    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -1681,7 +1681,7 @@
    "date": "2026-12-05T20:22:40+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-   "why": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at..."
+   "why": ""
   },
   "ai-7a276583ac": {
    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
@@ -1689,7 +1689,7 @@
    "source": "TechCrunch AI",
    "date": "2026-12-05T18:51:03+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "summary": "",
    "why": "YouTube stopped short of removing or fully demonetizing AI-generated music."
   },
   "ai-779e4d3c7e": {
@@ -1699,7 +1699,7 @@
    "date": "2026-12-07T11:21:08+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he to",
-   "why": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than..."
+   "why": ""
   },
   "ai-819f28e69b": {
    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -1708,7 +1708,7 @@
    "date": "2026-12-05T09:00:00+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-   "why": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s..."
+   "why": ""
   },
   "ai-9d20888656": {
    "title": "Expanding AI access for California’s public servants",
@@ -1717,7 +1717,7 @@
    "date": "2026-12-04T16:00:00+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-   "why": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user..."
+   "why": ""
   },
   "ai-6c7d117aaa": {
    "title": "Sierra completes 3 months of work in 2 days with Codex",
@@ -1726,7 +1726,7 @@
    "date": "2026-12-04T00:00:00+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-   "why": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for..."
+   "why": ""
   },
   "crypto-499cce5bbd": {
    "title": "MERIDIAN-v3.1: A Toroid-Inspired Block Cipher, Hash Function and AEAD for Constrained",
@@ -1735,7 +1735,7 @@
    "date": "2026-05-01T10:48:14+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "MERIDIAN-v3.1 is a family built from one round function: a 16-round block cipher with the AES-128 interface and the FIPS-197 S-box, keyless permutations P₂, P₄ and the 32-round P₄×, sponge hashes Hash-256 (P₄) and Hash-5",
-   "why": "MERIDIAN-v3.1 is a family built from one round function: a 16-round block cipher with the AES-128 interface..."
+   "why": ""
   },
   "crypto-2a504ad7b0": {
    "title": "A gentle introduction to lattice-based cryptography",
@@ -1744,7 +1744,7 @@
    "date": "2026-05-29T13:08:16+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "We present four quantum-safe schemes: the Kyber (ML-KEM) and FrodoKEM key encapsulation mechanisms, and the Dilithium (ML-DSA) and Falcon (FN-DSA) signature schemes. We also develop the mathematical background on lattice",
-   "why": "We present four quantum-safe schemes: the Kyber (ML-KEM) and FrodoKEM key encapsulation mechanisms, and the..."
+   "why": ""
   },
   "crypto-25e0878ec5": {
    "title": "That’s AmorE: Amortized Efficiency for Pairing Delegation",
@@ -1753,7 +1753,7 @@
    "date": "2025-03-24T08:16:00+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Over two decades since their introduction in 2005, all major verifiable pairing delegation protocols for public inputs have been designed to ensure unconditional security. However, we note that a delegation protocol invo",
-   "why": "Over two decades since their introduction in 2005, all major verifiable pairing delegation protocols for..."
+   "why": ""
   },
   "crypto-110eeca2f4": {
    "title": "ZKPoSP: Post-Quantum Zero-Knowledge Proofs for Hierarchical Deterministic Wallets",
@@ -1762,7 +1762,7 @@
    "date": "2026-07-23T19:28:41+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Hierarchical deterministic wallets (HDWs) derive multiple cryptographic keys from a single seed, but their elliptic-curve signatures are vulnerable to quantum adversaries. We present ZKPoSP (Zero-Knowledge Proof of Seed",
-   "why": "Hierarchical deterministic wallets (HDWs) derive multiple cryptographic keys from a single seed, but their..."
+   "why": ""
   },
   "crypto-9b2d5ce2b2": {
    "title": "Frontdoors, Not Backdoors: Accountable Anonymity for National Digital Identity",
@@ -1771,7 +1771,7 @@
    "date": "2026-02-25T13:22:45+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Switzerland and the EU are about to deploy digital identity wallets, the Swiss e-ID and the EUDI wallet respectively. Both aim for unlinkable credential presentations, indicating the need for anonymous credentials (ACs).",
-   "why": "Switzerland and the EU are about to deploy digital identity wallets, the Swiss e-ID and the EUDI wallet..."
+   "why": ""
   },
   "crypto-ae48e04068": {
    "title": "HE-based On-the-Fly MPC, Revisited: Universal Composability, Approximate and Imperfect Computation, Circuit Privacy",
@@ -1780,7 +1780,7 @@
    "date": "2025-10-06T14:10:50+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "On-the-fly multi-party computation (OtF-MPC, López-Alt, Tromer, and Vaikuntanathan, STOC 2012) allows clients to join a computation dynamically without remaining online, while outsourcing the computation to an untrusted",
-   "why": "On-the-fly multi-party computation (OtF-MPC, López-Alt, Tromer, and Vaikuntanathan, STOC 2012) allows clients..."
+   "why": ""
   },
   "crypto-82a0993fd6": {
    "title": "Witness Encryption from Merkle Puzzles",
@@ -1789,7 +1789,7 @@
    "date": "2026-11-30T08:54:56+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Recent advances in cryptanalysis have drawn fresh attention to the assumptions underlying public-key cryptography, and we would like to base cryptography on the weakest assumptions we can. How much of public-key cryptogr",
-   "why": "Recent advances in cryptanalysis have drawn fresh attention to the assumptions underlying public-key..."
+   "why": ""
   },
   "crypto-0eb37636e8": {
    "title": "Distributed Key Generation for NTRU",
@@ -1797,8 +1797,8 @@
    "source": "IACR ePrint",
    "date": "2026-09-01T13:53:15+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "NTRU-based encryption enjoys compact keys and ciphertexts and admits non-interactive distributed decryption, making it an attractive basis for threshold encryption with applications to threshold FHE, threshold signatures",
-   "why": "NTRU-based encryption enjoys compact keys and ciphertexts and admits non-interactive distributed decryption..."
+   "summary": "NTRU-based encryption enjoys compact keys and ciphertexts and admits non-interactive distributed decryption , making it an attractive basis for threshold encryption with applications to threshold FHE, threshold signatures",
+   "why": ""
   },
   "crypto-756d75fb6a": {
    "title": "Decoding Pseudorandom Code Obliviously",
@@ -1806,8 +1806,8 @@
    "source": "IACR ePrint",
    "date": "2026-12-02T06:16:10+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
-   "summary": "Pseudorandom codes (PRCs) enable cryptographic watermarking for large language models (LLMs), but decoding, and so watermark detection, is designated-verifier: either the key goes to every verifier, or verification becom",
-   "why": "Pseudorandom codes (PRCs) enable cryptographic watermarking for large language models (LLMs), but decoding..."
+   "summary": "Pseudorandom codes (PRCs) enable cryptographic watermarking for large language models (LLMs), but decoding , and so watermark detection, is designated-verifier: either the key goes to every verifier, or verification becom",
+   "why": ""
   },
   "crypto-ccf140c3af": {
    "title": "Turning the Collatz Wheel: A Memory-Hard Password Hash Built from the 3x + 1 Step Alone",
@@ -1816,7 +1816,7 @@
    "date": "2025-09-07T08:28:43+00:00",
    "added": "2026-12-07T18:07:51.793920+00:00",
    "summary": "Several hash functions have been proposed that rely on the Collatz (3x+ 1) map and argue that the open Collatz conjecture makes them hard to invert. That argument fails: a fixed number of Collatz steps is easy to invert,",
-   "why": "Several hash functions have been proposed that rely on the Collatz (3x+ 1) map and argue that the open..."
+   "why": ""
   }
  },
  "order": {
@@ -2103,6 +2103,6 @@
   }
  ],
  "meta": {
-  "updated": "2026-12-07T18:09:56.030412+00:00"
+  "updated": "2026-12-07T18:11:15.330206+00:00"
  }
 }
