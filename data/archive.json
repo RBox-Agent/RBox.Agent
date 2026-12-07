@@ -1,0 +1,2108 @@
+{
+ "items": {
+  "cyber-1": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T23:53:43+05:30",
+   "source": "The Hacker News",
+   "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-202",
+   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+   "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+   "why": "A 21-year-old bug lets attackers slip past firewalls, so Linux admins should check for patches."
+  },
+  "cyber-2": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T23:15:35+05:30",
+   "source": "The Hacker News",
+   "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.",
+   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "why": "A weekly roundup that shows how fast attackers now move, with AI in the mix."
+  },
+  "cyber-3": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T23:13:10+05:30",
+   "source": "The Hacker News",
+   "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. T",
+   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+   "why": "A flaw in controller software lets attackers take over industrial equipment with no password."
+  },
+  "cyber-4": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T22:54:41+05:30",
+   "source": "The Hacker News",
+   "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload",
+   "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+   "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+   "why": "A new trick hides malware in Python packages, so developers should vet what they install."
+  },
+  "cyber-5": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T22:34:49+05:30",
+   "source": "The Hacker News",
+   "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Ligh",
+   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "why": "Fake AI tool servers on GitHub steal crypto, so be careful what your coding agent runs."
+  },
+  "cyber-6": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T20:18:00+00:00",
+   "source": "The Record",
+   "summary": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
+   "title": "European Commission: Meta likely broke the law by allowing scam ads",
+   "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
+   "why": "EU regulators say Meta did not do enough about scam ads, which could lead to penalties."
+  },
+  "cyber-7": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T20:08:48-05:00",
+   "source": "BleepingComputer",
+   "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information.",
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "why": "A big consumer brand was breached using automated AI tools, which shows how attackers now work."
+  },
+  "cyber-8": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T19:43:09+05:30",
+   "source": "The Hacker News",
+   "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality s",
+   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+   "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+   "why": "Fake browser extensions are delivering an info stealer to hotel and travel firms."
+  },
+  "cyber-9": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T18:04:55+05:30",
+   "source": "The Hacker News",
+   "summary": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into givin",
+   "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+   "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+   "why": "Shows how attackers get around MFA, a good reminder that it is not a complete shield."
+  },
+  "cyber-10": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T17:45:00+00:00",
+   "source": "The Record",
+   "summary": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
+   "title": "Port of Rotterdam investigating theft of employee data",
+   "url": "https://therecord.media/rotterdam-port-cyberattack-data",
+   "why": "Employee data stolen from a major European port shows how infrastructure staff become targets."
+  },
+  "cyber-11": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T17:33:32+05:30",
+   "source": "The Hacker News",
+   "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers a",
+   "title": "Patches Take Weeks, Here's What to Do Until Then",
+   "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+   "why": "Practical steps for the weeks between a bug being public and a fix arriving."
+  },
+  "cyber-12": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T17:14:03-05:00",
+   "source": "BleepingComputer",
+   "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts.",
+   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+   "why": "Fake apps stole Facebook accounts from advertisers, so check which ad tools you have installed."
+  },
+  "cyber-7314e865e7": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T15:03:45+05:30",
+   "source": "The Hacker News",
+   "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and nam",
+   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "why": "A public exploit makes the vBulletin flaw an immediate risk for anyone running it."
+  },
+  "cyber-b504084c2a": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T14:26:46+05:30",
+   "source": "The Hacker News",
+   "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early",
+   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "why": "An autonomous AI attacker went after an AI company and reportedly got into two others."
+  },
+  "cyber-a0af4d1667": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T16:15:00+00:00",
+   "source": "The Record",
+   "summary": "French cooperative bank BRED Banque Populaire temporarily suspended online banking services and restricted financial transactions following a cyberattack that exposed customers’ personal and banking information.",
+   "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+   "url": "https://therecord.media/france-cyberattack-bred-breach",
+   "why": "A French bank paused online services after an attack, a reminder of the impact on customers."
+  },
+  "cyber-dbeb687fab": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T15:15:00+00:00",
+   "source": "The Record",
+   "summary": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about th",
+   "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+   "url": "https://therecord.media/uk-cryptography-cyber-encryption",
+   "why": "The UK cyber agency flags a separate threat to encryption in use today, not tied to Anthropic's work."
+  },
+  "cyber-381eed9889": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T13:30:00+00:00",
+   "source": "The Record",
+   "summary": "Britain will move forward with a plan to ban hospitals, schools, councils and critical infrastructure operators from making ransomware payments while scaling back previous plans to force victims to report such attacks.",
+   "title": "UK moves forward on ransomware ban, waters down reporting requirements",
+   "url": "https://therecord.media/ransomware-united-kingdom-ban",
+   "why": "The UK's ransomware payment ban is moving ahead, with softer reporting rules than first planned."
+  },
+  "cyber-34918c2b61": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T16:39:06-05:00",
+   "source": "BleepingComputer",
+   "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week.",
+   "title": "American Bar Association battles AI-powered cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+   "why": "A professional body took its site offline over AI-driven attacks, a sign of the new pace."
+  },
+  "cyber-3b430939e2": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T16:04:26-05:00",
+   "source": "BleepingComputer",
+   "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server.",
+   "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+   "why": "A critical forum software bug lets anyone run commands on the server, so patch quickly."
+  },
+  "cyber-175842816a": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T14:21:39-05:00",
+   "source": "BleepingComputer",
+   "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets.",
+   "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "why": "Same Linux firewall bypass flaw, reported by another outlet, so it is widely confirmed."
+  },
+  "cyber-6ae8a11f2d": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T10:01:11-05:00",
+   "source": "BleepingComputer",
+   "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain.",
+   "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+   "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+   "why": "ClickFix scams are growing into longer attack chains, so staff awareness needs updating."
+  },
+  "cyber-9998d6f06f": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T09:14:17-05:00",
+   "source": "BleepingComputer",
+   "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.",
+   "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+   "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+   "why": "A phishing campaign added hundreds of rogue devices to Microsoft accounts at 305 organizations."
+  },
+  "cyber-631f88bf45": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T08:30:00-05:00",
+   "source": "BleepingComputer",
+   "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction f",
+   "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+   "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+   "why": "Zero-click flaws in Copilot could expose company data, even with prompt protections on."
+  },
+  "cyber-c9d2f44c8b": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T06:33:14-05:00",
+   "source": "BleepingComputer",
+   "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks.",
+   "title": "UK announces ransomware payment ban for public sector orgs",
+   "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+   "why": "The UK will bar public bodies and key infrastructure from paying ransoms."
+  },
+  "cyber-6c38d75cea": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T05:20:08-05:00",
+   "source": "BleepingComputer",
+   "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043).",
+   "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+   "why": "A Windows update is breaking Autodesk cloud sync for some users."
+  },
+  "cyber-777a209e99": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T16:51:28+00:00",
+   "source": "SecurityWeek",
+   "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on Se",
+   "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+   "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+   "why": "A ransomware crew claims employee data from a major manufacturer and wants $15 million."
+  },
+  "cyber-bfb0c9bfc3": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T16:04:12+00:00",
+   "source": "SecurityWeek",
+   "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first",
+   "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+   "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+   "why": "Public code history revealed two years of espionage activity across 23 countries."
+  },
+  "cyber-b5a34f8a3f": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T13:51:00+00:00",
+   "source": "SecurityWeek",
+   "summary": "The NSA says AI developers privately disclosed discoveries affecting current cryptography, prompting calls for faster PQC adoption. The post Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography ap",
+   "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+   "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+   "why": "Governments and tech firms are urging a faster move to quantum-safe encryption."
+  },
+  "cyber-deae6cc56a": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T12:23:15+00:00",
+   "source": "SecurityWeek",
+   "summary": "Three decades securing Airbus taught Pascal Andrei that cyber alone no longer covers the threat. Hence CSO, not CISO. The post CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO appeared first on Sec",
+   "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
+   "url": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/",
+   "why": "An Airbus security chief explains why physical and cyber threats now sit under one role."
+  },
+  "cyber-a969e486a7": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T12:13:50+00:00",
+   "source": "SecurityWeek",
+   "summary": "Users should patch immediately, as proof-of-concept (PoC) exploit details are publicly available. The post Django Patches ‘Django4Shell’ Flaw Leading to RCE appeared first on SecurityWeek .",
+   "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+   "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+   "why": "A public exploit exists for a Django bug that allows remote code execution, so update now."
+  },
+  "cyber-ae9e903063": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T12:01:49+00:00",
+   "source": "SecurityWeek",
+   "summary": "Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data. The post Accenture Responds to INC Ransomware Group’s Data Theft Claims appeared first on",
+   "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+   "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+   "why": "A big consulting firm says a ransomware claim is limited to one client's environment."
+  },
+  "cyber-4cc3a8ef7f": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T10:54:19+00:00",
+   "source": "SecurityWeek",
+   "summary": "Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information. The post HPE Patches Critical Flaws in Central On-Premises Platform",
+   "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+   "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+   "why": "Hardcoded logins in HPE management software are an easy way in, so apply the fix."
+  },
+  "cyber-eba0688493": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T10:32:11+00:00",
+   "source": "SecurityWeek",
+   "summary": "Google rolled out enhanced security and privacy features and improved scam protections for more Android users. The post Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections appeared first on Securit",
+   "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+   "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+   "why": "Android's December update fixes vulnerabilities and adds scam protection, so install it."
+  },
+  "cyber-b8589ea3fe": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T09:29:48+00:00",
+   "source": "SecurityWeek",
+   "summary": "The Belgian company’s new funding comes less than a year after it reached unicorn status with a $60 million Series B. The post Aikido Security’s Valuation Climbs to $4B With $370M Funding Round appeared first on Se",
+   "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+   "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
+   "why": "Fresh $370M funding for a security company shows how much money is flowing into the field."
+  },
+  "cyber-e227e9a91a": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-02T14:40:38+00:00",
+   "source": "SecurityWeek",
+   "summary": "Rival Security emerges from stealth with $10 million and more than 100 AI agents that automate cybersecurity tasks, charging only for successful results. The post Rival Security Launches With $10 Million and a Pay-for-Re",
+   "title": "Rival Security Launches With $10 Million and a Pay-for-Results Pricing Model",
+   "url": "https://www.securityweek.com/rival-security-launches-with-10-million-and-a-pay-for-results-pricing-model/",
+   "why": "A startup that only charges when its AI agents succeed is a new pricing idea for security."
+  },
+  "cyber-443d24a584": {
+   "added": "2026-12-04T04:48:32.389880+00:00",
+   "date": "2026-12-03T12:33:36+05:30",
+   "source": "The Hacker News",
+   "summary": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have privately disclosed discoveries that affect the security of some cryptographic sy",
+   "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+   "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+   "why": "The NSA tells national security systems to speed up quantum-safe migration after AI-related findings."
+  },
+  "cyber-1390fd428f": {
+   "added": "2026-12-04T04:48:32.389880+00:00",
+   "date": "2026-12-03T12:14:42+05:30",
+   "source": "The Hacker News",
+   "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0. \"If exploi",
+   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+   "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+   "why": "Attackers could take over build servers without logging in, which puts software supply chains at risk."
+  },
+  "cyber-1d57e0dd38": {
+   "added": "2026-12-04T04:48:32.389880+00:00",
+   "date": "2026-12-03T04:08:34-05:00",
+   "source": "BleepingComputer",
+   "summary": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+   "why": "Confirmation of the Rotterdam port breach and that staff personal data was taken."
+  },
+  "cyber-363403d277": {
+   "added": "2026-12-04T04:48:32.389880+00:00",
+   "date": "2026-12-03T02:25:58-05:00",
+   "source": "BleepingComputer",
+   "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+   "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+   "why": "Windows updates are stopping some PCs from booting, so check before installing."
+  },
+  "ai-1": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-04T00:35:52+00:00",
+   "source": "TechCrunch AI",
+   "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "why": "A hearing about chip smuggling to China could shape export rules that affect the whole AI supply chain."
+  },
+  "ai-2": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-04T00:14:12+00:00",
+   "source": "TechCrunch AI",
+   "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "why": "A possible Justice Department referral would raise the legal stakes of the chip export fight."
+  },
+  "ai-3": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T22:22:38+00:00",
+   "source": "TechCrunch AI",
+   "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+   "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+   "why": "AI coding tools adding ads could help small builders, but may also bring spam."
+  },
+  "ai-4": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T21:38:30+00:00",
+   "source": "Ars Technica AI",
+   "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+   "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "why": "New pre-approval and filtering rules could set the standard for any AI toy sold online."
+  },
+  "ai-5": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T19:59:55+00:00",
+   "source": "TechCrunch AI",
+   "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+   "title": "The most important indicator in AI hasn’t turned red yet",
+   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+   "why": "GPU rental prices are a quick gauge of whether the AI spending boom is holding up."
+  },
+  "ai-6": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T19:52:11+00:00",
+   "source": "TechCrunch AI",
+   "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "why": "Nvidia says it cannot track chips once customers resell them, which is central to smuggling rules."
+  },
+  "ai-7": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T18:39:06+00:00",
+   "source": "Ars Technica AI",
+   "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+   "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+   "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+   "why": "Data center noise is turning into legal risk, a cost the AI buildout has to face."
+  },
+  "ai-8": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T18:15:00-05:00",
+   "source": "The Verge AI",
+   "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiate",
+   "title": "Silicon Valley, is this your king?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+   "why": "An opinion piece on how much of the AI industry's story rests on one executive."
+  },
+  "ai-9": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T17:59:14-05:00",
+   "source": "The Verge AI",
+   "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standa",
+   "title": "Rumors of the encryption AI apocalypse keep coming",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+   "why": "Context on the rumors about AI breaking encryption, from people closest to it."
+  },
+  "ai-10": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T17:36:34+00:00",
+   "source": "TechCrunch AI",
+   "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+   "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+   "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+   "why": "Leadership credibility at the biggest AI chip maker matters to investors, regulators and partners."
+  },
+  "ai-11": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T16:40:08+00:00",
+   "source": "TechCrunch AI",
+   "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huan",
+   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "why": "Shows how Nvidia polices who gets its chips, a key issue for US export controls."
+  },
+  "ai-12": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T16:27:49+00:00",
+   "source": "TechCrunch AI",
+   "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "why": "Security startups using AI are raising money at huge valuations, a sign of where the industry is betting."
+  },
+  "ai-868471174b": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T15:22:46-05:00",
+   "source": "The Verge AI",
+   "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint ma",
+   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "why": "A complaint tying AI energy use to human rights adds pressure on data center growth."
+  },
+  "ai-fedddc2226": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T13:00:00-05:00",
+   "source": "The Verge AI",
+   "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, i",
+   "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+   "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+   "why": "Google is testing AI as a creative partner for making games."
+  },
+  "ai-016489a39a": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T12:42:52-05:00",
+   "source": "The Verge AI",
+   "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could s",
+   "title": "My AI shopping agent failed me on Black Friday",
+   "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+   "why": "Agents that can read your email and spend money are here, and this shows they still make costly mistakes."
+  },
+  "ai-09a2823483": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T12:30:05-05:00",
+   "source": "The Verge AI",
+   "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That",
+   "title": "LinkedIn still has a ton of AI posts",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+   "why": "AI-written text is flooding a major professional network, which changes how much you can trust what you read there."
+  },
+  "ai-20e06bbc9f": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T11:24:27-05:00",
+   "source": "The Verge AI",
+   "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be",
+   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+   "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+   "why": "Kids' AI toys without guardrails are a real safety gap, and a major retailer is now acting."
+  },
+  "ai-79ba6ee54a": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T10:16:24-05:00",
+   "source": "The Verge AI",
+   "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisc",
+   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+   "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+   "why": "A rare case of AI security warnings moving a market, with Bitcoin at a two-year low."
+  },
+  "ai-d56b770f5c": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T10:00:00-05:00",
+   "source": "The Verge AI",
+   "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents",
+   "title": "The head of Zocdoc is preparing for a world without websites",
+   "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+   "why": "A CEO's view on what happens to apps and websites when AI agents do the booking."
+  },
+  "ai-73df32e1d0": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T05:28:30-05:00",
+   "source": "The Verge AI",
+   "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving",
+   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+   "why": "Major AI labs backing a faster move to new encryption is a strong signal for every security team."
+  },
+  "ai-2f48306cef": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-02T19:21:36+00:00",
+   "source": "Ars Technica AI",
+   "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+   "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+   "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+   "why": "Faster voice and live translation from Google raises the bar for AI assistants you talk to."
+  },
+  "ai-cdef79e1a2": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-01T19:17:08+00:00",
+   "source": "Ars Technica AI",
+   "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+   "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+   "why": "A clear take on why a new algorithm is impractical today but still worth watching."
+  },
+  "ai-d2139d06df": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-11-30T22:19:21+00:00",
+   "source": "Ars Technica AI",
+   "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+   "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+   "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+   "why": "AI-generated games are so numerous that a major platform has cancelled an event."
+  },
+  "ai-81c9ea626a": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-11-30T22:07:30+00:00",
+   "source": "Ars Technica AI",
+   "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+   "title": "China’s new export rules may block US access to robotics hardware",
+   "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+   "why": "China's export rules could cut US companies off from robotics parts they rely on."
+  },
+  "ai-75b8ecfe3c": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-11-30T20:13:36+00:00",
+   "source": "Ars Technica AI",
+   "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+   "title": "Amazon takes another shot at productivity software, this time with AI agents",
+   "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+   "why": "Another try at AI agents inside office documents, competing with tools you may already use."
+  },
+  "ai-eed62689a4": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-11-30T17:22:08+00:00",
+   "source": "Ars Technica AI",
+   "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+   "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+   "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+   "why": "A lab slowing training for safety is a first look at a possible speed limit on AI self-improvement."
+  },
+  "ai-220a84b332": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-11-30T14:40:03+00:00",
+   "source": "Ars Technica AI",
+   "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+   "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+   "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+   "why": "Two former partners are about to compete on AI hardware, so expect more fights over who controls the device."
+  },
+  "ai-7b7cb44d5b": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-11-25T16:47:14+00:00",
+   "source": "Ars Technica AI",
+   "summary": "Militaries have many reasons to target data centers and the cloud in wartime.",
+   "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
+   "url": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
+   "why": "Explains why data centers are military targets, which matters for cloud resilience."
+  },
+  "ai-3b89e611a9": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T15:48:02+00:00",
+   "source": "TechCrunch AI",
+   "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal",
+   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+   "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+   "why": "More on the Senate pressure over chip sales to China and the company's political ties."
+  },
+  "ai-ce707188aa": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T15:17:42+00:00",
+   "source": "TechCrunch AI",
+   "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+   "title": "Dew’s new web browser is an Arc alternative with AI agents",
+   "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+   "why": "Another AI-first browser enters the field, so your next browser may do tasks for you."
+  },
+  "ai-1d79f058f2": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T14:00:00+00:00",
+   "source": "MIT Technology Review AI",
+   "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully d",
+   "title": "Rethinking governance for AI at scale",
+   "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+   "why": "Companies running AI at scale need rules for it, and this lays out how to build them."
+  },
+  "ai-5bb94bf723": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T14:00:00+00:00",
+   "source": "MIT Technology Review AI",
+   "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2",
+   "title": "Building for two complementary modes of AI work",
+   "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+   "why": "A useful rule of thumb for deciding how much authority to give an AI system."
+  },
+  "ai-22a8b089e6": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-01T15:00:00+00:00",
+   "source": "MIT Technology Review AI",
+   "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and da",
+   "title": "Building the next cognitive network",
+   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+   "why": "A look at how computing may shift away from classic binary logic to support AI."
+  },
+  "ai-87b7d18bd6": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-01T13:00:00+00:00",
+   "source": "MIT Technology Review AI",
+   "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the result",
+   "title": "Securing the enterprise with AI detection and response",
+   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "why": "Shows how AI agents touching company files and systems create new security gaps."
+  },
+  "ai-0225cf326d": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-01T12:00:00+00:00",
+   "source": "MIT Technology Review AI",
+   "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tas",
+   "title": "Raising the stakes for enterprise networks with AI modernization",
+   "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+   "why": "AI workloads are pushing company networks to their limits, so upgrades now decide who can deploy AI at all."
+  },
+  "ai-ab55ebcb78": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-01T10:25:16+00:00",
+   "source": "MIT Technology Review AI",
+   "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days",
+   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+   "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+   "why": "A cryptography result from an AI lab, with a calmer read on what it means for security."
+  },
+  "ai-c8c168b002": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-11-30T18:19:07+00:00",
+   "source": "MIT Technology Review AI",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a",
+   "title": "AI has helped crack the No. 1 problem in math. What now?",
+   "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+   "why": "AI helping with a long-standing math problem points to how it could speed up science."
+  },
+  "ai-274e258bfc": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-11-30T16:40:30+00:00",
+   "source": "MIT Technology Review AI",
+   "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to",
+   "title": "Here’s what you need to know about AI’s potential threat to encryption",
+   "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+   "why": "A plain explainer on whether AI could break the encryption that protects your data."
+  },
+  "ai-007047ad19": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-11-30T13:00:00+00:00",
+   "source": "MIT Technology Review AI",
+   "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense",
+   "title": "Greater Zurich: A frontier lab for physical AI",
+   "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+   "why": "Shows where AI money is heading next: robots that understand the physical world, not just text."
+  },
+  "ai-5c07723381": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-11-30T10:00:00+00:00",
+   "source": "MIT Technology Review AI",
+   "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction R",
+   "title": "AI learns from us. How can we learn from AI?",
+   "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+   "why": "A reflection on what people can learn from AI, not only what AI learns from us."
+  },
+  "ai-ec02305e0a": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T12:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "why": "Explains how AI labs check whether models behave as intended, in plain terms."
+  },
+  "ai-cf4c73d793": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T14:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "why": "Shows AI being used to automate security investigations and guide fixes."
+  },
+  "ai-66a22631f3": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-03T08:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "why": "A law firm example of AI that helps lawyers reuse past work while they keep the final call."
+  },
+  "ai-f2921a4160": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-02T20:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "title": "The demand for frontier intelligence",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "why": "Data on how businesses actually use advanced AI models, and who uses them most."
+  },
+  "ai-94e1925493": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-02T20:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+   "url": "https://openai.com/business/customer-stories/leave-a-nest",
+   "why": "A small, real example of an AI assistant catching mistakes at work."
+  },
+  "ai-a7ba952ed8": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-02T01:05:00+00:00",
+   "source": "OpenAI News",
+   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "why": "Sales and marketing tools coming into ChatGPT shows AI moving into daily business workflows."
+  },
+  "ai-97eeb16efc": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-02T08:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "why": "Eight big tech firms back the US call to adopt new quantum-safe encryption sooner."
+  },
+  "ai-257bab04e1": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-02T00:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "url": "https://openai.com/business/customer-stories/godaddy",
+   "why": "A real company example of AI speeding up code review and vulnerability triage."
+  },
+  "ai-f9f78bf750": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-02T00:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "title": "Momentic builds software tests that adapt as products change",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "why": "A practical example of AI testing software that keeps changing."
+  },
+  "ai-472e764eb8": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-12-02T00:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+   "title": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "why": "A proactive assistant going worldwide shows where consumer AI products are heading."
+  },
+  "ai-e97fae5485": {
+   "added": "2026-12-04T04:48:32.389880+00:00",
+   "date": "2026-11-25T12:00:28+00:00",
+   "source": "Ars Technica AI",
+   "summary": "Frontier AI is already solving problems that once took top physicists a full day.",
+   "title": "AI may soon change what it means to be a theoretical physicist",
+   "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
+   "why": "AI is already solving problems that took experts a day, which hints at big shifts in science."
+  },
+  "ai-30d256445c": {
+   "added": "2026-12-04T04:48:32.389880+00:00",
+   "date": "2026-11-24T20:34:53+00:00",
+   "source": "Ars Technica AI",
+   "summary": "A new AI-assisted proof seems to be solid, but we're not sure what it tells us.",
+   "title": "What's going on with the Riemann hypothesis?",
+   "url": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
+   "why": "AI helping with a famous math problem hints at how it may change research itself."
+  },
+  "ai-b76bbd0cca": {
+   "added": "2026-12-04T04:48:32.389880+00:00",
+   "date": "2026-12-03T14:20:33+00:00",
+   "source": "TechCrunch AI",
+   "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+   "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+   "why": "WordPress getting AI design tools could change how many websites get built."
+  },
+  "ai-c3f4a4d6dd": {
+   "added": "2026-12-04T04:48:32.389880+00:00",
+   "date": "2026-12-03T02:10:36+00:00",
+   "source": "TechCrunch AI",
+   "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "why": "A surprise reversal that shows how tangled the AI coding tool market has become."
+  },
+  "ai-574d73863e": {
+   "added": "2026-12-04T04:48:32.389880+00:00",
+   "date": "2026-12-01T16:30:00+00:00",
+   "source": "OpenAI News",
+   "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "why": "Two giants teaming up makes it easier for companies to run AI with security built in."
+  },
+  "ai-56ed04547c": {
+   "added": "2026-12-04T04:48:32.389880+00:00",
+   "date": "2026-11-30T08:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "why": "Shows how businesses plan to let AI shape each customer's web experience."
+  },
+  "crypto-1": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T12:25:37+00:00",
+   "source": "Schneier on Security",
+   "summary": "The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government",
+   "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "why": "The NSA telling agencies to move now to quantum-safe encryption is a rare, urgent signal."
+  },
+  "crypto-2": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-03T12:07:51+00:00",
+   "source": "Schneier on Security",
+   "summary": "We all kind of knew this, but the UK government has been forced to admit it: Up until today, the UK government’s position has essentially been that it would neither confirm nor deny whether it issued Apple with a T",
+   "title": "UK Forced to Admit it Served Apple with a Secret Decryption Order",
+   "url": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
+   "why": "The UK admitting a secret decryption order to Apple matters for anyone who relies on private devices."
+  },
+  "crypto-3": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-02T12:04:37+00:00",
+   "source": "Schneier on Security",
+   "summary": "Totally impractical, but interesting : Here’s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn’t a ph",
+   "title": "Location Detection Using Quantum Mechanics",
+   "url": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
+   "why": "An interesting idea for proving where someone is, though not practical yet."
+  },
+  "crypto-4": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-12-01T12:02:04+00:00",
+   "source": "Schneier on Security",
+   "summary": "This essay was written with Nathan E. Sanders, and originally appeared in The Guardian . This month’s elections demonstrated the American public’s urgent demand for change. But they also revealed a glaring pr",
+   "title": "A Three-Point Plan for AI Regulation",
+   "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
+   "why": "A concrete plan for AI regulation from two respected security thinkers."
+  },
+  "crypto-5": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-11-30T17:45:16+00:00",
+   "source": "Schneier on Security",
+   "summary": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI s",
+   "title": "Will AI Break Cryptography This Week?",
+   "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+   "why": "Tracks rumors of an AI-driven break in cryptography and the new group set up to review them."
+  },
+  "crypto-6": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-11-30T12:03:29+00:00",
+   "source": "Schneier on Security",
+   "summary": "This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously",
+   "title": "Reclaiming AI for the Public Good",
+   "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+   "why": "Argues for AI that supports people and democracy rather than replaces them."
+  },
+  "crypto-7": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-11-27T22:01:25+00:00",
+   "source": "Schneier on Security",
+   "summary": "The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
+   "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+   "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
+   "why": "A light weekly post that doubles as an open thread for security news."
+  },
+  "crypto-8": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-11-27T12:02:23+00:00",
+   "source": "Schneier on Security",
+   "summary": "This essay originally appeared in The Guardian . It’s an expanded version of the one I posted as “ We Get the Infrastructure We Pay For .” It’s been a bad week for our computerized infrastructure.",
+   "title": "Recent Outages Have Economic Causes",
+   "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
+   "why": "Another version of the argument that recent outages have economic roots."
+  },
+  "crypto-9": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-11-10T10:25:02+00:00",
+   "source": "IACR ePrint",
+   "summary": "Seed-friendly sigma protocols have a small challenge space, and when compiled into NIZKP, they require parallel repetition to reduce extraction error. Fiat-Shamir proofs obtained from seed-friendly Sigma protocols can be",
+   "title": "Revisiting Fiat-Shamir NIZKPs and Signatures from Seed-Friendly Sigma Protocols",
+   "url": "https://eprint.iacr.org/2026/2858",
+   "why": "Research on making zero-knowledge proofs and signatures from simple building blocks more efficient."
+  },
+  "crypto-10": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-10-23T13:11:34+00:00",
+   "source": "IACR ePrint",
+   "summary": "We present GordieHowe, a system comprising a language, a certifying compiler, and a zero-knowledge proof protocol. GordieHowe is especially suitable for building anonymous credentials on top of standardized signature sch",
+   "title": "Faster and Smaller Anonymous Credentials from Standardized Signatures",
+   "url": "https://eprint.iacr.org/2026/2615",
+   "why": "Better anonymous credentials could let you prove who you are online without giving away more than needed."
+  },
+  "crypto-11": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-10-11T14:14:03+00:00",
+   "source": "Cryptography Engineering",
+   "summary": "This is not so much a full post as it is an advertisement. I’ve been working with Claude and GPT 6 Astra to conduct a survey of historical cryptanalysis results, in an effort to determine how many human-hours have",
+   "title": "New website: estimating human cryptanalytic work",
+   "url": "https://blog.cryptographyengineering.com/2026/10/11/new-website-estimating-human-cryptanalytic-work/",
+   "why": "A new resource for gauging how hard it has historically been to break ciphers."
+  },
+  "crypto-12": {
+   "added": "2026-12-04T03:57:51.725619+00:00",
+   "date": "2026-09-30T18:30:13+00:00",
+   "source": "Cryptography Engineering",
+   "summary": "Quick caveats: this is a post on AI safety, written by a cryptography professor. If that troubles you, you should read something else. I try hard not to work on AI (except when the topic occasionally tosses itself in my",
+   "title": "Is sandboxing sufficient to contain rogue agents?",
+   "url": "https://blog.cryptographyengineering.com/2026/09/30/is-sandboxing-sufficient-to-contain-rogue-agents/",
+   "why": "A cryptographer asks whether sandboxing is enough to keep rogue AI agents contained."
+  },
+  "crypto-085e5e417e": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-08-14T20:17:59+00:00",
+   "source": "Cryptography Engineering",
+   "summary": "I’m coming down from spending a few days at Usenix Security, right here in my hometown of Baltimore. This means that my days have been taken up with two kinds of conversation: first, explaining to colleagues why Ba",
+   "title": "Everything is about to “go dark”",
+   "url": "https://blog.cryptographyengineering.com/2026/08/14/everything-is-about-to-go-dark/",
+   "why": "A look at how encryption and privacy debates may push more of the internet out of view."
+  },
+  "crypto-5b942aafad": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-07-29T14:23:30+00:00",
+   "source": "Cryptography Engineering",
+   "summary": "Yesterday Anthropic published two new cryptanalysis results, both outputs of Claude Mythos, their (still) unreleased advanced model. The first of these results attacks a signature scheme called HAWK, while the second is",
+   "title": "Some thoughts about Anthropic’s new cryptanalysis results",
+   "url": "https://blog.cryptographyengineering.com/2026/07/29/some-notes-about-anthropics-new-results/",
+   "why": "An expert reading of two AI-made cryptanalysis results and what they do and do not show."
+  },
+  "crypto-e573e2acdb": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-06-09T19:00:02+00:00",
+   "source": "Cryptography Engineering",
+   "summary": "Yesterday Apple announced a big step towards deploying real AI in their Siri ecosystem. In most ways this is good and inevitable: Siri is one of the world’s most widely-used voice agents, and it would be good if it",
+   "title": "The future of Siri, or: why private inference isn’t private enough",
+   "url": "https://blog.cryptographyengineering.com/2026/06/09/apples-siri-ai-or-more-shouting-into-the-void-about-private-agents/",
+   "why": "Argues that private AI on your phone still leaks more than you might expect."
+  },
+  "crypto-b2ef3d864f": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-05-29T03:52:19+00:00",
+   "source": "Cryptography Engineering",
+   "summary": "Update August 11, 2026: A group of researchers from all over Europe were inspired by this post, and actually turned it into a real working attack! Check out their writeup and paper here. This is a quick post I wanted to",
+   "title": "Let’s talk about encrypted reasoning",
+   "url": "https://blog.cryptographyengineering.com/2026/05/29/fooling-around-with-encrypted-reasoning-blobs/",
+   "why": "A post about encrypted AI reasoning that was later turned into a working attack."
+  },
+  "crypto-ca4a34330d": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-04-17T17:19:15+00:00",
+   "source": "Cryptography Engineering",
+   "summary": "This is the second in a series of posts about anonymous credentials. You can find the first part here. In the previous post, we introduced the notion of anonymous credentials as a technique that allows users to authentic",
+   "title": "Anonymous credentials: an illustrated primer (Part 2)",
+   "url": "https://blog.cryptographyengineering.com/2026/04/17/anonymous-credentials-an-illustrated-primer-part-2/",
+   "why": "Part two of a primer on anonymous credentials and how they work."
+  },
+  "crypto-b5c0ed379f": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-03-02T17:29:36+00:00",
+   "source": "Cryptography Engineering",
+   "summary": "This post has been on my back burner for well over a year. This has bothered me, since with every month that goes by, I become more convinced that anonymous authentication the most important topic we could be talking abo",
+   "title": "Anonymous credentials: an illustrated primer",
+   "url": "https://blog.cryptographyengineering.com/2026/03/02/anonymous-credentials-an-illustrated-primer/",
+   "why": "A friendly primer on anonymous credentials, a key tool for private online identity."
+  },
+  "crypto-7221f825f4": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-02-02T18:25:32+00:00",
+   "source": "Cryptography Engineering",
+   "summary": "It’s not every day that we see mainstream media get excited about encryption apps! For that reason, the past several days have been fascinating, since we’ve been given not one but several unusual stories abou",
+   "title": "WhatsApp Encryption, a Lawsuit, and a Lot of Noise",
+   "url": "https://blog.cryptographyengineering.com/2026/02/02/whatsapp-encryption-a-lawsuit-and-a-lot-of-noise/",
+   "why": "Sorts the real facts from the noise in the WhatsApp encryption lawsuit coverage."
+  },
+  "crypto-6417e9fad6": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2025-09-10T12:00:00+00:00",
+   "source": "Cryptography Engineering",
+   "summary": "I learn about cryptographic vulnerabilities all the time, and they generally fill me with some combination of jealousy (“oh, why didn’t I think of that”) or else they impress me with the brilliance of t",
+   "title": "Kerberoasting",
+   "url": "https://blog.cryptographyengineering.com/2025/09/10/kerberoasting/",
+   "why": "A well-known attack on Windows logins explained, useful for anyone running such systems."
+  },
+  "crypto-c665c903ac": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2025-04-04T06:57:33+00:00",
+   "source": "IACR ePrint",
+   "summary": "Recently, $\\mathsf{NTRU}$+$\\mathsf{Sign}$ was proposed as a new compact signature scheme, following `Fiat-Shamir with Aborts' (FSwA) framework. Its compactness is mainly based on their novel NTRU-based key structure that",
+   "title": "More NTRU+Sign Signatures from Cyclotomic Trinomials",
+   "url": "https://eprint.iacr.org/2025/612",
+   "why": "An update to a compact quantum-safe signature scheme."
+  },
+  "crypto-a997948e8a": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2025-05-21T05:53:01+00:00",
+   "source": "IACR ePrint",
+   "summary": "We present $\\mathsf{HybridSpartan}$ and $\\mathsf{HybridPlonk}$ -- the first SNARKs that simultaneously achieve linear-time prover, sublogarithmic proof size, logarithmic verifier, and also feature updatable setups. Our c",
+   "title": "SubLogarithmic Linear Time SNARKs from Improved Sumcheck",
+   "url": "https://eprint.iacr.org/2025/908",
+   "why": "Faster proof systems make privacy and blockchain tools cheaper to run."
+  },
+  "crypto-495012e157": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-08-27T17:29:45+00:00",
+   "source": "IACR ePrint",
+   "summary": "We present a new variant of the memoryless Delfs–Galbraith algorithm for finding an isogeny path from any given supersingular elliptic curve to a curve with known endomorphism ring. Through existing polynomial-time reduc",
+   "title": "HyperSolver: Asymptotically and Concretely Accelerating the Delfs–Galbraith Attack using Isogeny Ladders",
+   "url": "https://eprint.iacr.org/2026/1823",
+   "why": "A faster attack on one family of quantum-safe schemes, which helps test how strong they are."
+  },
+  "crypto-277849d6c9": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2025-05-22T05:51:28+00:00",
+   "source": "IACR ePrint",
+   "summary": "The ongoing search for secure post-quantum cryptographic primitives has led to the development of numerous novel digital signature schemes. In this paper we introduce $\\mathsf{SPECK}$, a new signature protocol based on t",
+   "title": "SPECK: Signatures from Permutation Equivalence of Codes and Kernels",
+   "url": "https://eprint.iacr.org/2025/923",
+   "why": "Another candidate for quantum-safe digital signatures, a field where standards are still forming."
+  },
+  "crypto-f5525053fa": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2019-09-16T09:41:51+00:00",
+   "source": "IACR ePrint",
+   "summary": "The LLL algorithm takes as input a basis of a Euclidean lattice, and, within a polynomial number of operations, it outputs another basis of the same lattice but consisting of rather short vectors. We provide a generaliza",
+   "title": "An LLL Algorithm for Module Lattices",
+   "url": "https://eprint.iacr.org/2019/1035",
+   "why": "A math tool at the core of lattice cryptography, which underpins many quantum-safe schemes."
+  },
+  "crypto-9f26b7c5d7": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2025-11-27T10:39:12+00:00",
+   "source": "IACR ePrint",
+   "summary": "Keyed-Verification anonymous credentials (KVAC) enable privacy-preserving authentication and can be seen as the symmetric primitive of conventional anonymous credentials: issuance and verification of credentials requires",
+   "title": "Multi-Verifier Keyed-Verification Anonymous Credentials",
+   "url": "https://eprint.iacr.org/2025/2156",
+   "why": "Research on privacy-preserving login credentials checked by more than one verifier."
+  },
+  "crypto-26ab49e487": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-08-11T12:03:06+00:00",
+   "source": "IACR ePrint",
+   "summary": "Pseudorandom error-correcting codes (PRCs), introduced by Christ and Gunn at CRYPTO’24, combine pseudorandomness with error correction, providing a natural abstraction for robust watermarking and steganography on generat",
+   "title": "Ideal Pseudorandom Code, Revisited",
+   "url": "https://eprint.iacr.org/2026/1657",
+   "why": "Research on codes that hide messages, relevant to marking and detecting AI-generated text."
+  },
+  "crypto-71b5e746d9": {
+   "added": "2026-12-04T04:35:55.385959+00:00",
+   "date": "2026-11-12T17:09:24+00:00",
+   "source": "IACR ePrint",
+   "summary": "Pseudorandom codes (PRCs) hide messages in strings that look uniformly random to anyone without the decoder key. If the key may be stolen after some codewords have been sent, security requires that these codewords and th",
+   "title": "Limits of Pseudorandom Codes under Adaptive Corruption",
+   "url": "https://eprint.iacr.org/2026/2882",
+   "why": "Research on how robust hidden-message codes are if the key is stolen later."
+  },
+  "crypto-97f2b8403b": {
+   "added": "2026-12-04T04:48:32.389880+00:00",
+   "date": "2026-11-25T12:07:21Z",
+   "source": "Schneier on Security",
+   "summary": "Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.",
+   "title": "Tracking Incidents of Hacking Using AI Tools",
+   "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
+   "why": "A tracker of real cases where attackers use AI tools, handy for seeing the trend."
+  },
+  "crypto-1f5f949117": {
+   "added": "2026-12-04T04:48:32.389880+00:00",
+   "date": "2026-11-24T12:06:50Z",
+   "source": "Schneier on Security",
+   "summary": "This essay originally appeared as part of a round table in The Free Press entitled “Is America’s Infrastructure Under Attack?” Microsoft, the FAA, banks, United Airlines, the NSA—it’s been a really bad week in cyberspace. But, amazing as it might seem, these are not related. As far as we know, they’",
+   "title": "We Get the Infrastructure We Pay For",
+   "url": "https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html",
+   "why": "Explains why outages and attacks on critical systems often trace back to money, not just hackers."
+  },
+  "crypto-9c1ad5d23b": {
+   "added": "2026-12-04T04:48:32.389880+00:00",
+   "date": "2026-09-22T14:39:00+00:00",
+   "source": "IACR ePrint",
+   "summary": "We present $\\mathsf{Accordion}$, a new proof system that works in two steps: - $\\textit{Accumulate}$: The first building block is a multi-folding scheme that efficiently accumulates $k$ different instances of a degree-$d$ polynomial relation into a single accumulated instance, without using recursio",
+   "title": "Accordion: Efficient Batch Proving via Algebraic Folding",
+   "url": "https://eprint.iacr.org/2026/2160",
+   "why": "A new way to prove many things at once, which could cut cost in proof systems."
+  },
+  "crypto-7d9edb7c94": {
+   "added": "2026-12-04T04:48:32.389880+00:00",
+   "date": "2026-09-25T12:38:07+00:00",
+   "source": "IACR ePrint",
+   "summary": "Feige, Lapidot, and Shamir [FOCS'90] presented a generic approach for building non-interactive zero-knowledge proofs via the notion of hidden-bits generators (HBGs). At a high level, an HBG allows a prover to statistically commit to a $k$-bit pseudorandom string in the CRS model with a succinct comm",
+   "title": "Hidden-Bits Generators with Succinct CRS and Openings",
+   "url": "https://eprint.iacr.org/2026/2212",
+   "why": "Theory work on making zero-knowledge proofs smaller and faster."
+  },
+  "cyber-2859342fb0": {
+   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T21:42:42+05:30",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring",
+   "why": "How much can go wrong while you're doing everything you're supposed to?"
+  },
+  "cyber-138887a2ef": {
+   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T19:14:30+05:30",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change t",
+   "why": "Attackers using AI only have to change one thing to beat a single-stage detection."
+  },
+  "cyber-96c0b2e9be": {
+   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T18:26:26+05:30",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CV",
+   "why": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical..."
+  },
+  "cyber-ec95402e44": {
+   "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+   "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T17:09:40+05:30",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on",
+   "why": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus..."
+  },
+  "cyber-a4330164b8": {
+   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T13:58:10+05:30",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and",
+   "why": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus..."
+  },
+  "cyber-21cec63788": {
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T11:46:21+05:30",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious Jav",
+   "why": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of..."
+  },
+  "cyber-a8d91b3007": {
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T11:12:14+05:30",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817,",
+   "why": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning..."
+  },
+  "cyber-50afcaf81d": {
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T23:42:30+05:30",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased",
+   "why": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S."
+  },
+  "cyber-adfec11ac3": {
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T22:58:53+05:30",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warne",
+   "why": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement..."
+  },
+  "cyber-2ce1bfce29": {
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "source": "The Hacker News",
+   "date": "2026-12-05T16:47:01+05:30",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date,",
+   "why": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA)..."
+  },
+  "cyber-1e1c5e767d": {
+   "title": "UN Refugee Agency says 660,000 impacted by data breach",
+   "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+   "source": "The Record",
+   "date": "2026-12-07T16:22:00+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other personal details and, for some people, information about their health and the care they received.”",
+   "why": "A UNHCR spokesperson told Recorded Future News that the data includes “names, email, employment and other..."
+  },
+  "cyber-784b618051": {
+   "title": "Greece takes tax portal offline amid investigation into cyberattack",
+   "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
+   "source": "The Record",
+   "date": "2026-12-07T14:32:00+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.",
+   "why": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday."
+  },
+  "cyber-70d763dd11": {
+   "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+   "url": "https://therecord.media/reddit-online-safety-uk-fine",
+   "source": "The Record",
+   "date": "2026-12-07T14:30:00+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from the U.K.’s data protection regulator for allegedly failing to protect children from harm.",
+   "why": "The social media platform Reddit has agreed to abandon its appeal to overturn a nearly $19 million fine from..."
+  },
+  "cyber-4df7c60d90": {
+   "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+   "url": "https://therecord.media/lg-energy-cyberattack-factories",
+   "source": "The Record",
+   "date": "2026-12-07T13:00:00+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide.",
+   "why": "South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after..."
+  },
+  "cyber-bad1ff8f8e": {
+   "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+   "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+   "source": "The Record",
+   "date": "2026-12-04T21:00:00+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
+   "why": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November..."
+  },
+  "cyber-d4c9551921": {
+   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+   "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T10:00:10-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how comp",
+   "why": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and..."
+  },
+  "cyber-c1f1a6b542": {
+   "title": "DoorDash hack allegedly exposed 274 million email addresses",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T09:51:42-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week.",
+   "why": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly..."
+  },
+  "cyber-bbf24016da": {
+   "title": "TeamViewer urges customers to patch max severity RCE chain",
+   "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T07:21:42-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems.",
+   "why": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of..."
+  },
+  "cyber-1d7f5690f8": {
+   "title": "NRG Energy discloses data breach exposing customer information",
+   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T06:18:27-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers.",
+   "why": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of..."
+  },
+  "cyber-228aa6490b": {
+   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T04:34:17-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API creden",
+   "why": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a..."
+  },
+  "cyber-6bc3eb69a2": {
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-07T03:30:41-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users.",
+   "why": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in..."
+  },
+  "cyber-dabedca5e8": {
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-06T16:27:55-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment.",
+   "why": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a..."
+  },
+  "cyber-be05db5493": {
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-06T16:01:30-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...",
+   "why": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group..."
+  },
+  "cyber-88fbf62a11": {
+   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "source": "BleepingComputer",
+   "date": "2026-12-06T13:36:49-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days.",
+   "why": "Principal Financial Group suffered a security breach that prompted the company to take all its systems..."
+  },
+  "cyber-0208bd2989": {
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-06T12:23:14-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter",
+   "why": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government..."
+  },
+  "cyber-be01ac543a": {
+   "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+   "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+   "source": "SecurityWeek",
+   "date": "2026-12-07T14:26:42+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "The company will expand its engineering and deployment teams to reach more finance and national security organizations in the US. The post Method Security Hits $1.4 Billion Valuation With $140 Million Series B appeared f",
+   "why": "The company will expand its engineering and deployment teams to reach more finance and national security..."
+  },
+  "cyber-385687bc8c": {
+   "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+   "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+   "source": "SecurityWeek",
+   "date": "2026-12-07T13:25:47+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared firs",
+   "why": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when..."
+  },
+  "cyber-e0d6fefaf9": {
+   "title": "US Power Giant NRG Reveals Customer Data Theft",
+   "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+   "source": "SecurityWeek",
+   "date": "2026-12-07T12:49:10+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek .",
+   "why": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier."
+  },
+  "cyber-e33ba0228e": {
+   "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+   "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+   "source": "SecurityWeek",
+   "date": "2026-12-07T12:00:38+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek .",
+   "why": "Hackers exploited a vulnerability in third-party, open source software to access its systems."
+  },
+  "cyber-2bbe318f7c": {
+   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+   "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+   "source": "SecurityWeek",
+   "date": "2026-12-07T11:03:36+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on Secur",
+   "why": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with..."
+  },
+  "cyber-f00ae0f654": {
+   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "date": "2026-12-07T10:49:47+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server. The post Critical PingIDM Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+   "why": "The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server."
+  },
+  "cyber-a461da2caa": {
+   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+   "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+   "source": "SecurityWeek",
+   "date": "2026-12-07T09:35:00+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+   "why": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers..."
+  },
+  "cyber-7fdfeff710": {
+   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+   "source": "SecurityWeek",
+   "date": "2026-12-07T07:48:45+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek .",
+   "why": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf."
+  },
+  "cyber-cd02a77fd4": {
+   "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+   "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "source": "SecurityWeek",
+   "date": "2026-12-05T18:48:22+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first o",
+   "why": "She urged developers to open their labs and technologies to testing and keep humans involved in all key..."
+  },
+  "cyber-74de8baae4": {
+   "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+   "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+   "source": "SecurityWeek",
+   "date": "2026-12-04T15:13:53+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, A",
+   "why": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI..."
+  },
+  "cyber-6200219baf": {
+   "title": "Privacy Violations in LLMs",
+   "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+   "source": "Schneier on Security",
+   "date": "2026-12-07T12:03:20+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches,",
+   "why": "Turns out LLMs regularly violate privacy : We sent nearly two million AI prompts containing unique, trackable..."
+  },
+  "cyber-d341a5302e": {
+   "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+   "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+   "source": "Schneier on Security",
+   "date": "2026-12-04T22:03:12+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
+   "why": "The two have an interesting history ."
+  },
+  "cyber-b15295eb6d": {
+   "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+   "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+   "source": "Schneier on Security",
+   "date": "2026-12-04T12:02:30+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: “SØPHIA observes wireless information available to your phone. Some drones, cameras, ve",
+   "why": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More..."
+  },
+  "ai-7afd873653": {
+   "title": "Welcome to the age of AI paranoia",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+   "source": "The Verge AI",
+   "date": "2026-12-07T07:30:00-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when th",
+   "why": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support..."
+  },
+  "ai-de9e873ad9": {
+   "title": "Apple could build an App Store for AI agents",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "source": "The Verge AI",
+   "date": "2026-12-06T14:11:59-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of t",
+   "why": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with..."
+  },
+  "ai-59c6f2f7c7": {
+   "title": "YouTube is demonetizing AI music",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "source": "The Verge AI",
+   "date": "2026-12-06T11:21:15-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools",
+   "why": "YouTube is demonetizing AI-generated music across its platforms."
+  },
+  "ai-f9c8f6bb2c": {
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "source": "The Verge AI",
+   "date": "2026-12-05T17:46:47-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have",
+   "why": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced..."
+  },
+  "ai-aa094c6772": {
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "source": "The Verge AI",
+   "date": "2026-12-05T14:49:32-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptograph",
+   "why": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the..."
+  },
+  "ai-84099a80f3": {
+   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "source": "The Verge AI",
+   "date": "2026-12-05T10:00:00-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots an",
+   "why": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver..."
+  },
+  "ai-4e02ed2490": {
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "source": "The Verge AI",
+   "date": "2026-12-04T13:45:03-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the heari",
+   "why": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now."
+  },
+  "ai-3acae8b228": {
+   "title": "DoorDash systems were hacked using ‘automated AI tools’",
+   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "source": "The Verge AI",
+   "date": "2026-12-04T08:57:34-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems u",
+   "why": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being..."
+  },
+  "ai-d344f88211": {
+   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "source": "The Verge AI",
+   "date": "2026-12-04T07:00:00-05:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The la",
+   "why": "AI-generated video isn't real."
+  },
+  "ai-1a18577788": {
+   "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+   "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+   "source": "Ars Technica AI",
+   "date": "2026-12-07T17:52:54+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+   "why": "Admission highlights how Steam's AI disclosure rules can be insufficient."
+  },
+  "ai-8a585589d4": {
+   "title": "Ars Live: How to make sure AI benefits society",
+   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "source": "Ars Technica AI",
+   "date": "2026-12-07T16:00:39+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+   "why": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+  },
+  "ai-4c56423b6e": {
+   "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+   "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+   "source": "Ars Technica AI",
+   "date": "2026-12-07T14:27:44+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+   "why": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen."
+  },
+  "ai-75242ab176": {
+   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+   "source": "Ars Technica AI",
+   "date": "2026-12-04T20:37:49+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+   "why": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”"
+  },
+  "ai-dde32f4c69": {
+   "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-07T15:47:33+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+   "why": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a..."
+  },
+  "ai-89b592d257": {
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-07T14:09:15+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+   "why": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
+  },
+  "ai-9f4d02c551": {
+   "title": "Cohere updates its open-source transcription model, launches a nano version",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-07T14:00:00+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+   "why": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation"
+  },
+  "ai-768d5fffc4": {
+   "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-07T13:00:00+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+   "why": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+  },
+  "ai-7e6dd98f87": {
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-06T21:42:49+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+   "why": "Anything is recommending that its app-building customers migrate to rival Replit."
+  },
+  "ai-57f715b733": {
+   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-06T21:03:40+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "This was probably inevitable.",
+   "why": "This was probably inevitable."
+  },
+  "ai-2a38e38936": {
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-06T20:29:22+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+   "why": "The U.S."
+  },
+  "ai-fb3623615b": {
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-06T16:32:36+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+   "why": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as..."
+  },
+  "ai-4e3a8ed43e": {
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-05T20:22:40+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "why": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at..."
+  },
+  "ai-7a276583ac": {
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-05T18:51:03+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "why": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+  },
+  "ai-779e4d3c7e": {
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "source": "MIT Technology Review AI",
+   "date": "2026-12-07T11:21:08+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he to",
+   "why": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than..."
+  },
+  "ai-819f28e69b": {
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "source": "OpenAI News",
+   "date": "2026-12-05T09:00:00+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "why": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s..."
+  },
+  "ai-9d20888656": {
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "source": "OpenAI News",
+   "date": "2026-12-04T16:00:00+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "why": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user..."
+  },
+  "ai-6c7d117aaa": {
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "source": "OpenAI News",
+   "date": "2026-12-04T00:00:00+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "why": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for..."
+  },
+  "crypto-499cce5bbd": {
+   "title": "MERIDIAN-v3.1: A Toroid-Inspired Block Cipher, Hash Function and AEAD for Constrained",
+   "url": "https://eprint.iacr.org/2026/856",
+   "source": "IACR ePrint",
+   "date": "2026-05-01T10:48:14+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "MERIDIAN-v3.1 is a family built from one round function: a 16-round block cipher with the AES-128 interface and the FIPS-197 S-box, keyless permutations P₂, P₄ and the 32-round P₄×, sponge hashes Hash-256 (P₄) and Hash-5",
+   "why": "MERIDIAN-v3.1 is a family built from one round function: a 16-round block cipher with the AES-128 interface..."
+  },
+  "crypto-2a504ad7b0": {
+   "title": "A gentle introduction to lattice-based cryptography",
+   "url": "https://eprint.iacr.org/2026/1098",
+   "source": "IACR ePrint",
+   "date": "2026-05-29T13:08:16+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "We present four quantum-safe schemes: the Kyber (ML-KEM) and FrodoKEM key encapsulation mechanisms, and the Dilithium (ML-DSA) and Falcon (FN-DSA) signature schemes. We also develop the mathematical background on lattice",
+   "why": "We present four quantum-safe schemes: the Kyber (ML-KEM) and FrodoKEM key encapsulation mechanisms, and the..."
+  },
+  "crypto-25e0878ec5": {
+   "title": "That’s AmorE: Amortized Efficiency for Pairing Delegation",
+   "url": "https://eprint.iacr.org/2025/542",
+   "source": "IACR ePrint",
+   "date": "2025-03-24T08:16:00+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Over two decades since their introduction in 2005, all major verifiable pairing delegation protocols for public inputs have been designed to ensure unconditional security. However, we note that a delegation protocol invo",
+   "why": "Over two decades since their introduction in 2005, all major verifiable pairing delegation protocols for..."
+  },
+  "crypto-110eeca2f4": {
+   "title": "ZKPoSP: Post-Quantum Zero-Knowledge Proofs for Hierarchical Deterministic Wallets",
+   "url": "https://eprint.iacr.org/2026/1508",
+   "source": "IACR ePrint",
+   "date": "2026-07-23T19:28:41+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Hierarchical deterministic wallets (HDWs) derive multiple cryptographic keys from a single seed, but their elliptic-curve signatures are vulnerable to quantum adversaries. We present ZKPoSP (Zero-Knowledge Proof of Seed",
+   "why": "Hierarchical deterministic wallets (HDWs) derive multiple cryptographic keys from a single seed, but their..."
+  },
+  "crypto-9b2d5ce2b2": {
+   "title": "Frontdoors, Not Backdoors: Accountable Anonymity for National Digital Identity",
+   "url": "https://eprint.iacr.org/2026/389",
+   "source": "IACR ePrint",
+   "date": "2026-02-25T13:22:45+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Switzerland and the EU are about to deploy digital identity wallets, the Swiss e-ID and the EUDI wallet respectively. Both aim for unlinkable credential presentations, indicating the need for anonymous credentials (ACs).",
+   "why": "Switzerland and the EU are about to deploy digital identity wallets, the Swiss e-ID and the EUDI wallet..."
+  },
+  "crypto-ae48e04068": {
+   "title": "HE-based On-the-Fly MPC, Revisited: Universal Composability, Approximate and Imperfect Computation, Circuit Privacy",
+   "url": "https://eprint.iacr.org/2025/1845",
+   "source": "IACR ePrint",
+   "date": "2025-10-06T14:10:50+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "On-the-fly multi-party computation (OtF-MPC, López-Alt, Tromer, and Vaikuntanathan, STOC 2012) allows clients to join a computation dynamically without remaining online, while outsourcing the computation to an untrusted",
+   "why": "On-the-fly multi-party computation (OtF-MPC, López-Alt, Tromer, and Vaikuntanathan, STOC 2012) allows clients..."
+  },
+  "crypto-82a0993fd6": {
+   "title": "Witness Encryption from Merkle Puzzles",
+   "url": "https://eprint.iacr.org/2026/3124",
+   "source": "IACR ePrint",
+   "date": "2026-11-30T08:54:56+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Recent advances in cryptanalysis have drawn fresh attention to the assumptions underlying public-key cryptography, and we would like to base cryptography on the weakest assumptions we can. How much of public-key cryptogr",
+   "why": "Recent advances in cryptanalysis have drawn fresh attention to the assumptions underlying public-key..."
+  },
+  "crypto-0eb37636e8": {
+   "title": "Distributed Key Generation for NTRU",
+   "url": "https://eprint.iacr.org/2026/1854",
+   "source": "IACR ePrint",
+   "date": "2026-09-01T13:53:15+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "NTRU-based encryption enjoys compact keys and ciphertexts and admits non-interactive distributed decryption, making it an attractive basis for threshold encryption with applications to threshold FHE, threshold signatures",
+   "why": "NTRU-based encryption enjoys compact keys and ciphertexts and admits non-interactive distributed decryption..."
+  },
+  "crypto-756d75fb6a": {
+   "title": "Decoding Pseudorandom Code Obliviously",
+   "url": "https://eprint.iacr.org/2026/3164",
+   "source": "IACR ePrint",
+   "date": "2026-12-02T06:16:10+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Pseudorandom codes (PRCs) enable cryptographic watermarking for large language models (LLMs), but decoding, and so watermark detection, is designated-verifier: either the key goes to every verifier, or verification becom",
+   "why": "Pseudorandom codes (PRCs) enable cryptographic watermarking for large language models (LLMs), but decoding..."
+  },
+  "crypto-ccf140c3af": {
+   "title": "Turning the Collatz Wheel: A Memory-Hard Password Hash Built from the 3x + 1 Step Alone",
+   "url": "https://eprint.iacr.org/2025/1606",
+   "source": "IACR ePrint",
+   "date": "2025-09-07T08:28:43+00:00",
+   "added": "2026-12-07T18:07:51.793920+00:00",
+   "summary": "Several hash functions have been proposed that rely on the Collatz (3x+ 1) map and argue that the open Collatz conjecture makes them hard to invert. That argument fails: a fixed number of Collatz steps is easy to invert,",
+   "why": "Several hash functions have been proposed that rely on the Collatz (3x+ 1) map and argue that the open..."
+  }
+ },
+ "order": {
+  "cyber": [
+   "cyber-1",
+   "cyber-2",
+   "cyber-3",
+   "cyber-4",
+   "cyber-5",
+   "cyber-6",
+   "cyber-7",
+   "cyber-8",
+   "cyber-9",
+   "cyber-10",
+   "cyber-11",
+   "cyber-12",
+   "cyber-7314e865e7",
+   "cyber-b504084c2a",
+   "cyber-a0af4d1667",
+   "cyber-dbeb687fab",
+   "cyber-381eed9889",
+   "cyber-34918c2b61",
+   "cyber-3b430939e2",
+   "cyber-175842816a",
+   "cyber-6ae8a11f2d",
+   "cyber-9998d6f06f",
+   "cyber-631f88bf45",
+   "cyber-c9d2f44c8b",
+   "cyber-6c38d75cea",
+   "cyber-777a209e99",
+   "cyber-bfb0c9bfc3",
+   "cyber-b5a34f8a3f",
+   "cyber-deae6cc56a",
+   "cyber-a969e486a7",
+   "cyber-ae9e903063",
+   "cyber-4cc3a8ef7f",
+   "cyber-eba0688493",
+   "cyber-b8589ea3fe",
+   "cyber-e227e9a91a",
+   "cyber-443d24a584",
+   "cyber-1390fd428f",
+   "cyber-1d57e0dd38",
+   "cyber-363403d277",
+   "cyber-2859342fb0",
+   "cyber-138887a2ef",
+   "cyber-96c0b2e9be",
+   "cyber-ec95402e44",
+   "cyber-a4330164b8",
+   "cyber-21cec63788",
+   "cyber-a8d91b3007",
+   "cyber-50afcaf81d",
+   "cyber-adfec11ac3",
+   "cyber-2ce1bfce29",
+   "cyber-1e1c5e767d",
+   "cyber-784b618051",
+   "cyber-70d763dd11",
+   "cyber-4df7c60d90",
+   "cyber-bad1ff8f8e",
+   "cyber-d4c9551921",
+   "cyber-c1f1a6b542",
+   "cyber-bbf24016da",
+   "cyber-1d7f5690f8",
+   "cyber-228aa6490b",
+   "cyber-6bc3eb69a2",
+   "cyber-dabedca5e8",
+   "cyber-be05db5493",
+   "cyber-88fbf62a11",
+   "cyber-0208bd2989",
+   "cyber-be01ac543a",
+   "cyber-385687bc8c",
+   "cyber-e0d6fefaf9",
+   "cyber-e33ba0228e",
+   "cyber-2bbe318f7c",
+   "cyber-f00ae0f654",
+   "cyber-a461da2caa",
+   "cyber-7fdfeff710",
+   "cyber-cd02a77fd4",
+   "cyber-74de8baae4",
+   "cyber-6200219baf",
+   "cyber-d341a5302e",
+   "cyber-b15295eb6d"
+  ],
+  "ai": [
+   "ai-1",
+   "ai-2",
+   "ai-3",
+   "ai-4",
+   "ai-5",
+   "ai-6",
+   "ai-7",
+   "ai-8",
+   "ai-9",
+   "ai-10",
+   "ai-11",
+   "ai-12",
+   "ai-868471174b",
+   "ai-fedddc2226",
+   "ai-016489a39a",
+   "ai-09a2823483",
+   "ai-20e06bbc9f",
+   "ai-79ba6ee54a",
+   "ai-d56b770f5c",
+   "ai-73df32e1d0",
+   "ai-2f48306cef",
+   "ai-cdef79e1a2",
+   "ai-d2139d06df",
+   "ai-81c9ea626a",
+   "ai-75b8ecfe3c",
+   "ai-eed62689a4",
+   "ai-220a84b332",
+   "ai-7b7cb44d5b",
+   "ai-3b89e611a9",
+   "ai-ce707188aa",
+   "ai-1d79f058f2",
+   "ai-5bb94bf723",
+   "ai-22a8b089e6",
+   "ai-87b7d18bd6",
+   "ai-0225cf326d",
+   "ai-ab55ebcb78",
+   "ai-c8c168b002",
+   "ai-274e258bfc",
+   "ai-007047ad19",
+   "ai-5c07723381",
+   "ai-ec02305e0a",
+   "ai-cf4c73d793",
+   "ai-66a22631f3",
+   "ai-f2921a4160",
+   "ai-94e1925493",
+   "ai-a7ba952ed8",
+   "ai-97eeb16efc",
+   "ai-257bab04e1",
+   "ai-f9f78bf750",
+   "ai-472e764eb8",
+   "ai-e97fae5485",
+   "ai-30d256445c",
+   "ai-b76bbd0cca",
+   "ai-c3f4a4d6dd",
+   "ai-574d73863e",
+   "ai-56ed04547c",
+   "ai-7afd873653",
+   "ai-de9e873ad9",
+   "ai-59c6f2f7c7",
+   "ai-f9c8f6bb2c",
+   "ai-aa094c6772",
+   "ai-84099a80f3",
+   "ai-4e02ed2490",
+   "ai-3acae8b228",
+   "ai-d344f88211",
+   "ai-1a18577788",
+   "ai-8a585589d4",
+   "ai-4c56423b6e",
+   "ai-75242ab176",
+   "ai-dde32f4c69",
+   "ai-89b592d257",
+   "ai-9f4d02c551",
+   "ai-768d5fffc4",
+   "ai-7e6dd98f87",
+   "ai-57f715b733",
+   "ai-2a38e38936",
+   "ai-fb3623615b",
+   "ai-4e3a8ed43e",
+   "ai-7a276583ac",
+   "ai-779e4d3c7e",
+   "ai-819f28e69b",
+   "ai-9d20888656",
+   "ai-6c7d117aaa"
+  ],
+  "crypto": [
+   "crypto-1",
+   "crypto-2",
+   "crypto-3",
+   "crypto-4",
+   "crypto-5",
+   "crypto-6",
+   "crypto-7",
+   "crypto-8",
+   "crypto-9",
+   "crypto-10",
+   "crypto-11",
+   "crypto-12",
+   "crypto-085e5e417e",
+   "crypto-5b942aafad",
+   "crypto-e573e2acdb",
+   "crypto-b2ef3d864f",
+   "crypto-ca4a34330d",
+   "crypto-b5c0ed379f",
+   "crypto-7221f825f4",
+   "crypto-6417e9fad6",
+   "crypto-c665c903ac",
+   "crypto-a997948e8a",
+   "crypto-495012e157",
+   "crypto-277849d6c9",
+   "crypto-f5525053fa",
+   "crypto-9f26b7c5d7",
+   "crypto-26ab49e487",
+   "crypto-71b5e746d9",
+   "crypto-97f2b8403b",
+   "crypto-1f5f949117",
+   "crypto-9c1ad5d23b",
+   "crypto-7d9edb7c94",
+   "crypto-499cce5bbd",
+   "crypto-2a504ad7b0",
+   "crypto-25e0878ec5",
+   "crypto-110eeca2f4",
+   "crypto-9b2d5ce2b2",
+   "crypto-ae48e04068",
+   "crypto-82a0993fd6",
+   "crypto-0eb37636e8",
+   "crypto-756d75fb6a",
+   "crypto-ccf140c3af"
+  ]
+ },
+ "top": [
+  {
+   "ref": "cyber-2859342fb0",
+   "topic": "Cybersecurity",
+   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "source": "The Hacker News",
+   "date": "2026-12-07T21:42:42+05:30",
+   "why": "How much can go wrong while you're doing everything you're supposed to?",
+   "picked": "2026-12-07",
+   "id": "top-1"
+  },
+  {
+   "ref": "ai-1a18577788",
+   "topic": "AI",
+   "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+   "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+   "source": "Ars Technica AI",
+   "date": "2026-12-07T17:52:54+00:00",
+   "why": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+   "picked": "2026-12-07",
+   "id": "top-2"
+  },
+  {
+   "ref": "crypto-1",
+   "topic": "Cryptography",
+   "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "source": "Schneier on Security",
+   "date": "2026-12-03T12:25:37+00:00",
+   "why": "The NSA telling agencies to move now to quantum-safe encryption is a rare, urgent signal.",
+   "picked": "2026-12-07",
+   "id": "top-3"
+  }
+ ],
+ "tophist": [
+  {
+   "date": "2026-12-03T12:33:36+05:30",
+   "picked": "2026-12-03",
+   "ref": "cyber-443d24a584",
+   "source": "The Hacker News",
+   "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+   "topic": "Cybersecurity",
+   "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+   "why": "The NSA is telling national security systems to move to quantum-safe encryption now. It is the clearest sign yet that AI is changing what counts as secure.",
+   "id": "th-2026-12-03-1",
+   "rank": 1
+  },
+  {
+   "date": "2026-12-03T20:08:48-05:00",
+   "picked": "2026-12-03",
+   "ref": "cyber-7",
+   "source": "BleepingComputer",
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "topic": "Cybersecurity",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "why": "A well-known consumer brand was breached with automated AI tools. This is the new normal for attackers: faster and cheaper.",
+   "id": "th-2026-12-03-2",
+   "rank": 2
+  },
+  {
+   "date": "2026-12-04T00:35:52+00:00",
+   "picked": "2026-12-03",
+   "ref": "ai-1",
+   "source": "TechCrunch AI",
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "topic": "AI",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "why": "Nvidia's chief faced bipartisan pressure over chip smuggling to China. The outcome could reshape export rules for the whole AI industry.",
+   "id": "th-2026-12-03-3",
+   "rank": 3
+  }
+ ],
+ "meta": {
+  "updated": "2026-12-07T18:07:51.793920+00:00"
+ }
+}
