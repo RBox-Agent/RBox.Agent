@@ -120,14 +120,16 @@ def summ(s):
     return s
 
 def auto_why(summary):
-    """Mechanical why line: first sentence of the feed summary, ~110 chars."""
+    """Mechanical why line: the lead sentence of the feed summary, ~110 chars.
+    Returns (why, rest) where rest is the remainder of the summary, so the
+    page never shows the same sentence twice."""
     s = (summary or "").strip()
-    if not s: return ""
+    if not s: return "", ""
     m = re.split(r"(?<=[.!?])\s+", s, maxsplit=1)
-    w = m[0].strip()
+    w, rest = m[0].strip(), (m[1].strip() if len(m) > 1 else "")
     if len(w) > 110:
-        w = w[:110]; w = w[:w.rfind(" ")].rstrip(" ,;:") + "..."
-    return w
+        return "", s  # lead sentence too long to lead with; show summary only
+    return w, rest
 
 def load_archive():
     path = os.path.join(DATA, "archive.json")
@@ -184,7 +186,9 @@ def main():
                 nid = f"{coll}-{hashlib.sha1(k.encode()).hexdigest()[:10]}"
                 props = {"title": html.unescape(it["title"]), "url": it["url"], "source": it["source"],
                          "date": it["date"] or "", "added": now.isoformat(), "summary": summ(it["summary"])}
-                props["why"] = auto_why(props["summary"])
+                w, rest = auto_why(props["summary"])
+                props["why"] = w
+                if rest: props["summary"] = rest
                 arch["items"][nid] = props
                 arch["order"][coll].append(nid)
                 new_items.append({"id": nid, "collection": coll, "props": props})
