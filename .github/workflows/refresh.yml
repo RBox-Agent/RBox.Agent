@@ -2,6 +2,7 @@ name: refresh
 on:
   schedule:
     - cron: '20 16 * * *'
+    - cron: '50 16 * * *'
   workflow_dispatch:
 concurrency:
   group: pages
