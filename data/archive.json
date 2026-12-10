@@ -3023,6 +3023,600 @@
    "added": "2026-12-09T17:51:51.657109+00:00",
    "summary": "Trapdoor delegation is a fundamental technique for constructing lattice-based hierarchical identity-based encryption (HIBE). Existing lattice basis delegation techniques require the storage and manipulation of a short la",
    "why": ""
+  },
+  "cyber-7e2d51d3e3": {
+   "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+   "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T21:53:21+05:30",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel featu",
+   "why": ""
+  },
+  "cyber-1cd8bdcd92": {
+   "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T19:30:57+05:30",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142",
+   "why": ""
+  },
+  "cyber-11f6e9ca51": {
+   "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+   "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T16:49:29+05:30",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitde",
+   "why": "Your security team sees PowerShell running on an endpoint."
+  },
+  "cyber-9c30a7e475": {
+   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+   "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T16:15:54+05:30",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake C",
+   "why": ""
+  },
+  "cyber-921bc8301b": {
+   "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+   "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T12:57:01+05:30",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/",
+   "why": ""
+  },
+  "cyber-5023c3acf9": {
+   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+   "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T12:11:22+05:30",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an explo",
+   "why": ""
+  },
+  "cyber-d9556e3858": {
+   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T11:55:53+05:30",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3",
+   "why": ""
+  },
+  "cyber-226662514f": {
+   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+   "source": "The Hacker News",
+   "date": "2026-12-10T11:50:08+05:30",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5",
+   "why": ""
+  },
+  "cyber-9bb4bb039a": {
+   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+   "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+   "source": "The Hacker News",
+   "date": "2026-12-09T22:58:54+05:30",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point",
+   "why": ""
+  },
+  "cyber-b602cb807d": {
+   "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
+   "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
+   "source": "The Record",
+   "date": "2026-12-10T17:09:00+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Jamie Raskin of Maryland asked him to appear before the committee by the end of the year.",
+   "why": "In a letter addressed to Patel on Wednesday, Rep."
+  },
+  "cyber-e4915617cb": {
+   "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+   "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+   "source": "The Record",
+   "date": "2026-12-10T14:21:00+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "The Swiss company confirmed a data breach but did not offer more specifics.",
+   "why": "Two cybercrime groups claimed data breaches of food and beverage giant Nestlé."
+  },
+  "cyber-82e3c5a66d": {
+   "title": "Major Australian grocery chain takes down online platforms following cyber incident",
+   "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
+   "source": "The Record",
+   "date": "2026-12-10T14:10:00+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "The company’s CEO said at a press conference that there is no timeframe for when systems will be restored.",
+   "why": "The company’s CEO said at a press conference that there is no timeframe for when systems will be restored."
+  },
+  "cyber-e8a306d3c5": {
+   "title": "GCHQ’s recruitment problem is getting worse, watchdog figures show",
+   "url": "https://therecord.media/gchq-recruitment-problem-getting-worse",
+   "source": "The Record",
+   "date": "2026-12-10T13:30:00+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "The data marks the third consecutive year GCHQ has lowered its recruitment target due to challenges, according to previous Intelligence and Security Committee of Parliament reports.",
+   "why": ""
+  },
+  "cyber-f6bf0aa00d": {
+   "title": "German police dismantle Chaos ransomware network, four arrested in Ukraine",
+   "url": "https://therecord.media/germany-ransomware-blacksuit-chaos",
+   "source": "The Record",
+   "date": "2026-12-10T13:30:00+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Ukrainian cyber police arrested four suspected members of the notorious Chaos ransomware gang as part of an international operation that also saw German police take down the group's infrastructure.",
+   "why": ""
+  },
+  "cyber-58c12e3509": {
+   "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+   "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T12:28:06-05:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-",
+   "why": ""
+  },
+  "cyber-1b4bccb24b": {
+   "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T12:14:11-05:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer.",
+   "why": ""
+  },
+  "cyber-8a43ae485f": {
+   "title": "Nestlé confirms cyberattack impacting customer, partner data",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T09:04:41-05:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners.",
+   "why": ""
+  },
+  "cyber-d58652ac5f": {
+   "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+   "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T07:15:11-05:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web.",
+   "why": ""
+  },
+  "cyber-df22a9d614": {
+   "title": "Microsoft fixes printing issues triggered by security updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T05:52:26-05:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates.",
+   "why": ""
+  },
+  "cyber-ac4ec9df42": {
+   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T04:44:22-05:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways.",
+   "why": ""
+  },
+  "cyber-2de731469d": {
+   "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T03:40:20-05:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices.",
+   "why": ""
+  },
+  "cyber-25fc8b9aac": {
+   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+   "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T03:01:11-05:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe",
+   "why": ""
+  },
+  "cyber-f0b131cc96": {
+   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-10T02:35:31-05:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday.",
+   "why": ""
+  },
+  "cyber-7082737e31": {
+   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "source": "BleepingComputer",
+   "date": "2026-12-09T18:05:10-05:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed",
+   "why": ""
+  },
+  "cyber-6e7bcf755d": {
+   "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+   "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+   "source": "SecurityWeek",
+   "date": "2026-12-10T15:31:31+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek .",
+   "why": ""
+  },
+  "cyber-e6ae7f1c34": {
+   "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+   "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+   "source": "SecurityWeek",
+   "date": "2026-12-10T14:28:05+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges. The post Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV appeared first on SecurityWee",
+   "why": ""
+  },
+  "cyber-8eae96fc4d": {
+   "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+   "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
+   "source": "SecurityWeek",
+   "date": "2026-12-10T13:25:16+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data. The post Nestle Confirms Hackers Accessed Employee and Consumer Data appeared first on S",
+   "why": ""
+  },
+  "cyber-8c38dd4fa8": {
+   "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+   "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+   "source": "SecurityWeek",
+   "date": "2026-12-10T12:29:25+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit at Least 17 States’ Unemployment Sys",
+   "why": ""
+  },
+  "cyber-6f30424cde": {
+   "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+   "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+   "source": "SecurityWeek",
+   "date": "2026-12-10T12:14:25+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on Security",
+   "why": ""
+  },
+  "cyber-f736c066a4": {
+   "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+   "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+   "source": "SecurityWeek",
+   "date": "2026-12-10T11:32:54+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on Securi",
+   "why": ""
+  },
+  "cyber-2f1e97e891": {
+   "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
+   "url": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/",
+   "source": "SecurityWeek",
+   "date": "2026-12-10T11:00:00+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. The post 2027 Prediction: Th",
+   "why": ""
+  },
+  "cyber-a5b7fa14d0": {
+   "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+   "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+   "source": "SecurityWeek",
+   "date": "2026-12-10T10:47:11+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .",
+   "why": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks."
+  },
+  "cyber-806bc4b67d": {
+   "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
+   "url": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
+   "source": "SecurityWeek",
+   "date": "2026-12-10T10:00:00+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek .",
+   "why": "The critical infrastructure security company extends its access controls to enterprise AI agents."
+  },
+  "cyber-24029b53e4": {
+   "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+   "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+   "source": "SecurityWeek",
+   "date": "2026-12-10T07:40:54+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnera",
+   "why": ""
+  },
+  "cyber-18bd58b2a1": {
+   "title": "Character.ai Wants to Sell Its Personal Data",
+   "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
+   "source": "Schneier on Security",
+   "date": "2026-12-10T12:03:43+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "A coalition of state attorneys general are suing to block the sale. This is not the first time we’ve seen data as",
+   "why": "The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts."
+  },
+  "ai-59b6da0468": {
+   "title": "Cryptography for normies",
+   "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+   "source": "The Verge AI",
+   "date": "2026-12-10T12:37:01-05:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcemen",
+   "why": ""
+  },
+  "ai-f85277cb2d": {
+   "title": "Meet the man who designed Anthropic’s wild corporate structure",
+   "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+   "source": "The Verge AI",
+   "date": "2026-12-10T10:00:00-05:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the",
+   "why": ""
+  },
+  "ai-85003d960b": {
+   "title": "I wore Google’s trendy new AI glasses for a week",
+   "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+   "source": "The Verge AI",
+   "date": "2026-12-10T09:00:00-05:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few ne",
+   "why": ""
+  },
+  "ai-ec8b3cc9d9": {
+   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "source": "The Verge AI",
+   "date": "2026-12-09T18:19:04-05:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account a",
+   "why": ""
+  },
+  "ai-f7dad23ebb": {
+   "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+   "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+   "source": "The Verge AI",
+   "date": "2026-12-09T13:20:18-05:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed",
+   "why": ""
+  },
+  "ai-a53e8e7f73": {
+   "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+   "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+   "source": "Ars Technica AI",
+   "date": "2026-12-10T17:25:57+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+   "why": "Google's model upgrade promises faster and better answers in Gemini Notebook."
+  },
+  "ai-632d89193a": {
+   "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+   "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+   "source": "Ars Technica AI",
+   "date": "2026-12-09T21:15:28+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+   "why": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps."
+  },
+  "ai-6ea6e0d3bf": {
+   "title": "Instinct brings its AI agent to Google Messages with RCS support",
+   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-10T16:39:55+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+   "why": ""
+  },
+  "ai-3ce54a81c8": {
+   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-10T16:00:00+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+   "why": ""
+  },
+  "ai-8474899cf0": {
+   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-10T15:20:13+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+   "why": ""
+  },
+  "ai-77e51cc4a0": {
+   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-10T14:58:02+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+   "why": ""
+  },
+  "ai-5581819638": {
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-10T13:00:00+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+   "why": ""
+  },
+  "ai-0ecba7bc17": {
+   "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-10T02:00:00+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+   "why": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
+  },
+  "ai-31333bd81b": {
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-10T00:38:14+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+   "why": ""
+  },
+  "ai-ce6623aceb": {
+   "title": "Former product chief at X launches trust infrastructure startup called Foil",
+   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-09T22:26:39+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+   "why": ""
+  },
+  "ai-386249681c": {
+   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-09T22:19:32+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+   "why": ""
+  },
+  "ai-f4d0bb4938": {
+   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-09T21:48:56+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+   "why": ""
+  },
+  "ai-6038bf24f1": {
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "source": "OpenAI News",
+   "date": "2026-12-10T15:00:00+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "The goal is to help stalled housing projects in San Francisco break ground.",
+   "why": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund."
+  },
+  "ai-26704865ba": {
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "source": "OpenAI News",
+   "date": "2026-12-10T14:00:00+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Learn how to secure your account, manage data, and report concerns.",
+   "why": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI."
+  },
+  "ai-550e879ddd": {
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "source": "OpenAI News",
+   "date": "2026-12-09T18:00:00+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "why": ""
+  },
+  "ai-e76431827b": {
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "source": "OpenAI News",
+   "date": "2026-12-09T09:00:00+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Explore the findings, methodology and limits.",
+   "why": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries."
+  },
+  "crypto-a1a3c1add2": {
+   "title": "Private Delegation of (Non-)Membership Proof Updates in Cryptographic Accumulators",
+   "url": "https://eprint.iacr.org/2026/832",
+   "source": "IACR ePrint",
+   "date": "2026-04-28T10:36:03+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "A universal, dynamic accumulator is a verifiable data structure that compresses a set of elements (e.g., unspent coins, issued public key certificates, etc.) into a succinct digest while supporting addition and deletion",
+   "why": ""
+  },
+  "crypto-9e48ab7ef7": {
+   "title": "Concurrently Secure Compact Blind Signatures from Standard Lattice Assumptions",
+   "url": "https://eprint.iacr.org/2026/1690",
+   "source": "IACR ePrint",
+   "date": "2026-08-14T12:07:14+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "A blind signature scheme allows a user to interact with a signer to obtain a valid signature on a message, while ensuring that the signer cannot learn any information on the message being signed, nor link a given couple",
+   "why": ""
+  },
+  "crypto-435b411f20": {
+   "title": "Deterministic State Machines as Guarded Linear Constraint Systems: Double-spend prevention as a state property",
+   "url": "https://eprint.iacr.org/2025/592",
+   "source": "IACR ePrint",
+   "date": "2025-04-01T18:03:39+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "We present a model of the Deterministic State Machine (DSM) as a guarded linear constraint system, in which state transitions are forward only. Unlike blockchain based designs, the DSM design does not require a blockchai",
+   "why": ""
+  },
+  "crypto-393a66df25": {
+   "title": "Concretely Accelerating the Claw-Search Attack on the Endomorphism Ring Problem",
+   "url": "https://eprint.iacr.org/2026/3138",
+   "source": "IACR ePrint",
+   "date": "2026-12-01T02:15:05+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Wesolowski recently showed that the endomorphism ring problem (EndRing) can be solved in time and memory $p^{1/3+o(1)}$, leaving its concrete cost open. In this work, we show that this cost is dominated by root-finding f",
+   "why": ""
+  },
+  "crypto-4f62872eb5": {
+   "title": "Revisiting Hash-ECB-Hash Enciphering: Plaintext Recovery Attacks on PEP and TET",
+   "url": "https://eprint.iacr.org/2026/2691",
+   "source": "IACR ePrint",
+   "date": "2026-10-30T05:25:48+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Storage encryption motivates tweakable enciphering schemes, which encrypt entire multi-block data units without length expansion and use a public tweak to identify their context. We revisit PEP (FSE 2006) and TET (CRYPTO",
+   "why": ""
+  },
+  "crypto-ab89b97503": {
+   "title": "Multi-Party Distributed Point Functions with Polylogarithmic Key Size from Invariants of Matrices",
+   "url": "https://eprint.iacr.org/2025/978",
+   "source": "IACR ePrint",
+   "date": "2025-05-28T10:28:38+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Distributed point functions (DPFs), introduced in 2014, are a widely used primitive in secure computation for a wide variety of applications. However, until recently, constructions for DPFs with polylogarithmic keys were",
+   "why": ""
+  },
+  "crypto-72ec7e2d49": {
+   "title": "Adaptor Signature Schemes with Deniable Presignatures",
+   "url": "https://eprint.iacr.org/2026/873",
+   "source": "IACR ePrint",
+   "date": "2026-05-05T06:18:03+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "An adaptor signature scheme can be seen as committing to a signature using an NP statement, in such a way that (1) the commitment, called a presignature, is verifiable, (2) the corresponding witness enables opening the c",
+   "why": ""
+  },
+  "crypto-17e367b468": {
+   "title": "Chosen-Ciphertext Security for Functional Encryption with Multiple Users",
+   "url": "https://eprint.iacr.org/2025/025",
+   "source": "IACR ePrint",
+   "date": "2025-01-07T23:35:14+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Functional Encryption (FE) is a powerful cryptographic primitive that allows for fine-grained computation over encrypted data. Notions of FE in the multi-user setting (Goldwasser et al. at Eurocrypt’14; Chotard et al. at",
+   "why": ""
+  },
+  "crypto-787a6130f3": {
+   "title": "BMuSig-L: Blind Multi-Signature from Lattice",
+   "url": "https://eprint.iacr.org/2026/2894",
+   "source": "IACR ePrint",
+   "date": "2026-11-14T13:12:55+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "Blind signatures and multi-signatures are two fundamental cryptographic primitives for privacy-preserving decentralized protocols. A blind signature enables a user to obtain a signature on a message from a signer while k",
+   "why": ""
+  },
+  "crypto-eb39237173": {
+   "title": "A Dual-Enhanced Two-Stage Algebraic Algorithm for LWE: New Polynomial Construction and Resultant-Based Solving",
+   "url": "https://eprint.iacr.org/2026/688",
+   "source": "IACR ePrint",
+   "date": "2026-04-08T07:27:14+00:00",
+   "added": "2026-12-10T17:54:49.196788+00:00",
+   "summary": "The Learning with Errors (LWE) problem underpins numerous post-quantum cryptographic schemes, including the NIST-selected CRYSTALS-KYBER and CRYSTALS-DILITHIUM. Traditional algebraic attacks on LWE typically construct an",
+   "why": ""
   }
  },
  "order": {
@@ -3171,7 +3765,42 @@
    "cyber-5cf9bb20c6",
    "cyber-ead675e7df",
    "cyber-4288633b40",
-   "cyber-9a47133425"
+   "cyber-9a47133425",
+   "cyber-7e2d51d3e3",
+   "cyber-1cd8bdcd92",
+   "cyber-11f6e9ca51",
+   "cyber-9c30a7e475",
+   "cyber-921bc8301b",
+   "cyber-5023c3acf9",
+   "cyber-d9556e3858",
+   "cyber-226662514f",
+   "cyber-9bb4bb039a",
+   "cyber-b602cb807d",
+   "cyber-e4915617cb",
+   "cyber-82e3c5a66d",
+   "cyber-e8a306d3c5",
+   "cyber-f6bf0aa00d",
+   "cyber-58c12e3509",
+   "cyber-1b4bccb24b",
+   "cyber-8a43ae485f",
+   "cyber-d58652ac5f",
+   "cyber-df22a9d614",
+   "cyber-ac4ec9df42",
+   "cyber-2de731469d",
+   "cyber-25fc8b9aac",
+   "cyber-f0b131cc96",
+   "cyber-7082737e31",
+   "cyber-6e7bcf755d",
+   "cyber-e6ae7f1c34",
+   "cyber-8eae96fc4d",
+   "cyber-8c38dd4fa8",
+   "cyber-6f30424cde",
+   "cyber-f736c066a4",
+   "cyber-2f1e97e891",
+   "cyber-a5b7fa14d0",
+   "cyber-806bc4b67d",
+   "cyber-24029b53e4",
+   "cyber-18bd58b2a1"
   ],
   "ai": [
    "ai-1",
@@ -3304,7 +3933,28 @@
    "ai-696c49d846",
    "ai-cb517d005a",
    "ai-32a73805d6",
-   "ai-cc87b25e86"
+   "ai-cc87b25e86",
+   "ai-59b6da0468",
+   "ai-f85277cb2d",
+   "ai-85003d960b",
+   "ai-ec8b3cc9d9",
+   "ai-f7dad23ebb",
+   "ai-a53e8e7f73",
+   "ai-632d89193a",
+   "ai-6ea6e0d3bf",
+   "ai-3ce54a81c8",
+   "ai-8474899cf0",
+   "ai-77e51cc4a0",
+   "ai-5581819638",
+   "ai-0ecba7bc17",
+   "ai-31333bd81b",
+   "ai-ce6623aceb",
+   "ai-386249681c",
+   "ai-f4d0bb4938",
+   "ai-6038bf24f1",
+   "ai-26704865ba",
+   "ai-550e879ddd",
+   "ai-e76431827b"
   ],
   "crypto": [
    "crypto-1",
@@ -3366,30 +4016,40 @@
    "crypto-a0212c1b9e",
    "crypto-7461bcb39e",
    "crypto-984f03af88",
-   "crypto-7a6308ffa0"
+   "crypto-7a6308ffa0",
+   "crypto-a1a3c1add2",
+   "crypto-9e48ab7ef7",
+   "crypto-435b411f20",
+   "crypto-393a66df25",
+   "crypto-4f62872eb5",
+   "crypto-ab89b97503",
+   "crypto-72ec7e2d49",
+   "crypto-17e367b468",
+   "crypto-787a6130f3",
+   "crypto-eb39237173"
   ]
  },
  "top": [
   {
-   "ref": "cyber-948d6f5b32",
+   "ref": "cyber-7e2d51d3e3",
    "topic": "Cybersecurity",
-   "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-   "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+   "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+   "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
    "source": "The Hacker News",
-   "date": "2026-12-09T20:24:01+05:30",
+   "date": "2026-12-10T21:53:21+05:30",
    "why": "",
-   "picked": "2026-12-09",
+   "picked": "2026-12-10",
    "id": "top-1"
   },
   {
-   "ref": "ai-5c362c3d49",
+   "ref": "ai-a53e8e7f73",
    "topic": "AI",
-   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-   "source": "TechCrunch AI",
-   "date": "2026-12-09T17:50:19+00:00",
-   "why": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
-   "picked": "2026-12-09",
+   "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+   "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+   "source": "Ars Technica AI",
+   "date": "2026-12-10T17:25:57+00:00",
+   "why": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+   "picked": "2026-12-10",
    "id": "top-2"
   },
   {
@@ -3400,7 +4060,7 @@
    "source": "IACR ePrint",
    "date": "2026-12-06T02:00:16+00:00",
    "why": "",
-   "picked": "2026-12-09",
+   "picked": "2026-12-10",
    "id": "top-3"
   }
  ],
@@ -3512,9 +4172,45 @@
    "picked": "2026-12-08",
    "id": "th-2026-12-08-3",
    "rank": 3
+  },
+  {
+   "ref": "cyber-948d6f5b32",
+   "topic": "Cybersecurity",
+   "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+   "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+   "source": "The Hacker News",
+   "date": "2026-12-09T20:24:01+05:30",
+   "why": "",
+   "picked": "2026-12-09",
+   "id": "th-2026-12-09-1",
+   "rank": 1
+  },
+  {
+   "ref": "ai-5c362c3d49",
+   "topic": "AI",
+   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+   "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-09T17:50:19+00:00",
+   "why": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+   "picked": "2026-12-09",
+   "id": "th-2026-12-09-2",
+   "rank": 2
+  },
+  {
+   "ref": "crypto-7461bcb39e",
+   "topic": "Cryptography",
+   "title": "Hotwire: Linking zkVM Tables without Fingerprints",
+   "url": "https://eprint.iacr.org/2026/3226",
+   "source": "IACR ePrint",
+   "date": "2026-12-06T02:00:16+00:00",
+   "why": "",
+   "picked": "2026-12-09",
+   "id": "th-2026-12-09-3",
+   "rank": 3
   }
  ],
  "meta": {
-  "updated": "2026-12-09T18:04:20.641329+00:00"
+  "updated": "2026-12-10T17:54:49.196788+00:00"
  }
 }
