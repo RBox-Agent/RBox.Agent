@@ -1,0 +1,824 @@
+{
+ "date": "2026-12-11",
+ "added": [
+  {
+   "id": "cyber-ebb69547bd",
+   "collection": "cyber",
+   "props": {
+    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+    "source": "The Hacker News",
+    "date": "2026-12-11T22:11:37+05:30",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) f",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-84420e3b9d",
+   "collection": "cyber",
+   "props": {
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "source": "The Hacker News",
+    "date": "2026-12-11T19:07:18+05:30",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CV",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-890cda0046",
+   "collection": "cyber",
+   "props": {
+    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+    "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+    "source": "The Hacker News",
+    "date": "2026-12-11T18:10:00+05:30",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would ac",
+    "why": "Everything looked right."
+   }
+  },
+  {
+   "id": "cyber-b3ddc07874",
+   "collection": "cyber",
+   "props": {
+    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+    "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "source": "The Hacker News",
+    "date": "2026-12-11T17:30:03+05:30",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-1108d4cb65",
+   "collection": "cyber",
+   "props": {
+    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+    "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+    "source": "The Hacker News",
+    "date": "2026-12-11T14:49:37+05:30",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. T",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-a10399d12c",
+   "collection": "cyber",
+   "props": {
+    "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+    "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+    "source": "The Hacker News",
+    "date": "2026-12-11T13:43:21+05:30",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-b8d2019336",
+   "collection": "cyber",
+   "props": {
+    "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+    "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+    "source": "The Hacker News",
+    "date": "2026-12-11T12:49:57+05:30",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yester",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-a51ebae2e5",
+   "collection": "cyber",
+   "props": {
+    "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+    "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+    "source": "The Hacker News",
+    "date": "2026-12-11T12:36:30+05:30",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-7a2c7fe020",
+   "collection": "cyber",
+   "props": {
+    "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+    "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+    "source": "The Hacker News",
+    "date": "2026-12-11T12:05:13+05:30",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls W",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-9675ffafb6",
+   "collection": "cyber",
+   "props": {
+    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+    "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "source": "The Hacker News",
+    "date": "2026-12-11T10:33:54+05:30",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1),",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-d2ceeede05",
+   "collection": "cyber",
+   "props": {
+    "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+    "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+    "source": "The Record",
+    "date": "2026-12-11T16:28:00+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-f603c02950",
+   "collection": "cyber",
+   "props": {
+    "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
+    "url": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
+    "source": "The Record",
+    "date": "2026-12-11T15:19:00+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "The panel voted along party lines to send both Michael LoSapio, the pick to lead Cybersecurity and Infrastructure Security Agency (CISA), and Kirsten Davies, who was tapped to be the next National Cyber Director, to the",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-e2ed7054b5",
+   "collection": "cyber",
+   "props": {
+    "title": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
+    "url": "https://therecord.media/runa-britain-gift-card-cyberattacks",
+    "source": "The Record",
+    "date": "2026-12-11T14:11:00+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Meanwhile consumers are left struggling to figure out who should reimburse them.",
+    "why": "Runa, a British gift card provider, and several of its business customers have filed breach reports."
+   }
+  },
+  {
+   "id": "cyber-f77d132eb6",
+   "collection": "cyber",
+   "props": {
+    "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
+    "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+    "source": "The Record",
+    "date": "2026-12-11T11:30:00+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "The Czech Republic suspended a range of government services on Friday, including the issuance of passports, identity cards and driver’s licenses, following a cyberattack on the country’s Interior Ministry.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-7206042e03",
+   "collection": "cyber",
+   "props": {
+    "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
+    "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+    "source": "The Record",
+    "date": "2026-12-10T22:01:00+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Researchers said the phone of Thai opposition politician Natthaphong Ruengpanyawut was infected with a dangerous new spyware strain.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-0e1a722937",
+   "collection": "cyber",
+   "props": {
+    "title": "Unpatched critical orjson Python library flaws allow code execution",
+    "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+    "source": "BleepingComputer",
+    "date": "2026-12-11T12:48:35-05:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitra",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-f0eab43f5d",
+   "collection": "cyber",
+   "props": {
+    "title": "FL Studio tells users 'please update' to fix code execution flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+    "source": "BleepingComputer",
+    "date": "2026-12-11T12:30:58-05:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a us",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-15d4f5244b",
+   "collection": "cyber",
+   "props": {
+    "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+    "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+    "source": "BleepingComputer",
+    "date": "2026-12-11T12:09:20-05:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-2822a23779",
+   "collection": "cyber",
+   "props": {
+    "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+    "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+    "source": "BleepingComputer",
+    "date": "2026-12-11T10:01:11-05:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critic",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-ba0f6b1ffd",
+   "collection": "cyber",
+   "props": {
+    "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+    "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+    "source": "BleepingComputer",
+    "date": "2026-12-11T05:58:58-05:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-830337f0d6",
+   "collection": "cyber",
+   "props": {
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+    "source": "BleepingComputer",
+    "date": "2026-12-11T04:34:17-05:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-0c5fa3e2c4",
+   "collection": "cyber",
+   "props": {
+    "title": "Microsoft confirms Windows Hello issues after December updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+    "source": "BleepingComputer",
+    "date": "2026-12-11T03:23:15-05:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-1a597a6f18",
+   "collection": "cyber",
+   "props": {
+    "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+    "source": "BleepingComputer",
+    "date": "2026-12-11T02:04:46-05:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-3530d3fbbc",
+   "collection": "cyber",
+   "props": {
+    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+    "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+    "source": "BleepingComputer",
+    "date": "2026-12-10T18:15:51-05:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-a5d00d1d96",
+   "collection": "cyber",
+   "props": {
+    "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+    "source": "BleepingComputer",
+    "date": "2026-12-10T17:37:40-05:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-7e9cd40f6d",
+   "collection": "cyber",
+   "props": {
+    "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+    "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+    "source": "SecurityWeek",
+    "date": "2026-12-11T15:25:18+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber C",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-753ebde4b8",
+   "collection": "cyber",
+   "props": {
+    "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+    "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
+    "source": "SecurityWeek",
+    "date": "2026-12-11T14:15:00+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget",
+    "why": "Preventing cyberattacks matters."
+   }
+  },
+  {
+   "id": "cyber-e754fd1f66",
+   "collection": "cyber",
+   "props": {
+    "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+    "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+    "source": "SecurityWeek",
+    "date": "2026-12-11T14:00:00+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum B",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-5dc1455bd2",
+   "collection": "cyber",
+   "props": {
+    "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+    "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+    "source": "SecurityWeek",
+    "date": "2026-12-11T13:32:50+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on Sec",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-c12fc8d5e4",
+   "collection": "cyber",
+   "props": {
+    "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+    "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+    "source": "SecurityWeek",
+    "date": "2026-12-11T12:15:28+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .",
+    "why": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine."
+   }
+  },
+  {
+   "id": "cyber-bb1fbb9ecb",
+   "collection": "cyber",
+   "props": {
+    "title": "Avant Data Breach Impacts Close to 11 Million People",
+    "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+    "source": "SecurityWeek",
+    "date": "2026-12-11T11:54:55+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .",
+    "why": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026."
+   }
+  },
+  {
+   "id": "cyber-e59a65863b",
+   "collection": "cyber",
+   "props": {
+    "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+    "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+    "source": "SecurityWeek",
+    "date": "2026-12-11T10:42:05+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on Securit",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-f4ce72c8a1",
+   "collection": "cyber",
+   "props": {
+    "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+    "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+    "source": "SecurityWeek",
+    "date": "2026-12-11T09:33:14+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers. The post Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route appea",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-c854bf70b5",
+   "collection": "cyber",
+   "props": {
+    "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+    "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+    "source": "SecurityWeek",
+    "date": "2026-12-11T08:56:38+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties. The post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek .",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-d0f2260523",
+   "collection": "cyber",
+   "props": {
+    "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+    "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+    "source": "SecurityWeek",
+    "date": "2026-12-11T08:15:39+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "The post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared first",
+    "why": "The information of White House personnel, federal judges and congressional staff was compromised."
+   }
+  },
+  {
+   "id": "cyber-b4969d4266",
+   "collection": "cyber",
+   "props": {
+    "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
+    "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
+    "source": "Schneier on Security",
+    "date": "2026-12-11T12:04:04+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "This means that if a scammer convinces you to transfer money to them, you have no recourse. You’ve lost the money. This scam",
+    "why": "One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes."
+   }
+  },
+  {
+   "id": "ai-34b91454b0",
+   "collection": "ai",
+   "props": {
+    "title": "The minimalist phones are starting to figure it out",
+    "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+    "source": "The Verge AI",
+    "date": "2026-12-11T10:00:00-05:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-2e75e39e5d",
+   "collection": "ai",
+   "props": {
+    "title": "Meta’s Muse Charm is a little too cute",
+    "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+    "source": "The Verge AI",
+    "date": "2026-12-11T08:00:00-05:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of",
+    "why": "The Muse Charm lives up to its name: It is charming."
+   }
+  },
+  {
+   "id": "ai-5420415420",
+   "collection": "ai",
+   "props": {
+    "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+    "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "source": "The Verge AI",
+    "date": "2026-12-11T08:00:00-05:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to",
+    "why": "Sen."
+   }
+  },
+  {
+   "id": "ai-c5732a93a8",
+   "collection": "ai",
+   "props": {
+    "title": "After outcry, Chamberlain decides it doesn’t own your data",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+    "source": "The Verge AI",
+    "date": "2026-12-11T04:07:13-05:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6t",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-fdcb2aed70",
+   "collection": "ai",
+   "props": {
+    "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+    "source": "The Verge AI",
+    "date": "2026-12-10T16:59:56-05:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-2428f01339",
+   "collection": "ai",
+   "props": {
+    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "source": "The Verge AI",
+    "date": "2026-12-10T16:28:16-05:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang sa",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-d02666a730",
+   "collection": "ai",
+   "props": {
+    "title": "Google’s new Gemini transcription models are built right into the app",
+    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "source": "The Verge AI",
+    "date": "2026-12-10T14:29:32-05:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accura",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-b408acb8bb",
+   "collection": "ai",
+   "props": {
+    "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+    "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+    "source": "Ars Technica AI",
+    "date": "2026-12-10T19:48:22+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Panos Panay hints at smart glasses and various form factors.",
+    "why": "Panos Panay hints at smart glasses and various form factors."
+   }
+  },
+  {
+   "id": "ai-5263ad0c38",
+   "collection": "ai",
+   "props": {
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-11T16:10:27+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-fd1350157a",
+   "collection": "ai",
+   "props": {
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-11T16:05:06+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI",
+    "why": "U.S."
+   }
+  },
+  {
+   "id": "ai-06709e64f5",
+   "collection": "ai",
+   "props": {
+    "title": "Jensen Huang had another bad day in Congress",
+    "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-11T15:59:27+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Pat Fallon told reporters. \"It's just nothing good.\"",
+    "why": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep."
+   }
+  },
+  {
+   "id": "ai-f5ce7f711b",
+   "collection": "ai",
+   "props": {
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-11T07:41:20+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+    "why": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
+   }
+  },
+  {
+   "id": "ai-263e403ca2",
+   "collection": "ai",
+   "props": {
+    "title": "Nvidia’s stock gives back its Huang bump entirely",
+    "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-11T00:55:42+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+    "why": "Jensen Huang received a hero's welcome on Nov."
+   }
+  },
+  {
+   "id": "ai-81558f0d65",
+   "collection": "ai",
+   "props": {
+    "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+    "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-10T21:20:03+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+    "why": "The embattled Nvidia CEO testified in Congress for the third time this month."
+   }
+  },
+  {
+   "id": "ai-63ac3dcd48",
+   "collection": "ai",
+   "props": {
+    "title": "Google engineer resigns over ‘reckless pace of AI development’",
+    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-10T21:14:59+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-462c3e4ce9",
+   "collection": "ai",
+   "props": {
+    "title": "Gemini in Chrome can now automatically apply saved AI skills",
+    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-10T18:49:39+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-e9e709dd79",
+   "collection": "ai",
+   "props": {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "source": "OpenAI News",
+    "date": "2026-12-11T00:00:00+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Its browser engineers assess the findings and review fixes before they reach users.",
+    "why": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber."
+   }
+  },
+  {
+   "id": "ai-869e6acd58",
+   "collection": "ai",
+   "props": {
+    "title": "Additional privacy information for Australian users",
+    "url": "https://openai.com/policies/au-privacy-information",
+    "source": "OpenAI News",
+    "date": "2026-12-10T12:00:00+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-f21ee4ef23",
+   "collection": "ai",
+   "props": {
+    "title": "Reconstructing molecular structures with AI",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "source": "OpenAI News",
+    "date": "2026-12-10T08:00:00+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "why": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks."
+   }
+  },
+  {
+   "id": "crypto-d7a4ae83f4",
+   "collection": "crypto",
+   "props": {
+    "title": "Stop the STOP CSAM Act",
+    "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+    "source": "Cryptography Engineering",
+    "date": "2026-12-11T15:48:04+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "I wanted to put it somewhere more permanent. I realize everyone has bigger things to worry about right now. But while we were all distr",
+    "why": "This is a slightly expanded version of a Twitter/Bluesky thread, and reads like one."
+   }
+  },
+  {
+   "id": "crypto-06a9d81eda",
+   "collection": "crypto",
+   "props": {
+    "title": "ProtogaLattice: Lattice-based Algebraic Folding",
+    "url": "https://eprint.iacr.org/2026/1317",
+    "source": "IACR ePrint",
+    "date": "2026-06-25T14:59:16+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Folding schemes are gaining traction recently as they are suited to prove streaming computations with low memory footprint. In particular, there has been a growing interest in post-quantum folding schemes for more expres",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-b695642eac",
+   "collection": "crypto",
+   "props": {
+    "title": "TEEBleed: Trust-Boundary Vulnerabilities in TEE-Protected DNN Frameworks",
+    "url": "https://eprint.iacr.org/2026/3245",
+    "source": "IACR ePrint",
+    "date": "2026-12-07T09:19:18+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "On-device deep neural network (DNN) inference can use a Trusted Execution Environment (TEE) to protect model state from a compromised Rich Execution Environment (REE). Running an entire model in the resource-constrained",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-24539ea373",
+   "collection": "crypto",
+   "props": {
+    "title": "Ultra short signatures with Dragon $HFE_{LL'}$",
+    "url": "https://eprint.iacr.org/2026/404",
+    "source": "IACR ePrint",
+    "date": "2026-02-27T09:50:30+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "The resulting scheme \\(HFE_{LL'}\\) gives short signatures, and its Dragon variant \\(D\\text{-}HFE_{LL'}\\) gives ultra-short signatures by separating",
+    "why": "We study HFE-based multivariate signatures with an \\(LL'\\) perturbation."
+   }
+  },
+  {
+   "id": "crypto-d87d099e37",
+   "collection": "crypto",
+   "props": {
+    "title": "Two-Anchor Holdout/Hermite: Solving the TII-254 McEliece Key Recovery Challenge",
+    "url": "https://eprint.iacr.org/2026/1986",
+    "source": "IACR ePrint",
+    "date": "2026-09-11T19:10:46+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "We report on the solution to the TII-254 McEliece key recovery challenge, the highest-numbered solved instance at the time of writing (the label is the challenge's original brute-force estimate $2^{254}$, not a security",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-41b97dac26",
+   "collection": "crypto",
+   "props": {
+    "title": "Exact Post-Quantum Security Analysis of Ascon Authenticated Encryption under Nonce Misuse",
+    "url": "https://eprint.iacr.org/2026/3076",
+    "source": "IACR ePrint",
+    "date": "2026-11-27T05:44:13+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "Ascon AEAD is a lightweight authenticated encryption algorithm recently standardized by NIST as SP 800-232, and is expected to be deployed in a wide range of resource-constrained applications. In this paper, we study its",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-13f6a9ba7b",
+   "collection": "crypto",
+   "props": {
+    "title": "Improved Multi-Party Distributed Point Functions from Oblivious Tensor Evaluation",
+    "url": "https://eprint.iacr.org/2026/1942",
+    "source": "IACR ePrint",
+    "date": "2026-09-09T04:54:15+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "A multi-party distributed point function (DPF) compresses a point function instance $f_{\\alpha,\\beta}$, i.e., $f$ evaluates to $\\beta$ at $\\alpha$ and to $0$ otherwise, into short keys that are distributed to $N$ parties",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-4cedf988eb",
+   "collection": "crypto",
+   "props": {
+    "title": "BAKSHEESH: Similar Yet Different From GIFT",
+    "url": "https://eprint.iacr.org/2023/750",
+    "source": "IACR ePrint",
+    "date": "2023-05-24T12:28:09+00:00",
+    "added": "2026-12-11T17:53:52.822188+00:00",
+    "summary": "BAKSHEESH runs for 35 rounds, which is 12.5 per cent fewer rounds compared to GIFT-128 whilst maintaining the same secur",
+    "why": "We propose a lightweight block cipher named BAKSHEESH, which draws inspiration from GIFT (CHES'17)."
+   }
+  }
+ ]
+}
