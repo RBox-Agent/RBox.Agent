@@ -377,6 +377,19 @@
     "summary": "We investigate exact ReLU realizations of LowMC-L1, L3, and L5 through three complementary experiments. Exp.1 conside",
     "why": "LowMC is a low-multiplicative-complexity block cipher used in Picnic-style MPC-in-the-Head signatures."
    }
+  },
+  {
+   "id": "ai-be3cd8a122",
+   "collection": "ai",
+   "props": {
+    "title": "OpenAI’s new water and power numbers are missing the big picture",
+    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "source": "The Verge AI",
+    "date": "2026-12-12T12:24:57-05:00",
+    "added": "2026-12-12T17:43:28.673154+00:00",
+    "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed",
+    "why": ""
+   }
   }
  ]
 }
