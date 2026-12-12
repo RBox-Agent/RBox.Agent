@@ -4184,6 +4184,267 @@
    "added": "2026-12-11T17:53:52.822188+00:00",
    "summary": "BAKSHEESH runs for 35 rounds, which is 12.5 per cent fewer rounds compared to GIFT-128 whilst maintaining the same secur",
    "why": "We propose a lightweight block cipher named BAKSHEESH, which draws inspiration from GIFT (CHES'17)."
+  },
+  "cyber-eb9f99f2e2": {
+   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "source": "The Hacker News",
+   "date": "2026-12-12T17:18:35+05:30",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger",
+   "why": ""
+  },
+  "cyber-9fa4544099": {
+   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "source": "The Hacker News",
+   "date": "2026-12-12T16:23:27+05:30",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terra",
+   "why": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday."
+  },
+  "cyber-a998381d83": {
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "source": "The Hacker News",
+   "date": "2026-12-12T15:40:06+05:30",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server,",
+   "why": ""
+  },
+  "cyber-d304b035c8": {
+   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "source": "The Hacker News",
+   "date": "2026-12-12T15:14:28+05:30",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft",
+   "why": ""
+  },
+  "cyber-170d055c07": {
+   "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+   "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+   "source": "The Record",
+   "date": "2026-12-11T21:22:00+00:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agenci",
+   "why": ""
+  },
+  "cyber-8df47c6e1f": {
+   "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+   "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+   "source": "The Record",
+   "date": "2026-12-11T21:02:00+00:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
+   "why": ""
+  },
+  "cyber-9def35a31b": {
+   "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
+   "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
+   "source": "The Record",
+   "date": "2026-12-11T19:44:00+00:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "The National Academies of Sciences, Engineering, and Medicine (NASEM) said it \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service.\"",
+   "why": ""
+  },
+  "cyber-2c53f46bb3": {
+   "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+   "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+   "source": "The Record",
+   "date": "2026-12-11T18:55:00+00:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday.",
+   "why": ""
+  },
+  "cyber-eb5992b33d": {
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "source": "BleepingComputer",
+   "date": "2026-12-12T10:16:54-05:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driv",
+   "why": ""
+  },
+  "cyber-ec8c31cc89": {
+   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "source": "BleepingComputer",
+   "date": "2026-12-12T09:10:19-05:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why sec",
+   "why": ""
+  },
+  "cyber-d2a535e8b5": {
+   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-11T15:16:48-05:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers.",
+   "why": ""
+  },
+  "cyber-afdce9ebb4": {
+   "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+   "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+   "source": "BleepingComputer",
+   "date": "2026-12-11T14:28:28-05:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices.",
+   "why": ""
+  },
+  "cyber-bfe8e9b0ff": {
+   "title": "Czech government shuts down IT systems to contain cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+   "source": "BleepingComputer",
+   "date": "2026-12-11T13:20:25-05:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\"",
+   "why": ""
+  },
+  "cyber-07f4e5d362": {
+   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+   "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+   "source": "SecurityWeek",
+   "date": "2026-12-12T10:06:50+00:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
+   "why": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year."
+  },
+  "cyber-04627befd7": {
+   "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
+   "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
+   "source": "Schneier on Security",
+   "date": "2026-12-11T22:06:33+00:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
+   "why": "Nice photo ."
+  },
+  "ai-c4d283eb67": {
+   "title": "AI fan films have none of their low-budget predecessors’ human charm",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "source": "The Verge AI",
+   "date": "2026-12-12T07:00:00-05:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of pro",
+   "why": ""
+  },
+  "ai-1c8aad50ff": {
+   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "source": "The Verge AI",
+   "date": "2026-12-11T18:13:05-05:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach",
+   "why": ""
+  },
+  "ai-b981da76d3": {
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "source": "The Verge AI",
+   "date": "2026-12-11T14:00:00-05:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into",
+   "why": ""
+  },
+  "ai-ee664cb865": {
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-12T17:27:55+00:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+   "why": "OpenAI reportedly missed most of its revenue targets in November."
+  },
+  "ai-f94172acd1": {
+   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-12T00:11:21+00:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+   "why": ""
+  },
+  "ai-3e6302f57c": {
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-11T20:57:05+00:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "Maybe a wall will fix things?",
+   "why": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances."
+  },
+  "ai-d3b3949e6f": {
+   "title": "Why dim software factories are the way forward",
+   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "source": "MIT Technology Review AI",
+   "date": "2026-12-11T18:23:07+00:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a",
+   "why": "In the 1980s, most automobiles were not built as well as they are today."
+  },
+  "ai-a0beaac744": {
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "source": "OpenAI News",
+   "date": "2026-12-11T19:00:00+00:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "why": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+  },
+  "crypto-e0aaed094f": {
+   "title": "Where the Cycles Go: SLH-DSA Verification on the ESP32-C3 and the Cost of the Hash Driver",
+   "url": "https://eprint.iacr.org/2026/3265",
+   "source": "IACR ePrint",
+   "date": "2026-12-08T22:44:29+00:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "Hardware SHA-256 engines are common on microcontrollers, and the SHA2 instantiation of SLH-DSA (FIPS 205) is built from SHA-256, so one would expect them to make signature verification fast. A recent study on the ESP32-C",
+   "why": ""
+  },
+  "crypto-1727ed439e": {
+   "title": "What’s the Matter? An In-Depth Security Analysis of the Matter Protocol",
+   "url": "https://eprint.iacr.org/2025/1268",
+   "source": "IACR ePrint",
+   "date": "2025-07-10T14:51:26+00:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "The Matter protocol has emerged as the leading standard for secure IoT interoperability, backed by major vendors such as Apple, Google, Amazon, Samsung, and others. With millions of Matter devices already deployed, its s",
+   "why": ""
+  },
+  "crypto-d242011abb": {
+   "title": "Quorus 2.0: Practical and Scalable Threshold Signature Scheme for NIST-Standardized ML-DSA",
+   "url": "https://eprint.iacr.org/2026/3044",
+   "source": "IACR ePrint",
+   "date": "2026-11-25T11:02:41+00:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "A threshold signature scheme for ML-DSA lets a group of signers, none of whom holds the key, produce signatures that verify u",
+   "why": "ML-DSA is a widely adopted post-quantum signature algorithm, standardized by NIST as FIPS 204."
+  },
+  "crypto-c53b19df68": {
+   "title": "A tight security analysis of the FIPS-205 standard (SLH-DSA)",
+   "url": "https://eprint.iacr.org/2026/632",
+   "source": "IACR ePrint",
+   "date": "2026-04-01T02:02:09+00:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "The SPHINCS+ framework, recently standardized by NIST as SLH-DSA (FIPS 205), is a leading stateless hash-based signature scheme for the post-quantum era. Concrete-security evaluation of SPHINCS+ faces a trade-off: tight",
+   "why": ""
+  },
+  "crypto-78e27431ac": {
+   "title": "Ring-Bound Linkable Ring Signatures with Constant Online Cost",
+   "url": "https://eprint.iacr.org/2026/3236",
+   "source": "IACR ePrint",
+   "date": "2026-12-07T01:15:47+00:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "Linkable ring signatures allow a member to sign anonymously on behalf of a ring and let anyone link signatures made with the same key within a designated scope. Existing static-ring schemes can move some verification wor",
+   "why": ""
+  },
+  "crypto-a81dc380b9": {
+   "title": "Exact ReLU Realizations of LowMC: Functional Equivalence and Instrumented Activation-Based Key Recovery",
+   "url": "https://eprint.iacr.org/2026/785",
+   "source": "IACR ePrint",
+   "date": "2026-04-21T11:44:25+00:00",
+   "added": "2026-12-12T17:29:13.621888+00:00",
+   "summary": "We investigate exact ReLU realizations of LowMC-L1, L3, and L5 through three complementary experiments. Exp.1 conside",
+   "why": "LowMC is a low-multiplicative-complexity block cipher used in Picnic-style MPC-in-the-Head signatures."
   }
  },
  "order": {
@@ -4403,7 +4664,22 @@
    "cyber-f4ce72c8a1",
    "cyber-c854bf70b5",
    "cyber-d0f2260523",
-   "cyber-b4969d4266"
+   "cyber-b4969d4266",
+   "cyber-eb9f99f2e2",
+   "cyber-9fa4544099",
+   "cyber-a998381d83",
+   "cyber-d304b035c8",
+   "cyber-170d055c07",
+   "cyber-8df47c6e1f",
+   "cyber-9def35a31b",
+   "cyber-2c53f46bb3",
+   "cyber-eb5992b33d",
+   "cyber-ec8c31cc89",
+   "cyber-d2a535e8b5",
+   "cyber-afdce9ebb4",
+   "cyber-bfe8e9b0ff",
+   "cyber-07f4e5d362",
+   "cyber-04627befd7"
   ],
   "ai": [
    "ai-1",
@@ -4576,7 +4852,15 @@
    "ai-462c3e4ce9",
    "ai-e9e709dd79",
    "ai-869e6acd58",
-   "ai-f21ee4ef23"
+   "ai-f21ee4ef23",
+   "ai-c4d283eb67",
+   "ai-1c8aad50ff",
+   "ai-b981da76d3",
+   "ai-ee664cb865",
+   "ai-f94172acd1",
+   "ai-3e6302f57c",
+   "ai-d3b3949e6f",
+   "ai-a0beaac744"
   ],
   "crypto": [
    "crypto-1",
@@ -4656,30 +4940,36 @@
    "crypto-d87d099e37",
    "crypto-41b97dac26",
    "crypto-13f6a9ba7b",
-   "crypto-4cedf988eb"
+   "crypto-4cedf988eb",
+   "crypto-e0aaed094f",
+   "crypto-1727ed439e",
+   "crypto-d242011abb",
+   "crypto-c53b19df68",
+   "crypto-78e27431ac",
+   "crypto-a81dc380b9"
   ]
  },
  "top": [
   {
-   "ref": "cyber-ebb69547bd",
+   "ref": "cyber-eb9f99f2e2",
    "topic": "Cybersecurity",
-   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
    "source": "The Hacker News",
-   "date": "2026-12-11T22:11:37+05:30",
+   "date": "2026-12-12T17:18:35+05:30",
    "why": "",
-   "picked": "2026-12-11",
+   "picked": "2026-12-12",
    "id": "top-1"
   },
   {
-   "ref": "ai-5263ad0c38",
+   "ref": "ai-ee664cb865",
    "topic": "AI",
-   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
    "source": "TechCrunch AI",
-   "date": "2026-12-11T16:10:27+00:00",
-   "why": "",
-   "picked": "2026-12-11",
+   "date": "2026-12-12T17:27:55+00:00",
+   "why": "OpenAI reportedly missed most of its revenue targets in November.",
+   "picked": "2026-12-12",
    "id": "top-2"
   },
   {
@@ -4690,7 +4980,7 @@
    "source": "Cryptography Engineering",
    "date": "2026-12-11T15:48:04+00:00",
    "why": "This is a slightly expanded version of a Twitter/Bluesky thread, and reads like one.",
-   "picked": "2026-12-11",
+   "picked": "2026-12-12",
    "id": "top-3"
   }
  ],
@@ -4874,9 +5164,45 @@
    "picked": "2026-12-10",
    "id": "th-2026-12-10-3",
    "rank": 3
+  },
+  {
+   "ref": "cyber-ebb69547bd",
+   "topic": "Cybersecurity",
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "source": "The Hacker News",
+   "date": "2026-12-11T22:11:37+05:30",
+   "why": "",
+   "picked": "2026-12-11",
+   "id": "th-2026-12-11-1",
+   "rank": 1
+  },
+  {
+   "ref": "ai-5263ad0c38",
+   "topic": "AI",
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-11T16:10:27+00:00",
+   "why": "",
+   "picked": "2026-12-11",
+   "id": "th-2026-12-11-2",
+   "rank": 2
+  },
+  {
+   "ref": "crypto-d7a4ae83f4",
+   "topic": "Cryptography",
+   "title": "Stop the STOP CSAM Act",
+   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+   "source": "Cryptography Engineering",
+   "date": "2026-12-11T15:48:04+00:00",
+   "why": "This is a slightly expanded version of a Twitter/Bluesky thread, and reads like one.",
+   "picked": "2026-12-11",
+   "id": "th-2026-12-11-3",
+   "rank": 3
   }
  ],
  "meta": {
-  "updated": "2026-12-11T18:08:37.116776+00:00"
+  "updated": "2026-12-12T17:29:13.621888+00:00"
  }
 }
