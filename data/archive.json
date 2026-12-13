@@ -4454,6 +4454,168 @@
    "added": "2026-12-12T17:43:28.673154+00:00",
    "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed",
    "why": ""
+  },
+  "cyber-56a924eb7a": {
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "source": "The Hacker News",
+   "date": "2026-12-13T11:44:43+05:30",
+   "added": "2026-12-13T17:29:15.429334+00:00",
+   "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns",
+   "why": ""
+  },
+  "cyber-ed517efc70": {
+   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+   "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "source": "BleepingComputer",
+   "date": "2026-12-13T10:26:13-05:00",
+   "added": "2026-12-13T17:29:15.429334+00:00",
+   "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites.",
+   "why": ""
+  },
+  "cyber-c601692374": {
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "source": "BleepingComputer",
+   "date": "2026-12-12T12:50:56-05:00",
+   "added": "2026-12-13T17:29:15.429334+00:00",
+   "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities.",
+   "why": ""
+  },
+  "ai-1221b6ac42": {
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "source": "The Verge AI",
+   "date": "2026-12-12T14:13:02-05:00",
+   "added": "2026-12-13T17:29:15.429334+00:00",
+   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessm",
+   "why": ""
+  },
+  "ai-20e7485230": {
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-13T16:00:00+00:00",
+   "added": "2026-12-13T17:29:15.429334+00:00",
+   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+   "why": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+  },
+  "ai-19c6a327d7": {
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-13T15:00:00+00:00",
+   "added": "2026-12-13T17:29:15.429334+00:00",
+   "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+   "why": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+  },
+  "ai-534a152f98": {
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-12T20:50:56+00:00",
+   "added": "2026-12-13T17:29:15.429334+00:00",
+   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+   "why": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+  },
+  "ai-77fc56c4ac": {
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-12T18:00:00+00:00",
+   "added": "2026-12-13T17:29:15.429334+00:00",
+   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+   "why": ""
+  },
+  "crypto-504f415186": {
+   "title": "Formal Foundations for Verifiable Identifiers and the Trust Spanning Protocol",
+   "url": "https://eprint.iacr.org/2026/3322",
+   "source": "IACR ePrint",
+   "date": "2026-12-11T19:40:24+00:00",
+   "added": "2026-12-13T17:29:15.429334+00:00",
+   "summary": "We initiate a formal security analysis of the Trust Spanning Protocol (TSP), a protocol for authenticated and confidential messaging between parties using different identifier systems, without requiring a common identity",
+   "why": ""
+  },
+  "crypto-46232ec5fd": {
+   "title": "OneVec: Compact Zero-Knowledge Preimage Proofs for SHA3-256 and Ascon-Hash256",
+   "url": "https://eprint.iacr.org/2026/3220",
+   "source": "IACR ePrint",
+   "date": "2026-12-05T10:44:44+00:00",
+   "added": "2026-12-13T17:29:15.429334+00:00",
+   "summary": "We extended to Keccak and Ascon our observation that one old sponge hash design, GAGE, can be expressed with one binary state vector and one AND layer per transform, i.e., per round. That representation is the foundation",
+   "why": ""
+  },
+  "crypto-ac269864cd": {
+   "title": "Four Dimensions Strike Back: Fast Isogeny Computation via Special Automorphisms",
+   "url": "https://eprint.iacr.org/2026/2983",
+   "source": "IACR ePrint",
+   "date": "2026-11-22T12:47:17+00:00",
+   "added": "2026-12-13T17:29:15.429334+00:00",
+   "summary": "Four-dimensional isogeny representations enable fast signing in SQIsignHD (Eurocrypt 2024) and efficient key genera- tion and encryption in FastPOKÉ-4D, but their computational cost remains a bottleneck for verification",
+   "why": ""
+  },
+  "crypto-cd099f5c98": {
+   "title": "Matrix-Native Bootstrapping for Matrix-Native Fully Homomorphic Encryption",
+   "url": "https://eprint.iacr.org/2026/3331",
+   "source": "IACR ePrint",
+   "date": "2026-12-12T11:20:16+00:00",
+   "added": "2026-12-13T17:29:15.429334+00:00",
+   "summary": "The Gentry-Lee (GL) fully homomorphic encryption scheme natively supports batched matrix operations, making it attractive for matrix-intensive applications. In the CKKS setting, SHIP demonstrated that bootstrapping can b",
+   "why": ""
+  },
+  "crypto-dcf58d1b34": {
+   "title": "FastPOKÉ-4D: Efficient and Secure Public-Key Encryption via Four-Dimensional Isogenies",
+   "url": "https://eprint.iacr.org/2026/3344",
+   "source": "IACR ePrint",
+   "date": "2026-12-13T04:21:14+00:00",
+   "added": "2026-12-13T17:29:15.429334+00:00",
+   "summary": "POKÉ, introduced by Basso and Maino at Eurocrypt 2025, is one of the fastest isogeny-based public-key encryption protocols based on a SIDH-like structure and higher-dimensional representations. Basso and Maino also sugge",
+   "why": ""
+  },
+  "crypto-419dee23f6": {
+   "title": "Efficient SIS$^\\infty$ Algorithms with Fewer Columns",
+   "url": "https://eprint.iacr.org/2026/3348",
+   "source": "IACR ePrint",
+   "date": "2026-12-13T12:54:18+00:00",
+   "added": "2026-12-13T17:29:15.429334+00:00",
+   "summary": "Recently, there has been a sequence of progress on efficient SIS$^\\infty$ algorithms in quantum (Chen-Liu-Zhandry EUROCRYPT",
+   "why": "We study $\\ell_\\infty$ short integer solution (SIS) problem $\\mathrm{SIS}^\\infty_{n,m,q,\\beta}$."
+  },
+  "crypto-f080a24520": {
+   "title": "Code Generation of Faster Formally Verified NTT with Plantard Reduction",
+   "url": "https://eprint.iacr.org/2026/1624",
+   "source": "IACR ePrint",
+   "date": "2026-08-06T05:37:52+00:00",
+   "added": "2026-12-13T17:29:15.429334+00:00",
+   "summary": "We present a formally verified implementation of the ML-KEM Number-Theoretic Transform (NTT) based on Plantard arithmetic, produced via a code generator that targets ML-KEM, ML-DSA, and FN-DSA from a single parameter tri",
+   "why": ""
+  },
+  "crypto-8cd55e44e8": {
+   "title": "ProSwiftSNNI: Memory-Aware Scheduling for Distributed Secure Neural Network Inference under Network Constraints",
+   "url": "https://eprint.iacr.org/2026/3347",
+   "source": "IACR ePrint",
+   "date": "2026-12-13T10:23:57+00:00",
+   "added": "2026-12-13T17:29:15.429334+00:00",
+   "summary": "Secure Neural Network Inference (SNNI) allows a Client and a Server to run a neural network on the Client's private input without revealing the Client's private input to the Server or the model weights to the Client. Fun",
+   "why": ""
+  },
+  "crypto-c215e1f459": {
+   "title": "Gordias: A Verifiable Delay Function from Richelot Isogeny Chains",
+   "url": "https://eprint.iacr.org/2026/3346",
+   "source": "IACR ePrint",
+   "date": "2026-12-13T09:11:16+00:00",
+   "added": "2026-12-13T17:29:15.429334+00:00",
+   "summary": "A verifiable delay function (VDF) [Boneh et al., CRYPTO 2018] takes a given number of sequential steps to evaluate, and the outcome can be efficiently verified without any secret information. A natural way to achieve thi",
+   "why": ""
+  },
+  "crypto-5d95b63f22": {
+   "title": "Quadratic Statistical Randomized Encoding for All Functions",
+   "url": "https://eprint.iacr.org/2026/3345",
+   "source": "IACR ePrint",
+   "date": "2026-12-13T08:53:54+00:00",
+   "added": "2026-12-13T17:29:15.429334+00:00",
+   "summary": "In their seminal FOCS'00 paper, Ishai and Kushilevitz showed that every function admits a degree-3 randomized encoding with perfect correctness and privacy, whereas degree 2 is not universal with perfect privacy. They as",
+   "why": ""
   }
  },
  "order": {
@@ -4688,7 +4850,10 @@
    "cyber-afdce9ebb4",
    "cyber-bfe8e9b0ff",
    "cyber-07f4e5d362",
-   "cyber-04627befd7"
+   "cyber-04627befd7",
+   "cyber-56a924eb7a",
+   "cyber-ed517efc70",
+   "cyber-c601692374"
   ],
   "ai": [
    "ai-1",
@@ -4870,7 +5035,12 @@
    "ai-3e6302f57c",
    "ai-d3b3949e6f",
    "ai-a0beaac744",
-   "ai-be3cd8a122"
+   "ai-be3cd8a122",
+   "ai-1221b6ac42",
+   "ai-20e7485230",
+   "ai-19c6a327d7",
+   "ai-534a152f98",
+   "ai-77fc56c4ac"
   ],
   "crypto": [
    "crypto-1",
@@ -4956,41 +5126,51 @@
    "crypto-d242011abb",
    "crypto-c53b19df68",
    "crypto-78e27431ac",
-   "crypto-a81dc380b9"
+   "crypto-a81dc380b9",
+   "crypto-504f415186",
+   "crypto-46232ec5fd",
+   "crypto-ac269864cd",
+   "crypto-cd099f5c98",
+   "crypto-dcf58d1b34",
+   "crypto-419dee23f6",
+   "crypto-f080a24520",
+   "crypto-8cd55e44e8",
+   "crypto-c215e1f459",
+   "crypto-5d95b63f22"
   ]
  },
  "top": [
   {
-   "ref": "cyber-eb9f99f2e2",
+   "ref": "cyber-56a924eb7a",
    "topic": "Cybersecurity",
-   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
    "source": "The Hacker News",
-   "date": "2026-12-12T17:18:35+05:30",
+   "date": "2026-12-13T11:44:43+05:30",
    "why": "",
-   "picked": "2026-12-12",
+   "picked": "2026-12-13",
    "id": "top-1"
   },
   {
-   "ref": "ai-ee664cb865",
+   "ref": "ai-20e7485230",
    "topic": "AI",
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
    "source": "TechCrunch AI",
-   "date": "2026-12-12T17:27:55+00:00",
-   "why": "OpenAI reportedly missed most of its revenue targets in November.",
-   "picked": "2026-12-12",
+   "date": "2026-12-13T16:00:00+00:00",
+   "why": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+   "picked": "2026-12-13",
    "id": "top-2"
   },
   {
-   "ref": "crypto-d7a4ae83f4",
+   "ref": "crypto-419dee23f6",
    "topic": "Cryptography",
-   "title": "Stop the STOP CSAM Act",
-   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-   "source": "Cryptography Engineering",
-   "date": "2026-12-11T15:48:04+00:00",
-   "why": "This is a slightly expanded version of a Twitter/Bluesky thread, and reads like one.",
-   "picked": "2026-12-12",
+   "title": "Efficient SIS$^\\infty$ Algorithms with Fewer Columns",
+   "url": "https://eprint.iacr.org/2026/3348",
+   "source": "IACR ePrint",
+   "date": "2026-12-13T12:54:18+00:00",
+   "why": "We study $\\ell_\\infty$ short integer solution (SIS) problem $\\mathrm{SIS}^\\infty_{n,m,q,\\beta}$.",
+   "picked": "2026-12-13",
    "id": "top-3"
   }
  ],
@@ -5210,9 +5390,45 @@
    "picked": "2026-12-11",
    "id": "th-2026-12-11-3",
    "rank": 3
+  },
+  {
+   "ref": "cyber-eb9f99f2e2",
+   "topic": "Cybersecurity",
+   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "source": "The Hacker News",
+   "date": "2026-12-12T17:18:35+05:30",
+   "why": "",
+   "picked": "2026-12-12",
+   "id": "th-2026-12-12-1",
+   "rank": 1
+  },
+  {
+   "ref": "ai-ee664cb865",
+   "topic": "AI",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-12T17:27:55+00:00",
+   "why": "OpenAI reportedly missed most of its revenue targets in November.",
+   "picked": "2026-12-12",
+   "id": "th-2026-12-12-2",
+   "rank": 2
+  },
+  {
+   "ref": "crypto-d7a4ae83f4",
+   "topic": "Cryptography",
+   "title": "Stop the STOP CSAM Act",
+   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+   "source": "Cryptography Engineering",
+   "date": "2026-12-11T15:48:04+00:00",
+   "why": "This is a slightly expanded version of a Twitter/Bluesky thread, and reads like one.",
+   "picked": "2026-12-12",
+   "id": "th-2026-12-12-3",
+   "rank": 3
   }
  ],
  "meta": {
-  "updated": "2026-12-12T17:43:28.673154+00:00"
+  "updated": "2026-12-13T17:29:15.429334+00:00"
  }
 }
