@@ -5093,6 +5093,15 @@
    "added": "2026-12-14T17:53:53.281147+00:00",
    "summary": "Open-weight models allow clients to run LLMs locally, thus keeping their data private from untrusted providers. However, running large models requires massive hardware and storage resources (especially challenging on res",
    "why": ""
+  },
+  "crypto-b7af464b00": {
+   "title": "Updatable Oblivious Key Value Stores with Access Control and Application to Multi Key Searchable Encryption",
+   "url": "https://eprint.iacr.org/2026/1590",
+   "source": "IACR ePrint",
+   "date": "2026-08-03T19:45:46+00:00",
+   "added": "2026-12-14T18:03:03.183180+00:00",
+   "summary": "Private information retrieval (PIR) lets clients read an outsourced database without revealing what they read, but the database is static: any change requires re-encoding. We introduce updatable oblivious key-value store",
+   "why": ""
   }
  },
  "order": {
@@ -5666,7 +5675,8 @@
    "crypto-abeeea0b55",
    "crypto-1105287dc5",
    "crypto-bdfe54affa",
-   "crypto-e8decee1f2"
+   "crypto-e8decee1f2",
+   "crypto-b7af464b00"
   ]
  },
  "top": [
@@ -5995,6 +6005,6 @@
   }
  ],
  "meta": {
-  "updated": "2026-12-14T17:53:53.281147+00:00"
+  "updated": "2026-12-14T18:03:03.183180+00:00"
  }
 }
