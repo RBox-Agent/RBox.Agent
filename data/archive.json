@@ -5705,6 +5705,627 @@
    "added": "2026-12-15T17:48:13.569543+00:00",
    "summary": "Let N(8,4) be the maximum, over Boolean functions of degree at most four in eight variables, of the minimum number of bent summands. We prove that three summands suffice for every such function. The known lower bound the",
    "why": ""
+  },
+  "cyber-e6870311d6": {
+   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T20:46:11+05:30",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusion",
+   "why": ""
+  },
+  "cyber-d0b6930b62": {
+   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+   "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T18:24:08+05:30",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis",
+   "why": ""
+  },
+  "cyber-0c4016648d": {
+   "title": "Rebuild the planet",
+   "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T17:16:04+05:30",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and",
+   "why": "For the last twelve months, I’ve worried that I was overestimating how fast this would change."
+  },
+  "cyber-bcce8936e7": {
+   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T16:54:34+05:30",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerabil",
+   "why": ""
+  },
+  "cyber-33b1db4364": {
+   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T15:54:02+05:30",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS scor",
+   "why": ""
+  },
+  "cyber-c8ae270527": {
+   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+   "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T12:44:09+05:30",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render",
+   "why": ""
+  },
+  "cyber-14465fb702": {
+   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+   "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T11:56:32+05:30",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthl",
+   "why": ""
+  },
+  "cyber-7241a00f6f": {
+   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T11:16:48+05:30",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing",
+   "why": "The U.S."
+  },
+  "cyber-077d449a00": {
+   "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
+   "url": "https://therecord.media/czech-republic-cyberattack-babis",
+   "source": "The Record",
+   "date": "2026-12-16T14:45:00+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.",
+   "why": ""
+  },
+  "cyber-358afb00df": {
+   "title": "Scottish health board warned twice before hackers stole two decades of patient data",
+   "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+   "source": "The Record",
+   "date": "2026-12-16T13:30:00+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, ge",
+   "why": ""
+  },
+  "cyber-f52831b730": {
+   "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
+   "url": "https://therecord.media/nemesiis-autohunt",
+   "source": "The Record",
+   "date": "2026-12-16T11:02:00+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday.",
+   "why": ""
+  },
+  "cyber-3749dfefdf": {
+   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+   "url": "https://therecord.media/trend-micro-nemesiis-breach",
+   "source": "The Record",
+   "date": "2026-12-16T10:32:00+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
+   "why": ""
+  },
+  "cyber-9afa206495": {
+   "title": "Hackers target Israeli company with military ties in destructive cyberattack",
+   "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
+   "source": "The Record",
+   "date": "2026-12-16T07:00:00+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak cybersecurity firm E",
+   "why": ""
+  },
+  "cyber-9b3f19aef7": {
+   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+   "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T11:46:07-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDS",
+   "why": ""
+  },
+  "cyber-61e25b7f6e": {
+   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T10:28:51-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and",
+   "why": "The U.S."
+  },
+  "cyber-157726d6b0": {
+   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+   "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T10:00:10-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligenc",
+   "why": ""
+  },
+  "cyber-4a2e39057c": {
+   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+   "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T08:01:09-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [..",
+   "why": ""
+  },
+  "cyber-ed1f81f480": {
+   "title": "Microsoft fixes Windows Hello issues caused by December updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T05:54:04-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates.",
+   "why": ""
+  },
+  "cyber-1768695a9e": {
+   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T04:34:00-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\"",
+   "why": ""
+  },
+  "cyber-2ec195861d": {
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T03:29:14-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday.",
+   "why": ""
+  },
+  "cyber-79ed1707e5": {
+   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+   "source": "BleepingComputer",
+   "date": "2026-12-16T02:19:18-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals.",
+   "why": ""
+  },
+  "cyber-7f77e5282a": {
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T15:53:52-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards.",
+   "why": ""
+  },
+  "cyber-e4e134e751": {
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "source": "BleepingComputer",
+   "date": "2026-12-15T15:00:03-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware.",
+   "why": ""
+  },
+  "cyber-33edb499e5": {
+   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+   "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+   "source": "SecurityWeek",
+   "date": "2026-12-16T14:22:28+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on",
+   "why": ""
+  },
+  "cyber-f3437b1a31": {
+   "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+   "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+   "source": "SecurityWeek",
+   "date": "2026-12-16T13:05:45+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on Security",
+   "why": ""
+  },
+  "cyber-5c3e8b8686": {
+   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+   "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+   "source": "SecurityWeek",
+   "date": "2026-12-16T13:00:23+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWee",
+   "why": ""
+  },
+  "cyber-5708428973": {
+   "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+   "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+   "source": "SecurityWeek",
+   "date": "2026-12-16T12:30:20+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
+   "why": ""
+  },
+  "cyber-81ddb80884": {
+   "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+   "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+   "source": "SecurityWeek",
+   "date": "2026-12-16T11:31:30+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents a",
+   "why": ""
+  },
+  "cyber-c9a5975479": {
+   "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "date": "2026-12-16T11:18:31+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on",
+   "why": ""
+  },
+  "cyber-ac3c0ec19d": {
+   "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+   "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+   "source": "SecurityWeek",
+   "date": "2026-12-16T11:08:31+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWee",
+   "why": "The cyberattacks across the country hit several states’ unemployment insurance portals."
+  },
+  "cyber-2b8138024e": {
+   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+   "source": "SecurityWeek",
+   "date": "2026-12-16T09:30:43+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+   "why": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands."
+  },
+  "cyber-40ced826bb": {
+   "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+   "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+   "source": "SecurityWeek",
+   "date": "2026-12-16T08:18:44+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek",
+   "why": ""
+  },
+  "cyber-8294e25a96": {
+   "title": "Hacking the Law",
+   "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
+   "source": "Schneier on Security",
+   "date": "2026-12-16T12:02:57+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the",
+   "why": ""
+  },
+  "ai-abd11cb3bd": {
+   "title": "Photoshop and Lightroom will let you disable generative AI",
+   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "source": "The Verge AI",
+   "date": "2026-12-16T10:45:27-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in",
+   "why": ""
+  },
+  "ai-c08d0e268c": {
+   "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "source": "The Verge AI",
+   "date": "2026-12-16T08:13:06-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat",
+   "why": ""
+  },
+  "ai-3e457bc640": {
+   "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "source": "The Verge AI",
+   "date": "2026-12-16T08:00:00-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how goo",
+   "why": "I'm usually averse to talking to technology when a reasonable alternative exists."
+  },
+  "ai-91d0dd82b0": {
+   "title": "AI shopping is glitchy, messy, and maybe great for business",
+   "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+   "source": "The Verge AI",
+   "date": "2026-12-16T07:00:00-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisle",
+   "why": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee."
+  },
+  "ai-940236a6ee": {
+   "title": "Gemini’s computer use is now free on Mac",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "source": "The Verge AI",
+   "date": "2026-12-15T16:45:14-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch f",
+   "why": ""
+  },
+  "ai-4c8e7aa07b": {
+   "title": "The New York Times reaches AI licensing deal with Google",
+   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "source": "The Verge AI",
+   "date": "2026-12-15T16:09:49-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summarie",
+   "why": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday."
+  },
+  "ai-4afa42db7b": {
+   "title": "AI is getting smarter — and better at hiding what it’s up to",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+   "source": "The Verge AI",
+   "date": "2026-12-15T14:00:00-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "That's according to a new report from the AI safety research organization METR, which found that from August 2024",
+   "why": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions."
+  },
+  "ai-3765540da7": {
+   "title": "Muse AI now has a Windows app",
+   "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+   "source": "The Verge AI",
+   "date": "2026-12-15T13:46:25-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official",
+   "why": ""
+  },
+  "ai-797e8d8a06": {
+   "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+   "source": "The Verge AI",
+   "date": "2026-12-15T13:12:17-05:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentati",
+   "why": ""
+  },
+  "ai-a629fa486f": {
+   "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+   "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+   "source": "Ars Technica AI",
+   "date": "2026-12-16T12:15:53+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+   "why": "Kansas man fighting Airbnb faces sanctions over his AI use."
+  },
+  "ai-6d93aeb792": {
+   "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+   "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+   "source": "Ars Technica AI",
+   "date": "2026-12-15T18:49:20+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+   "why": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers."
+  },
+  "ai-734dbc9df2": {
+   "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+   "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+   "source": "Ars Technica AI",
+   "date": "2026-12-15T18:00:31+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+   "why": "The DeepMind team believes Lyria 4 can be an element of your creative expression."
+  },
+  "ai-07a97e6e0c": {
+   "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-16T15:54:58+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+   "why": ""
+  },
+  "ai-3cec60e80b": {
+   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-16T15:34:04+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+   "why": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
+  },
+  "ai-c871c7e258": {
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-16T14:00:00+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+   "why": "Adobe's new setting will turn off features like Generative Fill."
+  },
+  "ai-b4a7dbed6a": {
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-16T03:42:00+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Muse app will be available only on iOS in India at launch",
+   "why": "Muse app will be available only on iOS in India at launch"
+  },
+  "ai-6e041aacb5": {
+   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-15T23:48:41+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+   "why": ""
+  },
+  "ai-8d295b7ed0": {
+   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-15T23:35:00+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+   "why": ""
+  },
+  "ai-afce8991c6": {
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-15T21:34:10+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+   "why": ""
+  },
+  "ai-6efa88f56a": {
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-15T20:49:47+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+   "why": ""
+  },
+  "ai-14ad14ef5d": {
+   "title": "Will a cuter robot get physical AI into homes faster?",
+   "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-15T20:28:45+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+   "why": ""
+  },
+  "ai-8084db0a1c": {
+   "title": "AI agents are running into a busywork problem",
+   "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-15T19:48:51+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+   "why": ""
+  },
+  "ai-754c963748": {
+   "title": "Bots have taken over the internet. The data confirms it",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "source": "MIT Technology Review AI",
+   "date": "2026-12-16T14:00:00+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest year",
+   "why": "The internet has never been busier, but at the same time it feels awfully lonely out there."
+  },
+  "ai-8a02740011": {
+   "title": "Modernizing enterprise infrastructure for AI",
+   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "source": "MIT Technology Review AI",
+   "date": "2026-12-16T13:30:00+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that s",
+   "why": "For 15 years, cloud-first was the prevailing approach for enterprise IT."
+  },
+  "ai-50a4dae2f9": {
+   "title": "Making data security an advantage in the AI era",
+   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+   "source": "MIT Technology Review AI",
+   "date": "2026-12-16T13:00:00+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming p",
+   "why": ""
+  },
+  "ai-bab42aca15": {
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "source": "OpenAI News",
+   "date": "2026-12-16T00:00:00+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "why": ""
+  },
+  "ai-4474ad40f1": {
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "source": "OpenAI News",
+   "date": "2026-12-15T18:00:00+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Some flaws may be more reliably exploitable than previously thought.",
+   "why": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability."
+  },
+  "ai-3234257a61": {
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "source": "OpenAI News",
+   "date": "2026-12-15T18:00:00+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "why": ""
+  },
+  "crypto-f001c7e267": {
+   "title": "MLWE’s impact on Web Metrics, mTLS TTLB, and AWS service endpoint connections",
+   "url": "https://eprint.iacr.org/2025/2235",
+   "source": "IACR ePrint",
+   "date": "2025-12-11T17:55:09+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Migrating to quantum-resistant cryptographic algorithms, specifically the NIST-standardized Module Learning with Errors (MLWE) primitives, would inevitably result in data transmission overhead in secure transport protoco",
+   "why": ""
+  },
+  "crypto-5851b73d01": {
+   "title": "A Closer Look at Falcon",
+   "url": "https://eprint.iacr.org/2024/1769",
+   "source": "IACR ePrint",
+   "date": "2024-10-30T09:03:58+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Based on the celebrated full-domain-hash framework of Gentry, Peikert and Vaikuntanathan (GPV) (STOC'08), Falcon leverages NTRU",
+   "why": "Falcon is a winner of NIST's six-year post-quantum cryptography standardisation competition."
+  },
+  "crypto-113233576e": {
+   "title": "Impersonation Resilience of Subversion-Resilient UC Protocols",
+   "url": "https://eprint.iacr.org/2026/2267",
+   "source": "IACR ePrint",
+   "date": "2026-09-29T19:07:17+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Subversion attacks where the attacker aims to replace parts of a cryptographic system by manipulated parts in an undetectable manner have been shown to model both theoretical and practical attacks such as supply chain at",
+   "why": ""
+  },
+  "crypto-8aa89d871f": {
+   "title": "Round-Preserving Compilers for Super-Rushing Secure MPC",
+   "url": "https://eprint.iacr.org/2026/1745",
+   "source": "IACR ePrint",
+   "date": "2026-08-20T09:28:14+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Practical implementations of synchronous MPC protocols typically require each party to advance to the next round as soon as they have received all expected messages. This deviates from the theoretical synchronous round-b",
+   "why": ""
+  },
+  "crypto-558c1c17fc": {
+   "title": "From Sail Bytes to ELF Bytes: End-to-End Constant-Time X25519 on RV64IM",
+   "url": "https://eprint.iacr.org/2026/3295",
+   "source": "IACR ePrint",
+   "date": "2026-12-10T09:29:25+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "On RV64IM processors without conditional-move instructions, compiling branchless C cryptography with GCC 14.2.0 -O3 injects secret-dependent branches into both OpenSSL 3.0.13 and libsodium 1.0.22; OpenSSL's key generatio",
+   "why": ""
+  },
+  "crypto-5b234ab7b5": {
+   "title": "zk-BAN: An Anonymous Blocklisting System with Efficient Non-Revocation Proving",
+   "url": "https://eprint.iacr.org/2026/2274",
+   "source": "IACR ePrint",
+   "date": "2026-09-30T07:42:06+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Anonymous blocklisting enables services to revoke malicious users while preserving anonymity for honest users, although prior work suffers from expensive proof generation costs, especially on resource-constrained devices",
+   "why": ""
+  },
+  "crypto-5138d1c115": {
+   "title": "SoK: Connecting the Dots in Privacy-Preserving ML - Systematization of MPC Protocols and Conversions Between Secret Sharing Schemes",
+   "url": "https://eprint.iacr.org/2025/1679",
+   "source": "IACR ePrint",
+   "date": "2025-09-16T14:00:46+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "Privacy-preserving machine learning (PPML) has become increasingly important due to the need to protect sensitive data during training and inference. Secure multiparty computation (MPC) and homomorphic encryption (HE) ha",
+   "why": ""
+  },
+  "crypto-199e362621": {
+   "title": "Quasipolynomial Cryptanalysis of the McEliece Cryptosystem (or: PIR Meets McEliece)",
+   "url": "https://eprint.iacr.org/2026/1630",
+   "source": "IACR ePrint",
+   "date": "2026-08-07T03:18:08+00:00",
+   "added": "2026-12-16T17:01:36.446713+00:00",
+   "summary": "The McEliece code-based cryptosystem, utilizing binary Goppa codes, is the earliest public-key encryption scheme that is still considered post-quantum secure. We present a simple, classical quasipolynomial-time distingui",
+   "why": ""
   }
  },
  "order": {
@@ -6008,7 +6629,40 @@
    "cyber-33604c24ff",
    "cyber-6526e48319",
    "cyber-be5b08ecd2",
-   "cyber-44ad4690a7"
+   "cyber-44ad4690a7",
+   "cyber-e6870311d6",
+   "cyber-d0b6930b62",
+   "cyber-0c4016648d",
+   "cyber-bcce8936e7",
+   "cyber-33b1db4364",
+   "cyber-c8ae270527",
+   "cyber-14465fb702",
+   "cyber-7241a00f6f",
+   "cyber-077d449a00",
+   "cyber-358afb00df",
+   "cyber-f52831b730",
+   "cyber-3749dfefdf",
+   "cyber-9afa206495",
+   "cyber-9b3f19aef7",
+   "cyber-61e25b7f6e",
+   "cyber-157726d6b0",
+   "cyber-4a2e39057c",
+   "cyber-ed1f81f480",
+   "cyber-1768695a9e",
+   "cyber-2ec195861d",
+   "cyber-79ed1707e5",
+   "cyber-7f77e5282a",
+   "cyber-e4e134e751",
+   "cyber-33edb499e5",
+   "cyber-f3437b1a31",
+   "cyber-5c3e8b8686",
+   "cyber-5708428973",
+   "cyber-81ddb80884",
+   "cyber-c9a5975479",
+   "cyber-ac3c0ec19d",
+   "cyber-2b8138024e",
+   "cyber-40ced826bb",
+   "cyber-8294e25a96"
   ],
   "ai": [
    "ai-1",
@@ -6234,7 +6888,35 @@
    "ai-6b47347d51",
    "ai-e7d1442e16",
    "ai-b14c2b6f42",
-   "ai-9c6dcac455"
+   "ai-9c6dcac455",
+   "ai-abd11cb3bd",
+   "ai-c08d0e268c",
+   "ai-3e457bc640",
+   "ai-91d0dd82b0",
+   "ai-940236a6ee",
+   "ai-4c8e7aa07b",
+   "ai-4afa42db7b",
+   "ai-3765540da7",
+   "ai-797e8d8a06",
+   "ai-a629fa486f",
+   "ai-6d93aeb792",
+   "ai-734dbc9df2",
+   "ai-07a97e6e0c",
+   "ai-3cec60e80b",
+   "ai-c871c7e258",
+   "ai-b4a7dbed6a",
+   "ai-6e041aacb5",
+   "ai-8d295b7ed0",
+   "ai-afce8991c6",
+   "ai-6efa88f56a",
+   "ai-14ad14ef5d",
+   "ai-8084db0a1c",
+   "ai-754c963748",
+   "ai-8a02740011",
+   "ai-50a4dae2f9",
+   "ai-bab42aca15",
+   "ai-4474ad40f1",
+   "ai-3234257a61"
   ],
   "crypto": [
    "crypto-1",
@@ -6346,30 +7028,38 @@
    "crypto-3ebee429d8",
    "crypto-4d91bea73e",
    "crypto-696caa63d0",
-   "crypto-a33c85d2e5"
+   "crypto-a33c85d2e5",
+   "crypto-f001c7e267",
+   "crypto-5851b73d01",
+   "crypto-113233576e",
+   "crypto-8aa89d871f",
+   "crypto-558c1c17fc",
+   "crypto-5b234ab7b5",
+   "crypto-5138d1c115",
+   "crypto-199e362621"
   ]
  },
  "top": [
   {
-   "ref": "cyber-9381a719dc",
+   "ref": "cyber-e6870311d6",
    "topic": "Cybersecurity",
-   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-   "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
    "source": "The Hacker News",
-   "date": "2026-12-15T21:52:43+05:30",
+   "date": "2026-12-16T20:46:11+05:30",
    "why": "",
-   "picked": "2026-12-15",
+   "picked": "2026-12-16",
    "id": "top-1"
   },
   {
-   "ref": "ai-0f14ce5d69",
+   "ref": "ai-07a97e6e0c",
    "topic": "AI",
-   "title": "Nvidia reportedly pauses AI chip shipments to China",
-   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
    "source": "TechCrunch AI",
-   "date": "2026-12-15T15:11:14+00:00",
+   "date": "2026-12-16T15:54:58+00:00",
    "why": "",
-   "picked": "2026-12-15",
+   "picked": "2026-12-16",
    "id": "top-2"
   },
   {
@@ -6380,7 +7070,7 @@
    "source": "IACR ePrint",
    "date": "2026-12-13T12:54:18+00:00",
    "why": "We study $\\ell_\\infty$ short integer solution (SIS) problem $\\mathrm{SIS}^\\infty_{n,m,q,\\beta}$.",
-   "picked": "2026-12-15",
+   "picked": "2026-12-16",
    "id": "top-3"
   }
  ],
@@ -6708,9 +7398,45 @@
    "picked": "2026-12-14",
    "id": "th-2026-12-14-3",
    "rank": 3
+  },
+  {
+   "ref": "cyber-9381a719dc",
+   "topic": "Cybersecurity",
+   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "source": "The Hacker News",
+   "date": "2026-12-15T21:52:43+05:30",
+   "why": "",
+   "picked": "2026-12-15",
+   "id": "th-2026-12-15-1",
+   "rank": 1
+  },
+  {
+   "ref": "ai-0f14ce5d69",
+   "topic": "AI",
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-15T15:11:14+00:00",
+   "why": "",
+   "picked": "2026-12-15",
+   "id": "th-2026-12-15-2",
+   "rank": 2
+  },
+  {
+   "ref": "crypto-419dee23f6",
+   "topic": "Cryptography",
+   "title": "Efficient SIS$^\\infty$ Algorithms with Fewer Columns",
+   "url": "https://eprint.iacr.org/2026/3348",
+   "source": "IACR ePrint",
+   "date": "2026-12-13T12:54:18+00:00",
+   "why": "We study $\\ell_\\infty$ short integer solution (SIS) problem $\\mathrm{SIS}^\\infty_{n,m,q,\\beta}$.",
+   "picked": "2026-12-15",
+   "id": "th-2026-12-15-3",
+   "rank": 3
   }
  ],
  "meta": {
-  "updated": "2026-12-15T18:02:27.024401+00:00"
+  "updated": "2026-12-16T17:01:36.446713+00:00"
  }
 }
