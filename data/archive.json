@@ -6326,6 +6326,33 @@
    "added": "2026-12-16T17:01:36.446713+00:00",
    "summary": "The McEliece code-based cryptosystem, utilizing binary Goppa codes, is the earliest public-key encryption scheme that is still considered post-quantum secure. We present a simple, classical quasipolynomial-time distingui",
    "why": ""
+  },
+  "cyber-9aeecdebea": {
+   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T22:30:55+05:30",
+   "added": "2026-12-16T17:18:33.190057+00:00",
+   "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps",
+   "why": ""
+  },
+  "cyber-6d181fbae6": {
+   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "source": "The Hacker News",
+   "date": "2026-12-16T22:26:17+05:30",
+   "added": "2026-12-16T17:18:33.190057+00:00",
+   "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed",
+   "why": ""
+  },
+  "ai-4c652b4198": {
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "source": "OpenAI News",
+   "date": "2026-12-16T00:00:00+00:00",
+   "added": "2026-12-16T17:18:33.190057+00:00",
+   "summary": "Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "why": "Brex is testing Daybreak in application security."
   }
  },
  "order": {
@@ -6662,7 +6689,9 @@
    "cyber-ac3c0ec19d",
    "cyber-2b8138024e",
    "cyber-40ced826bb",
-   "cyber-8294e25a96"
+   "cyber-8294e25a96",
+   "cyber-9aeecdebea",
+   "cyber-6d181fbae6"
   ],
   "ai": [
    "ai-1",
@@ -6916,7 +6945,8 @@
    "ai-50a4dae2f9",
    "ai-bab42aca15",
    "ai-4474ad40f1",
-   "ai-3234257a61"
+   "ai-3234257a61",
+   "ai-4c652b4198"
   ],
   "crypto": [
    "crypto-1",
@@ -7437,6 +7467,6 @@
   }
  ],
  "meta": {
-  "updated": "2026-12-16T17:01:36.446713+00:00"
+  "updated": "2026-12-16T17:18:33.190057+00:00"
  }
 }
