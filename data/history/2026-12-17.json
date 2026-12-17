@@ -1,0 +1,681 @@
+{
+ "date": "2026-12-17",
+ "added": [
+  {
+   "id": "cyber-a82e564db2",
+   "collection": "cyber",
+   "props": {
+    "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+    "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+    "source": "The Hacker News",
+    "date": "2026-12-17T20:25:00+05:30",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-d5942b39bf",
+   "collection": "cyber",
+   "props": {
+    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+    "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "source": "The Hacker News",
+    "date": "2026-12-17T20:19:19+05:30",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-f585c5791c",
+   "collection": "cyber",
+   "props": {
+    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+    "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+    "source": "The Hacker News",
+    "date": "2026-12-17T19:54:20+05:30",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-7df030751b",
+   "collection": "cyber",
+   "props": {
+    "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+    "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+    "source": "The Hacker News",
+    "date": "2026-12-17T19:21:19+05:30",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto'",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-f0b3597877",
+   "collection": "cyber",
+   "props": {
+    "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+    "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+    "source": "The Hacker News",
+    "date": "2026-12-17T18:27:41+05:30",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, dis",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-09daa46bdf",
+   "collection": "cyber",
+   "props": {
+    "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+    "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+    "source": "The Hacker News",
+    "date": "2026-12-17T18:10:00+05:30",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendousl",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-ec7ab52d85",
+   "collection": "cyber",
+   "props": {
+    "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+    "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+    "source": "The Hacker News",
+    "date": "2026-12-17T17:00:39+05:30",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlem",
+    "why": "Google has agreed to pay $1 billion to settle with the U.S."
+   }
+  },
+  {
+   "id": "cyber-7852360d63",
+   "collection": "cyber",
+   "props": {
+    "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+    "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "source": "The Hacker News",
+    "date": "2026-12-17T14:17:35+05:30",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-7829509fb2",
+   "collection": "cyber",
+   "props": {
+    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "source": "The Hacker News",
+    "date": "2026-12-17T14:06:28+05:30",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filt",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-f999c1ba40",
+   "collection": "cyber",
+   "props": {
+    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+    "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+    "source": "The Hacker News",
+    "date": "2026-12-17T14:00:11+05:30",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-eb8595599a",
+   "collection": "cyber",
+   "props": {
+    "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
+    "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
+    "source": "The Record",
+    "date": "2026-12-17T14:59:00+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-b386514133",
+   "collection": "cyber",
+   "props": {
+    "title": "Google agrees to $1 billion fine for requiring AI search for children",
+    "url": "https://therecord.media/google-ai-overview-ftc",
+    "source": "The Record",
+    "date": "2026-12-17T14:30:00+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the Federal Trade Commission.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-20121af2d2",
+   "collection": "cyber",
+   "props": {
+    "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
+    "url": "https://therecord.media/belarus-silver-fox-china-malware",
+    "source": "The Record",
+    "date": "2026-12-17T14:28:00+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-83d6fe601a",
+   "collection": "cyber",
+   "props": {
+    "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+    "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+    "source": "The Record",
+    "date": "2026-12-17T14:15:00+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined $1.55",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-ea27dcd337",
+   "collection": "cyber",
+   "props": {
+    "title": "Germany commandeers Android malware to alert victims to device infections",
+    "url": "https://therecord.media/germany-android-malware-infection",
+    "source": "The Record",
+    "date": "2026-12-17T13:00:00+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Germany’s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infe",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-2a684c1ab0",
+   "collection": "cyber",
+   "props": {
+    "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+    "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+    "source": "BleepingComputer",
+    "date": "2026-12-17T11:38:25-05:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-a5c92397d9",
+   "collection": "cyber",
+   "props": {
+    "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+    "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+    "source": "BleepingComputer",
+    "date": "2026-12-17T10:29:51-05:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-6ebe0aa933",
+   "collection": "cyber",
+   "props": {
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "source": "BleepingComputer",
+    "date": "2026-12-17T10:01:11-05:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential comp",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-f692041222",
+   "collection": "cyber",
+   "props": {
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+    "source": "BleepingComputer",
+    "date": "2026-12-17T09:27:54-05:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-d5ab9c7de9",
+   "collection": "cyber",
+   "props": {
+    "title": "TikTok fined $2 bilion in Europe over addictive design",
+    "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+    "source": "BleepingComputer",
+    "date": "2026-12-17T08:24:48-05:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-2f542cb8e7",
+   "collection": "cyber",
+   "props": {
+    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+    "source": "BleepingComputer",
+    "date": "2026-12-17T07:21:42-05:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-cd12b8096c",
+   "collection": "cyber",
+   "props": {
+    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+    "source": "BleepingComputer",
+    "date": "2026-12-17T06:19:46-05:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-3271b88012",
+   "collection": "cyber",
+   "props": {
+    "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+    "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+    "source": "BleepingComputer",
+    "date": "2026-12-17T05:00:00-05:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-544fa0474d",
+   "collection": "cyber",
+   "props": {
+    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "source": "BleepingComputer",
+    "date": "2026-12-16T20:34:34-05:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.",
+    "why": "The U.S."
+   }
+  },
+  {
+   "id": "cyber-756416c612",
+   "collection": "cyber",
+   "props": {
+    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+    "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+    "source": "BleepingComputer",
+    "date": "2026-12-16T17:32:21-05:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-94534cdb73",
+   "collection": "cyber",
+   "props": {
+    "title": "Redis Development Systems Hacked, Customer Data Exposed",
+    "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+    "source": "SecurityWeek",
+    "date": "2026-12-17T14:41:17+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-25010d39e5",
+   "collection": "cyber",
+   "props": {
+    "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+    "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+    "source": "SecurityWeek",
+    "date": "2026-12-17T12:34:51+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first o",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-cf936bb1c1",
+   "collection": "cyber",
+   "props": {
+    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+    "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+    "source": "SecurityWeek",
+    "date": "2026-12-17T11:53:15+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeare",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-2a4d769c13",
+   "collection": "cyber",
+   "props": {
+    "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+    "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+    "source": "SecurityWeek",
+    "date": "2026-12-17T10:54:33+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWe",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-8bf8e0e119",
+   "collection": "cyber",
+   "props": {
+    "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+    "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+    "source": "SecurityWeek",
+    "date": "2026-12-17T10:37:49+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-b31e7c32f4",
+   "collection": "cyber",
+   "props": {
+    "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+    "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+    "source": "SecurityWeek",
+    "date": "2026-12-17T05:31:30+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-f1f2690fdb",
+   "collection": "cyber",
+   "props": {
+    "title": "New Cryptanalytic Results Against ECC",
+    "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+    "source": "Schneier on Security",
+    "date": "2026-12-17T12:06:30+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Pt",
+    "why": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC."
+   }
+  },
+  {
+   "id": "ai-0fefa54199",
+   "collection": "ai",
+   "props": {
+    "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+    "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+    "source": "The Verge AI",
+    "date": "2026-12-17T10:00:00-05:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-beea060f09",
+   "collection": "ai",
+   "props": {
+    "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+    "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "source": "The Verge AI",
+    "date": "2026-12-17T08:30:00-05:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-ea7daf6e72",
+   "collection": "ai",
+   "props": {
+    "title": "You can talk to Muse on Meta’s AI smart glasses now",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+    "source": "The Verge AI",
+    "date": "2026-12-16T13:30:00-05:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-2d5e129190",
+   "collection": "ai",
+   "props": {
+    "title": "Google scraps plan to force schools to allow AI summaries to use search",
+    "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+    "source": "The Verge AI",
+    "date": "2026-12-16T13:20:59-05:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-b58f395e0b",
+   "collection": "ai",
+   "props": {
+    "title": "OpenAI thinks AI agents need to get simpler",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "source": "The Verge AI",
+    "date": "2026-12-16T11:33:19-05:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-f4ca3f8ba4",
+   "collection": "ai",
+   "props": {
+    "title": "Open models had a moment this year: Here's what you need to know about them.",
+    "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+    "source": "Ars Technica AI",
+    "date": "2026-12-17T12:00:05+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Experts explain why open models don’t work quite like open source software.",
+    "why": "Experts explain why open models don’t work quite like open source software."
+   }
+  },
+  {
+   "id": "ai-f29ed358c1",
+   "collection": "ai",
+   "props": {
+    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+    "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+    "source": "Ars Technica AI",
+    "date": "2026-12-16T18:47:34+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+    "why": "US tech firms found Russian recruiters using their AI and social media tools."
+   }
+  },
+  {
+   "id": "ai-0418693892",
+   "collection": "ai",
+   "props": {
+    "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+    "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+    "source": "Ars Technica AI",
+    "date": "2026-12-16T17:49:10+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+    "why": "FTC gets Google to cave to parents’ demands on AI search in schools."
+   }
+  },
+  {
+   "id": "ai-dd7959584f",
+   "collection": "ai",
+   "props": {
+    "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+    "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17T15:21:16+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-37aec233da",
+   "collection": "ai",
+   "props": {
+    "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17T14:30:22+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-05d1211086",
+   "collection": "ai",
+   "props": {
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17T04:53:24+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-9c9a7a4a94",
+   "collection": "ai",
+   "props": {
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17T01:09:22+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-578819d008",
+   "collection": "ai",
+   "props": {
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17T00:21:58+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-0e555d8606",
+   "collection": "ai",
+   "props": {
+    "title": "Google launches Titanium, its first dedicated frontier cyber model",
+    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T22:01:11+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-57e55e4fa5",
+   "collection": "ai",
+   "props": {
+    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T20:48:54+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-85874d110f",
+   "collection": "ai",
+   "props": {
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T20:40:00+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-5e3329be4c",
+   "collection": "ai",
+   "props": {
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T20:38:07+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-21428610be",
+   "collection": "ai",
+   "props": {
+    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+    "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-16T19:13:34+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-7cd4eaa9f5",
+   "collection": "ai",
+   "props": {
+    "title": "These 10 charts show what changed in AI in 2026",
+    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "source": "MIT Technology Review AI",
+    "date": "2026-12-17T09:40:09+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the A",
+    "why": "It’s been a crazy year for AI."
+   }
+  },
+  {
+   "id": "ai-3bf7f4bcff",
+   "collection": "ai",
+   "props": {
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "source": "OpenAI News",
+    "date": "2026-12-17T00:00:00+00:00",
+    "added": "2026-12-17T17:00:03.305876+00:00",
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "why": ""
+   }
+  }
+ ]
+}
