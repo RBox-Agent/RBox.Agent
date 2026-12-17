@@ -676,6 +676,110 @@
     "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
     "why": ""
    }
+  },
+  {
+   "id": "ai-c2e6e3b30e",
+   "collection": "ai",
+   "props": {
+    "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+    "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-17T17:00:00+00:00",
+    "added": "2026-12-17T17:18:48.790293+00:00",
+    "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-31ac85bd07",
+   "collection": "crypto",
+   "props": {
+    "title": "Breaking the Spell: Cryptanalysis of VDOO",
+    "url": "https://eprint.iacr.org/2026/2178",
+    "source": "IACR ePrint",
+    "date": "2026-09-23T13:43:34+00:00",
+    "added": "2026-12-17T17:18:48.790293+00:00",
+    "summary": "VDOO is a Rainbow-like multivariate signature scheme with additional ``diagonal” structure intended to resist structural attacks. We show that its security is governed primarily by the first two oil layers, while the dia",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-9d6c06599e",
+   "collection": "crypto",
+   "props": {
+    "title": "AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents",
+    "url": "https://eprint.iacr.org/2026/3349",
+    "source": "IACR ePrint",
+    "date": "2026-12-13T13:43:42+00:00",
+    "added": "2026-12-17T17:18:48.790293+00:00",
+    "summary": "They access accounts, make purchases, and spawn sub agents. Yet deployed systems commonly hand agents the user’s full credentials. That leaves no way to tell user actions from",
+    "why": "AI agents increasingly act on users’ behalf."
+   }
+  },
+  {
+   "id": "crypto-954b6127d2",
+   "collection": "crypto",
+   "props": {
+    "title": "GATOR: Group Action AdapTOR Signatures via MPC-in-the-Head",
+    "url": "https://eprint.iacr.org/2026/1067",
+    "source": "IACR ePrint",
+    "date": "2026-05-27T09:15:53+00:00",
+    "added": "2026-12-17T17:18:48.790293+00:00",
+    "summary": "They enhance blockchain functionality by enabling applications such as atomic swaps, payment channels, and other fair-exchange protoco",
+    "why": "Adaptor signatures are a foundational fairness primitive for blockchain applications."
+   }
+  },
+  {
+   "id": "crypto-8dfe78c6f9",
+   "collection": "crypto",
+   "props": {
+    "title": "Rare-Event Decorrelation for Linear Tests of Low-Complexity Pseudorandom Functions",
+    "url": "https://eprint.iacr.org/2026/2357",
+    "source": "IACR ePrint",
+    "date": "2026-10-05T08:05:39+00:00",
+    "added": "2026-12-17T17:18:48.790293+00:00",
+    "summary": "For a uniformly random Boolean function, the XOR of its values on any nonempty set of distinct inputs is unbiased. We ask whether relations among the inputs can bias this XOR for two low-depth pseudorandom function (PRF)",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-3a2e9bdb2e",
+   "collection": "crypto",
+   "props": {
+    "title": "UC, Categorically: Rigorous Diagrammatic Proofs",
+    "url": "https://eprint.iacr.org/2026/1605",
+    "source": "IACR ePrint",
+    "date": "2026-08-04T15:37:02+00:00",
+    "added": "2026-12-17T17:18:48.790293+00:00",
+    "summary": "Here we apply it to give a theory of secure composition. In particular, we provide a categorical treatment of Canetti",
+    "why": "Category theory is a mathematical theory of composition, widely used in logic, computing, and physics."
+   }
+  },
+  {
+   "id": "crypto-999cf3ba19",
+   "collection": "crypto",
+   "props": {
+    "title": "Unconditional Supersingular Endomorphism Search with Explicit Polylogarithmic Overhead",
+    "url": "https://eprint.iacr.org/2026/3298",
+    "source": "IACR ePrint",
+    "date": "2026-12-10T13:44:48+00:00",
+    "added": "2026-12-17T17:18:48.790293+00:00",
+    "summary": "Given a supersingular elliptic curve over $\\mathbb{F}_{p^2}$, the problem OneEnd asks for one efficiently evaluable non-scalar endomorphism. We give an unconditional classical Las Vegas algorithm in the bit-cost random-a",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-a80871e962",
+   "collection": "crypto",
+   "props": {
+    "title": "Keyed-Verification Anonymous Credentials with Highly Efficient Partial Disclosure",
+    "url": "https://eprint.iacr.org/2025/041",
+    "source": "IACR ePrint",
+    "date": "2025-01-10T18:08:39+00:00",
+    "added": "2026-12-17T17:18:48.790293+00:00",
+    "summary": "An anonymous credential (AC) system with partial disclosure allows users to prove possession of a credential issued by an issuer while selectively disclosing a subset of their attributes to a verifier in a privacy-preser",
+    "why": ""
+   }
   }
  ]
 }
