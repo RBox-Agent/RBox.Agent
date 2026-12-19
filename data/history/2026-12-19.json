@@ -1,0 +1,512 @@
+{
+ "date": "2026-12-19",
+ "added": [
+  {
+   "id": "cyber-a325a7c33d",
+   "collection": "cyber",
+   "props": {
+    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+    "source": "The Hacker News",
+    "date": "2026-12-19T12:53:54+05:30",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-2bccd79387",
+   "collection": "cyber",
+   "props": {
+    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+    "source": "The Hacker News",
+    "date": "2026-12-19T12:27:04+05:30",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help persona",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-fb7a1aeafc",
+   "collection": "cyber",
+   "props": {
+    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+    "source": "The Hacker News",
+    "date": "2026-12-19T12:19:06+05:30",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Ex",
+    "why": "The U.S."
+   }
+  },
+  {
+   "id": "cyber-3f7cfb7c7d",
+   "collection": "cyber",
+   "props": {
+    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+    "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+    "source": "The Hacker News",
+    "date": "2026-12-18T23:15:31+05:30",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is de",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-76687b0fff",
+   "collection": "cyber",
+   "props": {
+    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "source": "The Hacker News",
+    "date": "2026-12-18T23:14:35+05:30",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help custom",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-842f889b3c",
+   "collection": "cyber",
+   "props": {
+    "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+    "url": "https://therecord.media/italy-social-media-ban-children",
+    "source": "The Record",
+    "date": "2026-12-18T18:32:00+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+    "why": "Italy's proposed law for social media use by children sets the bar at 13 years or younger."
+   }
+  },
+  {
+   "id": "cyber-7624aa623a",
+   "collection": "cyber",
+   "props": {
+    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "source": "BleepingComputer",
+    "date": "2026-12-19T10:26:32-05:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's C",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-8fe4104e19",
+   "collection": "cyber",
+   "props": {
+    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "source": "BleepingComputer",
+    "date": "2026-12-19T10:17:34-05:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-a8faa65648",
+   "collection": "cyber",
+   "props": {
+    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+    "source": "BleepingComputer",
+    "date": "2026-12-18T17:41:27-05:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-43f92c0cf6",
+   "collection": "cyber",
+   "props": {
+    "title": "FreshBooks takes accounting platform offline after security threat",
+    "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+    "source": "BleepingComputer",
+    "date": "2026-12-18T16:11:31-05:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-afe857d90e",
+   "collection": "cyber",
+   "props": {
+    "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+    "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+    "source": "BleepingComputer",
+    "date": "2026-12-18T15:12:09-05:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-a7160b5a42",
+   "collection": "cyber",
+   "props": {
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "source": "BleepingComputer",
+    "date": "2026-12-18T14:54:51-05:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-856d5093ec",
+   "collection": "cyber",
+   "props": {
+    "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+    "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+    "source": "SecurityWeek",
+    "date": "2026-12-19T12:58:06+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWee",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-606c3f1ddd",
+   "collection": "cyber",
+   "props": {
+    "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+    "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+    "source": "SecurityWeek",
+    "date": "2026-12-19T12:24:27+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWee",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-488f7b7906",
+   "collection": "cyber",
+   "props": {
+    "title": "Friday Squid Blogging: Two Hours of Squid",
+    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+    "source": "Schneier on Security",
+    "date": "2026-12-18T22:03:46+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and zoomies.̶",
+    "why": "The Monterey Bay Aquarium has a two-hour video from their squid tank."
+   }
+  },
+  {
+   "id": "ai-62ac0a4ffa",
+   "collection": "ai",
+   "props": {
+    "title": "The year AI got better, and the backlash got worse",
+    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "source": "The Verge AI",
+    "date": "2026-12-19T10:00:00-05:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to age",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-e6d959b1ae",
+   "collection": "ai",
+   "props": {
+    "title": "Of course AI can’t make GTA VI",
+    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "source": "The Verge AI",
+    "date": "2026-12-19T09:00:00-05:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge techn",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-628588c4c4",
+   "collection": "ai",
+   "props": {
+    "title": "Our favorite Installer things of 2026",
+    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+    "source": "The Verge AI",
+    "date": "2026-12-19T08:00:00-05:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This we",
+    "why": "Hi, friends!"
+   }
+  },
+  {
+   "id": "ai-2fe628f83e",
+   "collection": "ai",
+   "props": {
+    "title": "ChatGPT’s Skydive voice control is now on Windows",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+    "source": "The Verge AI",
+    "date": "2026-12-18T18:04:08-05:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-d2f963af8d",
+   "collection": "ai",
+   "props": {
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "source": "The Verge AI",
+    "date": "2026-12-18T17:37:33-05:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-1d8802d127",
+   "collection": "ai",
+   "props": {
+    "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+    "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+    "source": "Ars Technica AI",
+    "date": "2026-12-18T21:59:31+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+    "why": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”"
+   }
+  },
+  {
+   "id": "ai-0f252200e3",
+   "collection": "ai",
+   "props": {
+    "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+    "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+    "source": "Ars Technica AI",
+    "date": "2026-12-18T17:59:32+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+    "why": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines."
+   }
+  },
+  {
+   "id": "ai-5d21ce2fab",
+   "collection": "ai",
+   "props": {
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-18T23:43:27+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-7df8069ab8",
+   "collection": "ai",
+   "props": {
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-18T22:19:44+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-3b71120326",
+   "collection": "ai",
+   "props": {
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-18T20:48:26+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-7937d54a3b",
+   "collection": "ai",
+   "props": {
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "source": "OpenAI News",
+    "date": "2026-12-18T11:30:00+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-d7e1ba763c",
+   "collection": "ai",
+   "props": {
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "source": "OpenAI News",
+    "date": "2026-12-18T08:00:00+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-82e2ef08ec",
+   "collection": "ai",
+   "props": {
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "source": "OpenAI News",
+    "date": "2026-12-18T00:00:00+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-d0c14dbf5a",
+   "collection": "ai",
+   "props": {
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "source": "OpenAI News",
+    "date": "2026-12-18T00:00:00+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-73dd2a7b88",
+   "collection": "ai",
+   "props": {
+    "title": "Market beyond your means",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "source": "OpenAI News",
+    "date": "2026-12-18T00:00:00+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-d89c0cd582",
+   "collection": "ai",
+   "props": {
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "source": "OpenAI News",
+    "date": "2026-12-18T00:00:00+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "why": "OpenAI models sped up inference on Etched chips."
+   }
+  },
+  {
+   "id": "crypto-402226aa2d",
+   "collection": "crypto",
+   "props": {
+    "title": "Joint Guess-and-Determine Rebound Attack",
+    "url": "https://eprint.iacr.org/2026/3332",
+    "source": "IACR ePrint",
+    "date": "2026-12-12T11:36:29+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "We present improved classical collision attacks on two representative Hirose double-block-length hash functions, HCF-AES-256 and Romulus-H, within a unified joint guess-and-determine and meet-in-the-middle rebound framew",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-856e2aa375",
+   "collection": "crypto",
+   "props": {
+    "title": "Zeus: Demystifying Fee Security in Multi-Hop Payment",
+    "url": "https://eprint.iacr.org/2025/1070",
+    "source": "IACR ePrint",
+    "date": "2025-06-07T12:20:29+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "In payment channel networks (PCNs), intermediate relays facilitate multi-hop payments (MHPs) in exchange for relay fees. However, these relays are vulnerable to fee-stealing and griefing attacks, where they may fail to r",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-71aec3f926",
+   "collection": "crypto",
+   "props": {
+    "title": "Quasi-polynomial Quantum Attack on RLWE over Subfields of Smooth-Degree Cyclotomic Fields",
+    "url": "https://eprint.iacr.org/2026/3208",
+    "source": "IACR ePrint",
+    "date": "2026-12-04T10:50:28+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "We extend Anthropic's quasi-polynomial-time quantum algorithm for search Ring-LWE from power-of-two cyclotomic rings to the rings of integers of every subfield of \\(\\mathbb{Q}(\\zeta_M)\\) when the degree \\(\\varphi(M)\\) is",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-1b3ab1c2df",
+   "collection": "crypto",
+   "props": {
+    "title": "Doubly-Efficient Private Information Retrieval from Modular Forms",
+    "url": "https://eprint.iacr.org/2026/2836",
+    "source": "IACR ePrint",
+    "date": "2026-11-09T04:07:35+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "We present new information-theoretic protocols for $s$-server, doubly-efficient private information retrieval (PIR) in sublinear server time and one extra bit of space on the servers, for every constant $s \\geq 2$. On an",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-b31c0c2ecd",
+   "collection": "crypto",
+   "props": {
+    "title": "From Floating-Point to Full-Integer Signing in SOLMAE-512 and SOLMAE-1024",
+    "url": "https://eprint.iacr.org/2026/3323",
+    "source": "IACR ePrint",
+    "date": "2026-12-12T00:35:18+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "We extend the Type-2 fixed-point implementation of SOLMAE-512 to SOLMAE-1024 and examine how arithmetic optimizations affect signing. The earlier degree-512 study reported a reduction in mean signing time from 424.47 to",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-10fb2514b6",
+   "collection": "crypto",
+   "props": {
+    "title": "Bit-Exact Symmetric Cryptography on Commercial Edge AI Accelerators: Exactness, Wall-Plug Energy, and Five Silent Failures",
+    "url": "https://eprint.iacr.org/2026/3089",
+    "source": "IACR ePrint",
+    "date": "2026-11-27T21:02:57+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "We compile seven standard symmetric primitives (the Keccak-f[1600] permutation of SHA-3, AES-128, SM4, ARIA-128, Camellia-128, ChaCha20 and Salsa20) into networks of binary threshold units with weights in {-1,0,+1}. We m",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-5329625a7a",
+   "collection": "crypto",
+   "props": {
+    "title": "How many quadratic APN functions are there in dimension eight?",
+    "url": "https://eprint.iacr.org/2026/3106",
+    "source": "IACR ePrint",
+    "date": "2026-11-28T20:51:32+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "Millions of extended-affine (EA) classes of quadratic almost perfect nonlinear (APN) functions on $\\mathbb{F}_2^8$ are known, but not how many exist. The simplest estimates assume that a random search finds every class w",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-00efc06ae4",
+   "collection": "crypto",
+   "props": {
+    "title": "Prepared Episodes for Short Online Hash Based Signatures",
+    "url": "https://eprint.iacr.org/2026/1708",
+    "source": "IACR ePrint",
+    "date": "2026-08-17T03:59:01+00:00",
+    "added": "2026-12-19T16:55:25.365044+00:00",
+    "summary": "SPHINCS+ provides stateless signing and self-contained verification, but its signatures are large: every message carries a FORS signature and a complete WOTS+/Merkle authentication chain to the long-term root. This cost",
+    "why": ""
+   }
+  }
+ ]
+}
