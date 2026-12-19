@@ -507,6 +507,58 @@
     "summary": "SPHINCS+ provides stateless signing and self-contained verification, but its signatures are large: every message carries a FORS signature and a complete WOTS+/Merkle authentication chain to the long-term root. This cost",
     "why": ""
    }
+  },
+  {
+   "id": "ai-db38421563",
+   "collection": "ai",
+   "props": {
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-19T20:43:28+00:00",
+    "added": "2026-12-19T23:18:47.616087+00:00",
+    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-a0810aa18a",
+   "collection": "ai",
+   "props": {
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-19T20:05:57+00:00",
+    "added": "2026-12-19T23:18:47.616087+00:00",
+    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "why": "Anthropic said, \"We expect this approach to be unpopular.\""
+   }
+  },
+  {
+   "id": "crypto-2107d8ec65",
+   "collection": "crypto",
+   "props": {
+    "title": "Multi-Reprogramming with Quantum Advice in the Quantum Random Oracle Model",
+    "url": "https://eprint.iacr.org/2026/2140",
+    "source": "IACR ePrint",
+    "date": "2026-09-21T14:38:46+00:00",
+    "added": "2026-12-19T23:18:47.616087+00:00",
+    "summary": "Recently, it has been extended by Huang et al. (TCC 2026) to the setting when an $L$-bit oracle-dependent advice is",
+    "why": "Adaptive reprogramming is a central tool for proving security in the quantum random oracle model (QROM)."
+   }
+  },
+  {
+   "id": "crypto-cb7783b192",
+   "collection": "crypto",
+   "props": {
+    "title": "From Mechanical Lock-Picking to Autonomous Driving Deception: A Comprehensive Review of Vehicle Attacks, Cyberattacks, and Defenses",
+    "url": "https://eprint.iacr.org/2026/1737",
+    "source": "IACR ePrint",
+    "date": "2026-08-19T12:48:54+00:00",
+    "added": "2026-12-19T23:18:47.616087+00:00",
+    "summary": "Modern vehicles have evolved into highly interconnected Software-Defined Cyber-Physical Systems (CPS), integrating embedded electronics, wireless communications, artificial intelligence, and Advanced Driver Assistance Sy",
+    "why": ""
+   }
   }
  ]
 }
