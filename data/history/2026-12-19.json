@@ -559,6 +559,58 @@
     "summary": "Modern vehicles have evolved into highly interconnected Software-Defined Cyber-Physical Systems (CPS), integrating embedded electronics, wireless communications, artificial intelligence, and Advanced Driver Assistance Sy",
     "why": ""
    }
+  },
+  {
+   "id": "crypto-fcad654fb2",
+   "collection": "crypto",
+   "props": {
+    "title": "Beyond Two Timestamps: A Source-Code Study of Compellable Metadata in Signal",
+    "url": "https://eprint.iacr.org/2026/3262",
+    "source": "IACR ePrint",
+    "date": "2026-12-08T15:46:04+00:00",
+    "added": "2026-12-20T06:36:47.424816+00:00",
+    "summary": "Asked on national television in December 2026 what user data Signal could hand over to the government, its president replied: \"We cannot turn over data. We don't have it.\" Even Signal's transparency archive leaves users",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-1ed01733de",
+   "collection": "crypto",
+   "props": {
+    "title": "Coppersmith's Method for Solving Modular Inversion Hidden Number Problem via Determinant-Based Elimination",
+    "url": "https://eprint.iacr.org/2026/423",
+    "source": "IACR ePrint",
+    "date": "2026-03-02T13:21:15+00:00",
+    "added": "2026-12-20T06:36:47.424816+00:00",
+    "summary": "Coppersmith’s method of finding small roots of multivariate modular equations is one of the most widely applied techniques in cryptanalysis. The selection of shift polynomials is a pivotal yet challenging step in this me",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-4d615c179a",
+   "collection": "crypto",
+   "props": {
+    "title": "A certified isogeny-step budget and reversible resource estimates for CSIDH-512",
+    "url": "https://eprint.iacr.org/2026/1707",
+    "source": "IACR ePrint",
+    "date": "2026-08-17T03:47:44+00:00",
+    "added": "2026-12-20T06:36:47.424816+00:00",
+    "summary": "A fixed-length quantum circuit for the CSIDH-512 class-group action requires a uniform bound on the number of isogeny steps across all input labels. Exact nearest-plane reduction yields a 517-step budget on the public CS",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-bbf4d36d9f",
+   "collection": "crypto",
+   "props": {
+    "title": "Chosen-Block BAA Codes: Fast, Near the Gilbert–Varshamov Bound, and Field-Agnostic",
+    "url": "https://eprint.iacr.org/2026/1903",
+    "source": "IACR ePrint",
+    "date": "2026-09-06T18:22:29+00:00",
+    "added": "2026-12-20T06:36:47.424816+00:00",
+    "summary": "Block-Accumulate-Accumulate (BAA) codes provide fast encoding for pseudorandom correlation generators and code-based zero-knowledge. We replace their independently sampled local codes with repeated copies of one fixed sh",
+    "why": ""
+   }
   }
  ]
 }
