@@ -117,6 +117,19 @@
     "summary": "NTRU-based bootstrapping offers a high-performance variant of FHEW-like bootstrapping schemes and is simpler than its RLWE-based counterparts. Nevertheless, it remains costly in terms of both memory and time. A key compu",
     "why": ""
    }
+  },
+  {
+   "id": "ai-ca4e492657",
+   "collection": "ai",
+   "props": {
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-20T17:26:34+00:00",
+    "added": "2026-12-20T17:34:27.206955+00:00",
+    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+    "why": ""
+   }
   }
  ]
 }
