@@ -1,0 +1,122 @@
+{
+ "date": "2026-12-20",
+ "added": [
+  {
+   "id": "cyber-e31a255f46",
+   "collection": "cyber",
+   "props": {
+    "title": "Senate approves FISA renewal, sending it to Trump",
+    "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+    "source": "The Record",
+    "date": "2026-12-20T16:43:00+00:00",
+    "added": "2026-12-20T17:19:47.181680+00:00",
+    "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-9b26e0db57",
+   "collection": "cyber",
+   "props": {
+    "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+    "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+    "source": "The Record",
+    "date": "2026-12-20T16:22:00+00:00",
+    "added": "2026-12-20T17:19:47.181680+00:00",
+    "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-4821c12477",
+   "collection": "cyber",
+   "props": {
+    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+    "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "source": "BleepingComputer",
+    "date": "2026-12-20T10:26:44-05:00",
+    "added": "2026-12-20T17:19:47.181680+00:00",
+    "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-260c4238e7",
+   "collection": "cyber",
+   "props": {
+    "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+    "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+    "source": "SecurityWeek",
+    "date": "2026-12-20T11:00:00+00:00",
+    "added": "2026-12-20T17:19:47.181680+00:00",
+    "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on Security",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-c42d354102",
+   "collection": "ai",
+   "props": {
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "source": "The Verge AI",
+    "date": "2026-12-20T06:59:15-05:00",
+    "added": "2026-12-20T17:19:47.181680+00:00",
+    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of grou",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-42f62d9a91",
+   "collection": "ai",
+   "props": {
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-20T16:10:00+00:00",
+    "added": "2026-12-20T17:19:47.181680+00:00",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-b1de00dd4c",
+   "collection": "crypto",
+   "props": {
+    "title": "Actively Secure MPC with $O(|C|)$ Computation and Communication via CRT",
+    "url": "https://eprint.iacr.org/2026/1270",
+    "source": "IACR ePrint",
+    "date": "2026-06-17T07:13:41+00:00",
+    "added": "2026-12-20T17:19:47.181680+00:00",
+    "summary": "Secure multiparty computation (MPC) allows $n$ parties to compute a function of their private inputs, so that nothing beyond the output of the function is revealed. In the sub-optimal honest majority setting in which the",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-7a1c1305f2",
+   "collection": "crypto",
+   "props": {
+    "title": "Communication is Bounded by $r^{o(1)}$",
+    "url": "https://eprint.iacr.org/2026/3309",
+    "source": "IACR ePrint",
+    "date": "2026-12-11T08:51:57+00:00",
+    "added": "2026-12-20T17:19:47.181680+00:00",
+    "summary": "In this paper, we prove that every finite total Boolean matrix of real rank $r \\geq 1$ has deterministic communication complexity at most $ r^{o(1)}$. This improves on the previous upper bound of $O(r^{1/3}\\log^{7}(2r))$",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-4891af7748",
+   "collection": "crypto",
+   "props": {
+    "title": "Faster NTRU-based Bootstrapping with Extended and Sorting-based Techniques",
+    "url": "https://eprint.iacr.org/2026/1447",
+    "source": "IACR ePrint",
+    "date": "2026-07-16T07:31:32+00:00",
+    "added": "2026-12-20T17:19:47.181680+00:00",
+    "summary": "NTRU-based bootstrapping offers a high-performance variant of FHEW-like bootstrapping schemes and is simpler than its RLWE-based counterparts. Nevertheless, it remains costly in terms of both memory and time. A key compu",
+    "why": ""
+   }
+  }
+ ]
+}
