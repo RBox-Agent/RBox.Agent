@@ -8828,6 +8828,15 @@
    "added": "2026-12-20T06:36:47.424816+00:00",
    "summary": "Block-Accumulate-Accumulate (BAA) codes provide fast encoding for pseudorandom correlation generators and code-based zero-knowledge. We replace their independently sampled local codes with repeated copies of one fixed sh",
    "why": ""
+  },
+  "crypto-ea05f304d2": {
+   "title": "BMuSig2: Schnorr-Compatible Blind Multi-Signatures",
+   "url": "https://eprint.iacr.org/2026/1888",
+   "source": "IACR ePrint",
+   "date": "2026-09-04T10:16:25+00:00",
+   "added": "2026-12-20T07:26:39.843673+00:00",
+   "summary": "Blind signatures and multi‑signatures are well‑known primitives, but blind multi‑signatures (BMS), which combine both these primitives, were only recently formalized by Karantaidou et al (CCS'24). A BMS scheme allows a u",
+   "why": ""
   }
  },
  "order": {
@@ -9816,7 +9825,8 @@
    "crypto-fcad654fb2",
    "crypto-1ed01733de",
    "crypto-4d615c179a",
-   "crypto-bbf4d36d9f"
+   "crypto-bbf4d36d9f",
+   "crypto-ea05f304d2"
   ]
  },
  "top": [
@@ -10737,6 +10747,6 @@
   }
  ],
  "meta": {
-  "updated": "2026-12-20T06:36:47.424816+00:00"
+  "updated": "2026-12-20T07:26:39.843673+00:00"
  }
 }
