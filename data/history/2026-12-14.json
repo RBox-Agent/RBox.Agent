@@ -702,6 +702,32 @@
     "summary": "Private information retrieval (PIR) lets clients read an outsourced database without revealing what they read, but the database is static: any change requires re-encoding. We introduce updatable oblivious key-value store",
     "why": ""
    }
+  },
+  {
+   "id": "cyber-a02c7138c4",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-14T07:57:00-08:00",
+    "date": "2026-12-14T00:00:00+00:00",
+    "source": "The Record",
+    "summary": "Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation.",
+    "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+    "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+    "why": "The UK sanctions a unit accused of attacking energy infrastructure, raising concern for a key sector."
+   }
+  },
+  {
+   "id": "cyber-42c9ac6e16",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-14T07:57:00-08:00",
+    "date": "2026-12-14T13:18:35+05:30",
+    "source": "The Hacker News",
+    "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiColl",
+    "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+    "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+    "why": "Mitel's revised hardening script offers a stopgap against flaws under active exploitation."
+   }
   }
  ]
 }

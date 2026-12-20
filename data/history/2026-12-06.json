@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-06",
+ "added": [
+  {
+   "id": "crypto-e2f8206e4a",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-06T15:59:00Z",
+    "date": "2024-10-10T08:12:56+00:00",
+    "source": "IACR ePrint",
+    "summary": "In this work, we introduce a more efficient post-quantum oblivious PRF (OPRF) design, called LeOPaRd. Our proposal is round-optimal and supports verifiability and partial obliviousness, all of which are important for practical applications. The main technical novelty of our work is a new method for ",
+    "title": "LeOPaRd: Towards Practical Post-Quantum Oblivious PRFs via 2HashDH Paradigm",
+    "url": "https://eprint.iacr.org/2024/1615",
+    "why": "LeOPaRd proposes a practical post-quantum oblivious PRF with verifiability and partial obliviousness."
+   }
+  },
+  {
+   "id": "crypto-fe81bccaf2",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-06T15:59:00Z",
+    "date": "2025-10-11T14:08:46+00:00",
+    "source": "IACR ePrint",
+    "summary": "Functional Encryption (FE) generalizes public-key encryption, allowing a party that owns a private key to find a function of the plaintext (instead of the plaintext itself). Multi-Party Functional Encryption (MPFE) extends this concept and adapts it to multi-party settings, allowing for decentraliza",
+    "title": "Multi-Party Functional Encryption (MPFE): A tool in the distributed and decentralized world",
+    "url": "https://eprint.iacr.org/2025/1902",
+    "why": "The paper explains multi-party functional encryption for decentralized and distributed applications."
+   }
+  },
+  {
+   "id": "crypto-944f6e788b",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-06T15:59:00Z",
+    "date": "2026-01-19T10:23:12+00:00",
+    "source": "IACR ePrint",
+    "summary": "The NIST lattice-based cryptographic standards are set to be widely adopted, offering solutions to the most common cryptographic needs, namely key establishment and authentication (signature). This shifted the attention to more advanced primitives such as threshold cryptography as well as privacy-en",
+    "title": "Tag-Friendly Lattice Sampler and Applications",
+    "url": "https://eprint.iacr.org/2026/083",
+    "why": "The sampler supports lattice cryptography and applications such as threshold and privacy-enhancing protocols."
+   }
+  },
+  {
+   "id": "crypto-e8ba0456f4",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-06T15:59:00Z",
+    "date": "2026-01-23T04:43:20+00:00",
+    "source": "IACR ePrint",
+    "summary": "This paper presents new quantum point addition circuits for Shor's algorithm on elliptic curves, focusing on reducing circuit depth at the cost of more qubits. While recent works minimize the qubit count or the product of the qubit and Toffoli counts, we target a low Toffoli depth, which can largely",
+    "title": "New Quantum Circuits for ECDLP: Breaking Prime Elliptic Curve Cryptography",
+    "url": "https://eprint.iacr.org/2026/106",
+    "why": "The paper studies lower-depth quantum circuits for elliptic-curve discrete-log attacks."
+   }
+  },
+  {
+   "id": "crypto-120ccf63df",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-06T15:59:00Z",
+    "date": "2026-04-30T12:12:33+00:00",
+    "source": "IACR ePrint",
+    "summary": "Group signatures are one of the central privacy-preserving authentication mechanisms, offering an interesting trade-off between accountability and anonymity. Their versatility has led to many applications and even standardization at ISO/IEC. Unfortunately, they lack so far efficient quantum-safe con",
+    "title": "Lattice Group Signatures, Revisited",
+    "url": "https://eprint.iacr.org/2026/847",
+    "why": "This work revisits lattice-based group signatures, an approach to privacy-preserving authentication."
+   }
+  },
+  {
+   "id": "crypto-38eb72d564",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-06T15:59:00Z",
+    "date": "2026-09-09T00:07:17+00:00",
+    "source": "IACR ePrint",
+    "summary": "Additive randomized encodings (AREs) reduce the computation of an m-party function f(x1, . . . , xm) to independently encoding each input and adding the resulting encodings in an Abelian group, so that their sum reveals nothing but the output. Robust AREs (RAREs) additionally protect against collusi",
+    "title": "Robust Additive Randomized Encodings With Transparent Setup",
+    "url": "https://eprint.iacr.org/2026/1937",
+    "why": "The paper develops robust randomized encodings with transparent setup for multi-party computation."
+   }
+  },
+  {
+   "id": "crypto-371df03230",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-06T15:59:00Z",
+    "date": "2026-11-29T14:10:04+00:00",
+    "source": "IACR ePrint",
+    "summary": "We give concrete security bounds and a complete fixed-point implementation of Antrag [ENS+23], a compact NTRU signature scheme with annular trapdoors. The implementation covers key generation, key preparation, and randomized ordinary and message-recovery signing at degrees 512, 768, and 1024. We pro",
+    "title": "Fixed-Point Antrag Signatures and Their Application to Compact Identity-Based Signatures",
+    "url": "https://eprint.iacr.org/2026/3112",
+    "why": "The work gives security bounds and an implementation for compact NTRU-based signatures."
+   }
+  },
+  {
+   "id": "cyber-4af130fd36",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-06T15:59:00Z",
+    "date": "2026-12-05T14:29:11-05:00",
+    "source": "BleepingComputer",
+    "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+    "why": "The labs confirmed internet cryptography weaknesses while saying no immediate public threat exists."
+   }
+  },
+  {
+   "id": "cyber-e155253755",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-06T15:59:00Z",
+    "date": "2026-12-05T15:33:30-05:00",
+    "source": "BleepingComputer",
+    "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "why": "A third-party software flaw led to unauthorized access at an analytics provider used by customers."
+   }
+  },
+  {
+   "id": "ai-7a8762607f",
+   "collection": "ai",
+   "props": {
+    "added": "2026-12-06T15:59:00Z",
+    "date": "2026-12-05T16:45:11+00:00",
+    "source": "TechCrunch AI",
+    "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "title": "Jensen Huang does not recall",
+    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "why": "The testimony adds a new public detail to scrutiny of Nvidia leadership and chip exports."
+   }
+  },
+  {
+   "id": "cyber-ce0eea3d67",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-06T15:59:00Z",
+    "date": "2026-12-06T10:13:25-05:00",
+    "source": "BleepingComputer",
+    "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+    "title": "Monash IVF data breach exposes fertility, patient data",
+    "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+    "why": "The breach exposed sensitive fertility and treatment information, raising serious privacy stakes."
+   }
+  }
+ ]
+}
