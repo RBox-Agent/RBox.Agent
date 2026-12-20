@@ -1,0 +1,304 @@
+{
+ "date": "2026-12-05",
+ "added": [
+  {
+   "id": "crypto-120d150db2",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2022-03-14T11:48:40+00:00",
+    "source": "IACR ePrint",
+    "summary": "The roll language is meant to be a tool to objectively estimate the descriptive complexity of cryptographic non-negative integer constants (as a keep-it-simple heuristic factor to assess whether the constants might have been rigged with some type of backdoor). This reports lists consistently shorter",
+    "title": "Rolling up some cryptography constants again",
+    "url": "https://eprint.iacr.org/2022/329",
+    "why": "This paper revisits constants used in cryptographic estimates and implementations."
+   }
+  },
+  {
+   "id": "crypto-3f444de952",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-08-17T18:25:50+00:00",
+    "source": "IACR ePrint",
+    "summary": "AI image generation has made image misinformation a serious concern. To address this issue, the Coalition for Content Provenance and Authenticity (C2PA) standard adopts digital signatures to attest that an image originates from an authorized source, such as an attested camera or authorized AI provid",
+    "title": "Verifiable Compression of Images",
+    "url": "https://eprint.iacr.org/2026/1717",
+    "why": "The authors explore proofs that image compression was performed correctly."
+   }
+  },
+  {
+   "id": "crypto-b973f41bba",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-08-20T18:55:44+00:00",
+    "source": "IACR ePrint",
+    "summary": "Lattice-based blind signatures have attracted significant attention in recent years. While blind signatures provide anonymity guarantees, achieving fairness without compromising privacy to a third party remains a challenging problem. Blind adaptor signatures (BAS) address this limitation by enrichin",
+    "title": "Blind Adaptor Signatures from Lattices",
+    "url": "https://eprint.iacr.org/2026/1752",
+    "why": "The scheme combines blind adaptor signatures with lattice-based assumptions."
+   }
+  },
+  {
+   "id": "crypto-c4cfbdfccb",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-09-17T02:35:24+00:00",
+    "source": "IACR ePrint",
+    "summary": "Succinct polynomial commitment schemes are a key building block in succinct non-interactive arguments of knowledge (SNARKs). Existing succinct lattice-based polynomial commitment schemes take a \"split-and-fold\" strategy making use of homomorphism to compress proof size to $O(\\text{polylog} N)$ for p",
+    "title": "Maltese: Succinct Polynomial Commitment from Lattices",
+    "url": "https://eprint.iacr.org/2026/2067",
+    "why": "Maltese develops a succinct polynomial commitment scheme based on lattices."
+   }
+  },
+  {
+   "id": "crypto-8971009d76",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-10-21T02:01:19+00:00",
+    "source": "IACR ePrint",
+    "summary": "We generically construct collusion-resistant traitor tracing with public traceability for $N$ users from attribute-based encryption with amortized ciphertext succinctness and lockable obfuscation. The parameters are optimal: keys and ciphertexts both have size $\\mathsf{poly}(\\lambda)$, independent o",
+    "title": "Optimal Traitor Tracing from Lattices: Collusion-Resistant and Publicly Traceable",
+    "url": "https://eprint.iacr.org/2026/2574",
+    "why": "The work studies how lattice-based tracing can identify colluding users in cryptographic systems."
+   }
+  },
+  {
+   "id": "crypto-6379aa70c1",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-11-10T18:47:50+00:00",
+    "source": "IACR ePrint",
+    "summary": "In this short note, we present a tweak to the KLPT2 algorithm that reduces the size of the output from $O(p^{15.5})$ to $\\tilde O(p^{14.5})$.Then, we show that the recent improvement by Nakagawa, Yoshizumi and Onuki to the KLPT algorithm is compatible with the Hermitian module splitting approach, fu",
+    "title": "An improvement to the KLPT2 algorithm",
+    "url": "https://eprint.iacr.org/2026/2862",
+    "why": "The paper improves KLPT2, an algorithm used in computational isogeny cryptography."
+   }
+  },
+  {
+   "id": "cyber-284809332b",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-12-04T13:09:49-05:00",
+    "source": "BleepingComputer",
+    "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+    "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+    "why": "Chrome’s planned block puts certificate operators on a timeline to replace P-256 CA keys."
+   }
+  },
+  {
+   "id": "cyber-c7770b2bb5",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-12-04T14:18:19-05:00",
+    "source": "BleepingComputer",
+    "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "why": "Attackers are exploiting a critical CI weakness to take over build agents."
+   }
+  },
+  {
+   "id": "cyber-8c7df99845",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-12-04T16:47:00+00:00",
+    "source": "The Record",
+    "summary": "DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords.",
+    "title": "DoorDash says AI tools used to steal user data",
+    "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+    "why": "The breach links AI-assisted intrusion to theft of customer information."
+   }
+  },
+  {
+   "id": "cyber-a08664ea70",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-12-04T16:56:42-05:00",
+    "source": "BleepingComputer",
+    "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+    "title": "G.SKILL website hacked to distribute malware in software downloads",
+    "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+    "why": "A hacked vendor website can turn legitimate software downloads into a malware channel."
+   }
+  },
+  {
+   "id": "cyber-d5b6592f62",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-12-04T17:30:00+00:00",
+    "source": "The Record",
+    "summary": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI development or deployment.",
+    "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+    "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+    "why": "The DOJ guidance gives companies a clearer signal on federal oversight of AI deployment."
+   }
+  },
+  {
+   "id": "ai-7bbc7bca5d",
+   "collection": "ai",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-12-04T18:52:15+00:00",
+    "source": "TechCrunch AI",
+    "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+    "why": "The account describes how testimony has widened questions around Nvidia’s business."
+   }
+  },
+  {
+   "id": "ai-de80ce686b",
+   "collection": "ai",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-12-04T21:02:42+00:00",
+    "source": "TechCrunch AI",
+    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "why": "Limits on outside evaluators could affect independent scrutiny of advanced AI models."
+   }
+  },
+  {
+   "id": "cyber-7609e1ac96",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-12-04T21:46:11+05:30",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technic",
+    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+    "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "why": "The EAGERBEE campaign adds detail on espionage tools targeting organizations in Russia and Belarus."
+   }
+  },
+  {
+   "id": "ai-552772799c",
+   "collection": "ai",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-12-04T22:07:35+00:00",
+    "source": "TechCrunch AI",
+    "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "why": "TSMC’s expanded Arizona investment reflects surging demand for AI-related chips."
+   }
+  },
+  {
+   "id": "ai-c41741ad76",
+   "collection": "ai",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-12-05T00:14:47+00:00",
+    "source": "TechCrunch AI",
+    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "why": "The reported revenue points to the scale and commercial momentum of the AI market."
+   }
+  },
+  {
+   "id": "ai-1df613d9bd",
+   "collection": "ai",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-12-05T01:29:08+00:00",
+    "source": "TechCrunch AI",
+    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "why": "A new filing adds a governance development to the ongoing scrutiny of Nvidia."
+   }
+  },
+  {
+   "id": "cyber-5207b68248",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-12-05T09:10:19-05:00",
+    "source": "BleepingComputer",
+    "summary": "[...]",
+    "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+    "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+    "why": "Fake store pages exploit familiar app brands to lure people into casino scams."
+   }
+  },
+  {
+   "id": "cyber-67a2369584",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-12-05T10:05:15-05:00",
+    "source": "BleepingComputer",
+    "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+    "title": "GL.iNet admits using reverse shells on routers during breach response",
+    "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "why": "The admission raises questions about how router vendors access devices during incident response."
+   }
+  },
+  {
+   "id": "cyber-a1ce6eda0f",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-12-05T11:21:09+05:30",
+    "source": "The Hacker News",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7,",
+    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "why": "Active exploitation of identity and API flaws makes patching urgent for affected organizations."
+   }
+  },
+  {
+   "id": "cyber-bf5b1116b5",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-12-05T11:25:22+05:30",
+    "source": "The Hacker News",
+    "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on th",
+    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+    "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "why": "Months of App Store availability raise questions about safeguards against commercial spyware."
+   }
+  },
+  {
+   "id": "cyber-d4d78b4095",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-12-05T16:34:59+05:30",
+    "source": "The Hacker News",
+    "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVS",
+    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "why": "Veeam and OpenEMR attacks show that known and newly exposed flaws can put critical services at risk."
+   }
+  },
+  {
+   "id": "cyber-615036abdf",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-05T15:58:00Z",
+    "date": "2026-12-05T16:46:48+05:30",
+    "source": "The Hacker News",
+    "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to",
+    "title": "The State of Cybersecurity in the Age of AI",
+    "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "why": "It surveys how AI is reshaping both offensive tactics and defenders’ security work."
+   }
+  }
+ ]
+}

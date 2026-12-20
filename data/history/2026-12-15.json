@@ -871,6 +871,19 @@
     "summary": "Let N(8,4) be the maximum, over Boolean functions of degree at most four in eight variables, of the minimum number of bent summands. We prove that three summands suffice for every such function. The known lower bound the",
     "why": ""
    }
+  },
+  {
+   "id": "cyber-b2be6415fb",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-15T07:58:00-08:00",
+    "date": "2026-12-14T14:32:22-05:00",
+    "source": "BleepingComputer",
+    "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+    "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+    "why": "The unpatched library flaw has public exploit code, leaving dependent projects exposed."
+   }
   }
  ]
 }

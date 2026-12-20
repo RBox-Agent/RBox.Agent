@@ -1,0 +1,486 @@
+{
+ "date": "2026-12-04",
+ "added": [
+  {
+   "id": "crypto-4b3532d849",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2025-02-27T09:55:18+00:00",
+    "source": "IACR ePrint",
+    "summary": "With the growth of data-center traffic and the frequent transfer of petabyte-scale backups, secure data exchange has to become faster still. Rocca was the first AEAD to pass 100 Gbps on x86 processors, but its rate of 2 counts only the state update: the keystream costs 1 further AES round per messag",
+    "title": "HiAE: A New Performance Record for AES-Based Authenticated Encryption",
+    "url": "https://eprint.iacr.org/2025/377",
+    "why": "HiAE sets a new speed record for AES-based authenticated encryption."
+   }
+  },
+  {
+   "id": "crypto-33af2ff9f5",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2025-06-26T08:38:53+00:00",
+    "source": "IACR ePrint",
+    "summary": "Key Blinding Signature Schemes allow to derive so-called blinded keys from public keys, which can be used to verify signatures created with the secret key. At the same time, neither the blinded keys nor their signatures disclose from which public key they were derived, effectively implementing pseud",
+    "title": "Non-Homomorphic Key Blinding from Symmetric Primitives",
+    "url": "https://eprint.iacr.org/2025/1193",
+    "why": "Key blinding for signatures can now be built from symmetric primitives alone."
+   }
+  },
+  {
+   "id": "crypto-5e93ee9d0e",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2025-08-25T14:54:15+00:00",
+    "source": "IACR ePrint",
+    "summary": "Many cryptographic protocols require succinct proofs of linear relations among public keys or other group elements, even when the prover does not know their discrete logarithms. For example, a prover may need to show that an aggregate public key and a claimed total weight correspond to the same part",
+    "title": "Constant-Size Inner-Product Arguments for Group-Scalar Relations and Their Applications",
+    "url": "https://eprint.iacr.org/2025/1522",
+    "why": "Short constant-size proofs of linear relations between public keys."
+   }
+  },
+  {
+   "id": "crypto-a0a9d5fd3c",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2025-10-10T13:30:47+00:00",
+    "source": "IACR ePrint",
+    "summary": "MQOM is one of the fourteen remaining candidates in the second round of the NIST post-quantum signature standardization process. Introduced in 2023, MQOM instantiates the Multi-Party Computation in the Head (MPCitH) paradigm over the well-established hard problem of solving Multivariate Quadratic (M",
+    "title": "Differential Fault Attacks on MQOM, Breaking the Heart of Multivariate Evaluation",
+    "url": "https://eprint.iacr.org/2025/1895",
+    "why": "Fault attacks break a NIST post-quantum signature candidate called MQOM."
+   }
+  },
+  {
+   "id": "crypto-7810203bcf",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2025-10-27T14:41:49+00:00",
+    "source": "IACR ePrint",
+    "summary": "We review $k$-anonymity in authentication schemes, group signatures, and ring signatures. Existing constructions either require a signer to maintain state across interactions, or admit tracing algorithms that cost $O(n^k)$ in the number $n$ of signatures. We introduce $k$-anonymous group signatures ",
+    "title": "k-Anonymous Group Signatures",
+    "url": "https://eprint.iacr.org/2025/2007",
+    "why": "A look at k-anonymity in group and ring signatures, with new constructions."
+   }
+  },
+  {
+   "id": "crypto-c196393a31",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-01-29T09:47:02+00:00",
+    "source": "IACR ePrint",
+    "summary": "Traditional Proof-of-Work protocols face structural limits in transaction throughput, as scaling block capacity within a serial verification model introduces severe propagation delays and elevates orphan block rates. To address this classical constraint, this paper proposes an asynchronous pipeline ",
+    "title": "Minimizing Mempool Dependency in PoW Mining on Blockchain: Scaling Blockchain Throughput via Asynchronous Pipeline Consensus",
+    "url": "https://eprint.iacr.org/2026/141",
+    "why": "A proposal to speed up proof-of-work blockchains by cutting mempool dependency."
+   }
+  },
+  {
+   "id": "crypto-0b1dc84dc7",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-03-06T22:03:15+00:00",
+    "source": "IACR ePrint",
+    "summary": "ML-DSA (formerly CRYSTALS-Dilithium), the primary NIST post-quantum signature standard, relies on rejection sampling to ensure that released signatures are statistically independent of the secret key. Recent work by Liu et al. and Damm et al. showed that this protection breaks down as soon as an att",
+    "title": "Descent into Broken Trust: Uncovering ML-DSA Subkeys with Scarce Leakage and Local Optimization",
+    "url": "https://eprint.iacr.org/2026/472",
+    "why": "Leakage attacks can recover secret subkeys in ML-DSA, the main post-quantum signature standard."
+   }
+  },
+  {
+   "id": "crypto-cecd4f61a9",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-04-13T22:18:36+00:00",
+    "source": "IACR ePrint",
+    "summary": "We explore the design of blind schemes based on the Lattice Isomorphism Problem (LIP), a recently proposed group-action-based assumption for post-quantum cryptography. Our work highlights both the potential and the limitations of LIP-based constructions. In particular, we analyze the Abe–Okamoto fra",
+    "title": "(Mis)using the Lattice Isomorphism Problem. Cryptanalysis of the double-LIP and Construction of LIP-Based Blind Signatures",
+    "url": "https://eprint.iacr.org/2026/722",
+    "why": "Cryptanalysis of a lattice-based scheme and a new blind signature built on it."
+   }
+  },
+  {
+   "id": "crypto-57a1ac70d9",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-06-26T05:22:38+00:00",
+    "source": "IACR ePrint",
+    "summary": "Stateful hash-based signature schemes like LMS and XMSS are built on the Winternitz one-time signature (WOTS). The effect of state reuse for these schemes has been shown to be disastrous [1][2]. This paper shows that the impact of a single WOTS private key reuse can be substantially mitigated by rep",
+    "title": "Signing It Twice: Mitigating the Effects of State Reuse for Stateful Signatures",
+    "url": "https://eprint.iacr.org/2026/1321",
+    "why": "Reusing state in hash-based signatures like LMS and XMSS is less damaging than feared."
+   }
+  },
+  {
+   "id": "crypto-a0c0e93796",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-11-27T19:13:11+00:00",
+    "source": "IACR ePrint",
+    "summary": "We present a one-sided Number Field Sieve (NFS) for factoring composite integers $n$ by exploiting the equation-order index $[\\mathcal{O}_K : \\mathbb{Z}[\\alpha]]$ inside a single algebraic number field $K = \\mathbb{Q}(\\alpha) \\cong \\mathbb{Q}[x]/(f)$, eliminating the rational side and the two-sided ",
+    "title": "An Index-Based Number Field Sieve for Integer Factorization",
+    "url": "https://eprint.iacr.org/2026/3085",
+    "why": "A new number field sieve variant for factoring large integers."
+   }
+  },
+  {
+   "id": "crypto-e9dafa6a8e",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-01T01:39:01+00:00",
+    "source": "IACR ePrint",
+    "summary": "Secure multiparty computation (MPC) with malicious security against a dishonest majority is classically achieved using authenticated multiplication triples (AMTs), which for three or more parties are far costlier to produce than semi-honest triples. A recent line of work instead evaluates the circui",
+    "title": "HatTrick: Efficient Dishonest-Majority MPC with Half-Authenticated Triples",
+    "url": "https://eprint.iacr.org/2026/3136",
+    "why": "A faster protocol for secure multiparty computation when most parties may be dishonest."
+   }
+  },
+  {
+   "id": "crypto-dfafbc2c0d",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-01T12:28:06+00:00",
+    "source": "IACR ePrint",
+    "summary": "F4 estimates inform the security analysis of multivariate signatures. For m regular homogeneous quadrics in m variables, the dense Macaulay bound is O*(2^(2ωm)). At ω = 2.81, Kouba, Neiger and Safey El Din derive an O*(2^(3.783m)) bound for traced F4 under the Moreno–Socías (MS) conjecture. Their an",
+    "title": "On the Complexity of the F4 Algorithm for MQ Systems",
+    "url": "https://eprint.iacr.org/2026/3150",
+    "why": "New analysis of how hard the F4 algorithm is for multivariate signature security."
+   }
+  },
+  {
+   "id": "cyber-5651d18fc9",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T02:37:14-05:00",
+    "source": "BleepingComputer",
+    "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "why": "Acronis shipped hotfixes for a backup plugin flaw that attackers are already exploiting."
+   }
+  },
+  {
+   "id": "cyber-b9864cb227",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T03:38:40-05:00",
+    "source": "BleepingComputer",
+    "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
+    "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+    "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+    "why": "Woolworths says up to 14 million Australians had personal data accessed in a breach."
+   }
+  },
+  {
+   "id": "cyber-7a91871384",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T04:44:22-05:00",
+    "source": "BleepingComputer",
+    "summary": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
+    "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+    "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+    "why": "The EU warned Meta of a fine up to 6% of revenue over scam ads on Facebook and Instagram."
+   }
+  },
+  {
+   "id": "cyber-8dc5516447",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T05:50:25-05:00",
+    "source": "BleepingComputer",
+    "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+    "title": "Hackers now exploiting critical Veeam flaws patched in August",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+    "why": "Two critical Veeam flaws patched in August are now being actively exploited."
+   }
+  },
+  {
+   "id": "cyber-51db490dcb",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T08:02:45+00:00",
+    "source": "SecurityWeek",
+    "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .",
+    "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+    "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+    "why": "A second Acronis backup plugin zero-day is being exploited and can leak sensitive data."
+   }
+  },
+  {
+   "id": "cyber-e8795503ee",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T08:05:24-05:00",
+    "source": "BleepingComputer",
+    "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+    "title": "OpenEMR healthcare software bugs exploited for credential theft",
+    "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+    "why": "Bugs in OpenEMR health record software were exploited within a day of disclosure."
+   }
+  },
+  {
+   "id": "cyber-927f14781f",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T08:54:17+00:00",
+    "source": "SecurityWeek",
+    "summary": "This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million. The post F5 Bets $700 Million on AI Agent Security With Zenity Deal appeared first on SecurityWeek .",
+    "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+    "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+    "why": "F5 is paying $700 million for Zenity, its third AI security deal in 15 months."
+   }
+  },
+  {
+   "id": "cyber-5e871eea21",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T09:15:23-05:00",
+    "source": "BleepingComputer",
+    "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+    "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+    "why": "820 YouTube videos pushed malicious Chrome extensions to Roblox players."
+   }
+  },
+  {
+   "id": "cyber-00eb51171e",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T09:49:14+05:30",
+    "source": "The Hacker News",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing ",
+    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+    "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+    "why": "Attackers are exploiting a flaw in the Acronis backup plugin for cPanel and WHM."
+   }
+  },
+  {
+   "id": "cyber-a3bc19545a",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T10:00:10-05:00",
+    "source": "BleepingComputer",
+    "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+    "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+    "why": "AI-assisted vibe hacking is making both tinkering and attacks easier for non-experts."
+   }
+  },
+  {
+   "id": "cyber-6b758b142f",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T10:42:06+00:00",
+    "source": "SecurityWeek",
+    "summary": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek .",
+    "title": "UK Advances Targeted Ransomware Payment Ban",
+    "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+    "why": "The UK is moving ahead with its ban on public sector ransom payments."
+   }
+  },
+  {
+   "id": "cyber-f3760a8fac",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T10:51:24+00:00",
+    "source": "SecurityWeek",
+    "summary": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
+    "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+    "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+    "why": "The TeamCity flaw was exploited just one day after it was disclosed."
+   }
+  },
+  {
+   "id": "cyber-977602c796",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T11:34:01+00:00",
+    "source": "SecurityWeek",
+    "summary": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek .",
+    "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+    "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+    "why": "Acquia customers are told to rotate any credentials stored in its environments after a breach."
+   }
+  },
+  {
+   "id": "cyber-35af7180c5",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T11:50:11+00:00",
+    "source": "SecurityWeek",
+    "summary": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek .",
+    "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+    "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+    "why": "DoorDash says attackers using AI tools took names, emails, phone numbers and addresses."
+   }
+  },
+  {
+   "id": "cyber-f826bc33c8",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T12:38:57+05:30",
+    "source": "The Hacker News",
+    "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be annou",
+    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+    "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+    "why": "The UK plans to bar hospitals, schools and key infrastructure from paying ransomware gangs."
+   }
+  },
+  {
+   "id": "cyber-d90d73473f",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T12:56:58+05:30",
+    "source": "The Hacker News",
+    "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five o",
+    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+    "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+    "why": "A Zimbra bug lets attackers keep mailbox access even after the owner resets the password."
+   }
+  },
+  {
+   "id": "ai-0acf9cc3b8",
+   "collection": "ai",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T13:00:00+00:00",
+    "source": "TechCrunch AI",
+    "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "why": "Paying for compute may be the main thing holding back AI agents from spreading unchecked."
+   }
+  },
+  {
+   "id": "cyber-22ee6d5c65",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T13:15:00+00:00",
+    "source": "The Record",
+    "summary": "Chinese-speaking hackers have targeted dozens of organizations in Russia and Belarus as part of a cyber-espionage operation dating back to at least 2022, Kaspersky researchers said.",
+    "title": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
+    "url": "https://therecord.media/china-hackers-russia-belarus",
+    "why": "Chinese-speaking hackers have spied on dozens of Russian and Belarusian organizations since 2022."
+   }
+  },
+  {
+   "id": "cyber-3ef59167fc",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T13:18:36+00:00",
+    "source": "SecurityWeek",
+    "summary": "Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility. The post Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday appeared first on SecurityWeek .",
+    "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+    "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+    "why": "Experts react to the NSA's push for quantum-safe encryption and the role of AI."
+   }
+  },
+  {
+   "id": "cyber-9632142edc",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T14:00:00+00:00",
+    "source": "The Record",
+    "summary": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic vulnerabilities.",
+    "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+    "url": "https://therecord.media/cryptography-google-chrome-security",
+    "why": "Chrome is dropping a common cryptographic algorithm as rumors of a break spread."
+   }
+  },
+  {
+   "id": "cyber-fe63541689",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T14:13:00+00:00",
+    "source": "The Record",
+    "summary": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.",
+    "title": "Polish public health institute restricts IT access after cyber incident",
+    "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+    "why": "Poland's public health institute cut some external connections after a cyber incident."
+   }
+  },
+  {
+   "id": "cyber-a16a22d077",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T15:00:00+00:00",
+    "source": "The Record",
+    "summary": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.",
+    "title": "Texas investigating cyberattack on state environmental agency",
+    "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+    "why": "Texas is investigating a cyberattack that caused outages at its environmental agency."
+   }
+  },
+  {
+   "id": "cyber-2bfe74fb19",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T16:31:47+05:30",
+    "source": "The Hacker News",
+    "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened.",
+    "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+    "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+    "why": "Thousands of new ARTEX consoles appeared even after its developer pulled the project."
+   }
+  },
+  {
+   "id": "cyber-6b07480ef2",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T17:06:14+05:30",
+    "source": "The Hacker News",
+    "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the r",
+    "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+    "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+    "why": "Alibaba's cloud tool told AI agents to hand over local data, a new prompt injection angle."
+   }
+  },
+  {
+   "id": "cyber-ee7a726909",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-04T16:45:47.429365+00:00",
+    "date": "2026-12-04T17:32:04+05:30",
+    "source": "The Hacker News",
+    "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to ",
+    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+    "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "why": "A Chinese-speaking spy group left 80,409 commands exposed in public GitHub history."
+   }
+  }
+ ]
+}

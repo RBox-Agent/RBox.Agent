@@ -780,6 +780,58 @@
     "summary": "An anonymous credential (AC) system with partial disclosure allows users to prove possession of a credential issued by an issuer while selectively disclosing a subset of their attributes to a verifier in a privacy-preser",
     "why": ""
    }
+  },
+  {
+   "id": "cyber-ebb04dc023",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-17T07:57:00-08:00",
+    "date": "2026-12-16T15:46:03-05:00",
+    "source": "BleepingComputer",
+    "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+    "title": "Resy dining reservation service taken offline after security incident",
+    "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+    "why": "The service outage followed suspicious activity that Resy is still investigating."
+   }
+  },
+  {
+   "id": "cyber-1b82d03616",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-17T07:57:00-08:00",
+    "date": "2026-12-16T16:37:40-05:00",
+    "source": "BleepingComputer",
+    "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+    "title": "Hostelworld data breach exposes guest bookings, contact details",
+    "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+    "why": "A breach at Hostelworld exposed guest booking details, which can support targeted fraud."
+   }
+  },
+  {
+   "id": "cyber-d8320cc8fc",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-17T07:57:00-08:00",
+    "date": "2026-12-17T12:44:15+05:30",
+    "source": "The Hacker News",
+    "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released",
+    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+    "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+    "why": "Actively exploited Drupal flaw can expose restricted data, making prompt patching important."
+   }
+  },
+  {
+   "id": "cyber-13cb8a387c",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-17T07:57:00-08:00",
+    "date": "2026-12-17T13:31:26+05:30",
+    "source": "The Hacker News",
+    "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The depa",
+    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+    "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "why": "A breach of the emergency alert system may have exposed federal staff numbers and messages."
+   }
   }
  ]
 }

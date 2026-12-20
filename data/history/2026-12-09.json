@@ -923,6 +923,188 @@
     "summary": "Trapdoor delegation is a fundamental technique for constructing lattice-based hierarchical identity-based encryption (HIBE). Existing lattice basis delegation techniques require the storage and manipulation of a short la",
     "why": ""
    }
+  },
+  {
+   "id": "crypto-5faf903d67",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-09T15:58:00Z",
+    "date": "2026-05-20T12:38:29+00:00",
+    "source": "IACR ePrint",
+    "summary": "Publicly Verifiable Secret Sharing (PVSS) is widely used in distributed systems. Existing schemes typically incur at least $O(n)$ online cost because the dealer generates and publishes $n$ shareholder-dependent ciphertexts and correctness proofs, all of which must be processed during public verifica",
+    "title": "Constant-Online PVSS from Threshold Encryption: A Generic Framework",
+    "url": "https://eprint.iacr.org/2026/1009",
+    "why": "Publicly Verifiable Secret Sharing (PVSS) is widely used in distributed systems."
+   }
+  },
+  {
+   "id": "crypto-b2c7f40524",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-09T15:58:00Z",
+    "date": "2026-12-02T03:30:21+00:00",
+    "source": "IACR ePrint",
+    "summary": "We study direct worst-case to average-case reductions for Module Learning with Errors over number-field orders (Order-MLWE), with arbitrary nonzero ideal moduli. For a full order-module lattice \\(L\\) and a multiplier \\(u\\), we identify the effective pairing quotient \\(L/(L\\cap u^{-1}L)\\) as the fini",
+    "title": "Order-MLWE: Effective Pairings and Direct Worst-Case Foundations",
+    "url": "https://eprint.iacr.org/2026/3163",
+    "why": "The paper studies security assumptions behind a lattice-based encryption problem."
+   }
+  },
+  {
+   "id": "cyber-69a563a536",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-09T15:58:00Z",
+    "date": "2026-12-08T15:55:48-05:00",
+    "source": "BleepingComputer",
+    "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+    "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+    "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+    "why": "A poisoned update channel can add rogue admins to WordPress sites using affected plugins."
+   }
+  },
+  {
+   "id": "cyber-50a34aaf66",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-09T15:58:00Z",
+    "date": "2026-12-08T16:55:55-05:00",
+    "source": "BleepingComputer",
+    "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+    "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+    "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+    "why": "The incident disrupted precision-farming technology operations and delayed customer orders."
+   }
+  },
+  {
+   "id": "ai-58019c7e2b",
+   "collection": "ai",
+   "props": {
+    "added": "2026-12-09T15:58:00Z",
+    "date": "2026-12-08T18:00:00+00:00",
+    "source": "TechCrunch AI",
+    "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "why": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
+   }
+  },
+  {
+   "id": "ai-a12d468119",
+   "collection": "ai",
+   "props": {
+    "added": "2026-12-09T15:58:00Z",
+    "date": "2026-12-08T18:04:02+00:00",
+    "source": "TechCrunch AI",
+    "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+    "why": "On-device AI brings cross-format news and media into a single reader, with topic filters."
+   }
+  },
+  {
+   "id": "cyber-a4097a3143",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-09T15:58:00Z",
+    "date": "2026-12-08T18:20:20+05:30",
+    "source": "The Hacker News",
+    "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspi",
+    "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+    "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+    "why": "Customers must rotate credentials and check SSH keys while Latitude investigates a service breach."
+   }
+  },
+  {
+   "id": "cyber-7553aa3096",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-09T15:58:00Z",
+    "date": "2026-12-08T19:01:48+05:30",
+    "source": "The Hacker News",
+    "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike downloa",
+    "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+    "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+    "why": "Revoked keys may disrupt Cobalt Strike customers while Fortra investigates the reported attack."
+   }
+  },
+  {
+   "id": "cyber-bf2f6d03dd",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-09T15:58:00Z",
+    "date": "2026-12-08T19:23:00+00:00",
+    "source": "The Record",
+    "summary": "CISA 2015, which provides legal safeguards for industry to share threat data with other organizations and the federal government, is part of the House's stopgap spending bill.",
+    "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
+    "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+    "why": "A short reprieve keeps legal safeguards for companies sharing cyber threat data with government."
+   }
+  },
+  {
+   "id": "ai-a05fdcb076",
+   "collection": "ai",
+   "props": {
+    "added": "2026-12-09T15:58:00Z",
+    "date": "2026-12-08T19:45:07+00:00",
+    "source": "TechCrunch AI",
+    "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+    "why": "The policy limits AI use in research that could weaken widely used encryption."
+   }
+  },
+  {
+   "id": "ai-8c07e2c3ac",
+   "collection": "ai",
+   "props": {
+    "added": "2026-12-09T15:58:00Z",
+    "date": "2026-12-08T20:08:46+00:00",
+    "source": "TechCrunch AI",
+    "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
+    "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+    "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+    "why": "The comparison puts Nvidia's rise on the S&P 500 alongside Enron's former place."
+   }
+  },
+  {
+   "id": "ai-55e667c252",
+   "collection": "ai",
+   "props": {
+    "added": "2026-12-09T15:58:00Z",
+    "date": "2026-12-08T20:32:13+00:00",
+    "source": "TechCrunch AI",
+    "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+    "why": "AI agents need clear roles and goals to act reliably as coworkers."
+   }
+  },
+  {
+   "id": "cyber-2da8441cf1",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-09T15:58:00Z",
+    "date": "2026-12-08T22:11:03+05:30",
+    "source": "The Hacker News",
+    "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git se",
+    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+    "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+    "why": "Untrusted websites can trick AI coding tools into sending private source code to attackers."
+   }
+  },
+  {
+   "id": "cyber-2e324e0132",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-09T15:58:00Z",
+    "date": "2026-12-09T10:22:38+05:30",
+    "source": "The Hacker News",
+    "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved ",
+    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+    "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+    "why": "A new rule bars Claude from assisting cryptographic attacks, limiting AI's role in weakening encryption."
+   }
   }
  ]
 }

@@ -858,6 +858,123 @@
     "summary": "The Learning with Errors (LWE) problem underpins numerous post-quantum cryptographic schemes, including the NIST-selected CRYSTALS-KYBER and CRYSTALS-DILITHIUM. Traditional algebraic attacks on LWE typically construct an",
     "why": ""
    }
+  },
+  {
+   "id": "crypto-bb36ac46eb",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-10T15:58:00Z",
+    "date": "2026-12-03T20:17:18+00:00",
+    "source": "IACR ePrint",
+    "summary": "An aggregate signature scheme allows individual signatures from distinct users (on potentially different messages) to be aggregated into a single, succinct signature. Ideally, a signature should be verifiable using minimal information of the corresponding set of users and messages A multi-hop aggreg",
+    "title": "Hint-Free Aggregate Signatures via Proof Composition in the Plain Model",
+    "url": "https://eprint.iacr.org/2026/3197",
+    "why": "Combining signatures could reduce the data needed to verify multi-user messages."
+   }
+  },
+  {
+   "id": "crypto-6af3d5eb15",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-10T15:58:00Z",
+    "date": "2026-12-06T06:48:35+00:00",
+    "source": "IACR ePrint",
+    "summary": "We present a practical preimage attack on the 31-step reduced MD5 compression function for any fixed chaining value, including the standard RFC 1321 initialization vector (IV). In the literature, Aumasson, Meier, and Mendel (SAC 2008 slides) sketched a 31-step attack exploiting the single occurrence",
+    "title": "A Practical Preimage Attack on the 31-Step MD5 Compression Function",
+    "url": "https://eprint.iacr.org/2026/3229",
+    "why": "The result attacks a reduced MD5 function, not the full hash used in everyday systems."
+   }
+  },
+  {
+   "id": "cyber-d409afe476",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-10T15:58:00Z",
+    "date": "2026-12-09T15:11:08-05:00",
+    "source": "BleepingComputer",
+    "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+    "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+    "why": "ClickFix can use the legitimate OpenCode app to deliver malicious instructions to AI agents."
+   }
+  },
+  {
+   "id": "cyber-b271350c08",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-10T15:58:00Z",
+    "date": "2026-12-09T15:57:15-05:00",
+    "source": "BleepingComputer",
+    "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+    "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+    "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+    "why": "A provider breach was followed by hacks on customer servers, raising risks for hosted workloads."
+   }
+  },
+  {
+   "id": "ai-0e8074df34",
+   "collection": "ai",
+   "props": {
+    "added": "2026-12-10T15:58:00Z",
+    "date": "2026-12-09T19:00:00+00:00",
+    "source": "TechCrunch AI",
+    "summary": "Anthropic is also releasing a curated page of public artifacts.",
+    "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+    "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+    "why": "Anthropic is also releasing a curated page of public artifacts."
+   }
+  },
+  {
+   "id": "ai-bbd0e49b6e",
+   "collection": "ai",
+   "props": {
+    "added": "2026-12-10T15:58:00Z",
+    "date": "2026-12-09T20:04:30+00:00",
+    "source": "TechCrunch AI",
+    "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+    "title": "AI’s Jevons paradox may be losing steam",
+    "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+    "why": "New research could challenge the assumption that AI demand will keep driving massive infrastructure spending."
+   }
+  },
+  {
+   "id": "ai-1eb0fd16f6",
+   "collection": "ai",
+   "props": {
+    "added": "2026-12-10T15:58:00Z",
+    "date": "2026-12-09T20:53:13+00:00",
+    "source": "TechCrunch AI",
+    "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+    "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+    "why": "The bill adds another front to the debate over data-center impacts and AI infrastructure."
+   }
+  },
+  {
+   "id": "ai-6c9de9b35b",
+   "collection": "ai",
+   "props": {
+    "added": "2026-12-10T15:58:00Z",
+    "date": "2026-12-09T21:17:22+00:00",
+    "source": "TechCrunch AI",
+    "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+    "why": "The funding backs work to understand how neural networks model the physical world."
+   }
+  },
+  {
+   "id": "cyber-52a2fa2e9e",
+   "collection": "cyber",
+   "props": {
+    "added": "2026-12-10T15:58:00Z",
+    "date": "2026-12-10T13:15:00+00:00",
+    "source": "The Record",
+    "summary": "Britain’s governing Labour Party has taken its digital campaigning and membership tools offline following an unspecified cyber incident.",
+    "title": "UK’s governing Labour Party hit by cyber incident",
+    "url": "https://therecord.media/uk-labour-party-cyberattack",
+    "why": "A cyber incident has taken Labour Party digital campaigning and membership tools offline."
+   }
   }
  ]
 }

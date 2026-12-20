@@ -975,6 +975,45 @@
     "summary": "Several hash functions have been proposed that rely on the Collatz (3x+ 1) map and argue that the open Collatz conjecture makes them hard to invert. That argument fails: a fixed number of Collatz steps is easy to invert,",
     "why": "Several hash functions have been proposed that rely on the Collatz (3x+ 1) map and argue that the open..."
    }
+  },
+  {
+   "id": "crypto-2e3b9ff060",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-07T15:58:00Z",
+    "date": "2026-08-18T09:29:00+00:00",
+    "source": "IACR ePrint",
+    "summary": "The Learning With Errors (LWE) problem with small max-norm secrets and errors forms the foundation of several practical lattice-based cryptographic schemes, including NTRU-based constructions and the recently standardized CRYSTALS-Kyber and CRYSTALS-Dilithium. While recent combinatorial attacks have",
+    "title": "Improved Polynomial-Memory Algorithms via Nested Collision Search: Applications to Small Max-Norm LWE and Subset-Sum",
+    "url": "https://eprint.iacr.org/2026/1720",
+    "why": "The work improves polynomial-memory search methods with possible applications to LWE and subset sum."
+   }
+  },
+  {
+   "id": "crypto-56e6b70d45",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-07T15:58:00Z",
+    "date": "2026-10-04T05:50:21+00:00",
+    "source": "IACR ePrint",
+    "summary": "Proving MIPS32 execution requires preserving branch-delay semantics while controlling the cost of heterogeneous instruction constraints. We present Ziren, a zkVM for MIPS32r2 that supports 77 user-mode integer instructions and has proved Ethereum mainnet blocks end to end. Its arithmetisation embeds",
+    "title": "Ziren: Succinct Arguments for MIPS32 Execution",
+    "url": "https://eprint.iacr.org/2026/2330",
+    "why": "Ziren offers succinct proofs for verifying MIPS32 program execution."
+   }
+  },
+  {
+   "id": "crypto-ca14cd0c1f",
+   "collection": "crypto",
+   "props": {
+    "added": "2026-12-07T15:58:00Z",
+    "date": "2026-11-26T10:46:28+00:00",
+    "source": "IACR ePrint",
+    "summary": "We give a substitution procedure for deriving inverse expressions of a class of shift-invariant Boolean transformations. Successive substitutions reduce the defining equations to a relation involving one input variable, which is then propagated along cyclic orbits. For transformations with a single ",
+    "title": "A Substitution Procedure for Deriving Inverse Expressions of Shift-Invariant Transformations",
+    "url": "https://eprint.iacr.org/2026/3062",
+    "why": "The paper gives a method for deriving inverse expressions of shift-invariant transformations."
+   }
   }
  ]
 }
