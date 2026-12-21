@@ -624,6 +624,19 @@
     "summary": "Threshold signature schemes play a vital role in securing digital assets within blockchain and distributed systems. $\\textsf{FROST2}$ stands out as a practical threshold Schnorr signature scheme, noted for its efficiency",
     "why": ""
    }
+  },
+  {
+   "id": "ai-20c8fe844b",
+   "collection": "ai",
+   "props": {
+    "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T17:00:00+00:00",
+    "added": "2026-12-21T17:23:13.388690+00:00",
+    "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+    "why": ""
+   }
   }
  ]
 }
