@@ -8927,6 +8927,438 @@
    "added": "2026-12-20T17:34:27.206955+00:00",
    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
    "why": ""
+  },
+  "cyber-2bfa370fef": {
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T20:40:41+05:30",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassu",
+   "why": "Somewhere in an old database, a security bug survived for 24 years."
+  },
+  "cyber-e28c0645ad": {
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T17:59:54+05:30",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer",
+   "why": ""
+  },
+  "cyber-448dec40e6": {
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T17:51:36+05:30",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest",
+   "why": ""
+  },
+  "cyber-993e626fc6": {
+   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T17:00:25+05:30",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBr",
+   "why": ""
+  },
+  "cyber-5d21b2cf1a": {
+   "title": "Your Post-Quantum Migration Needs Five Deadlines",
+   "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T17:00:00+05:30",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published",
+   "why": "Your post-quantum deadline is not 2030."
+  },
+  "cyber-f22b26f961": {
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T12:57:23+05:30",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting develo",
+   "why": "The U.S."
+  },
+  "cyber-facaf60185": {
+   "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+   "url": "https://therecord.media/quest-cyberattack-data-sec",
+   "source": "The Record",
+   "date": "2026-12-21T16:15:00+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.",
+   "why": ""
+  },
+  "cyber-52d266e151": {
+   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+   "source": "The Record",
+   "date": "2026-12-21T15:00:00+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.",
+   "why": ""
+  },
+  "cyber-4607a28f0d": {
+   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+   "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+   "source": "The Record",
+   "date": "2026-12-21T13:15:00+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "European high-speed rail operator Eurostar disclosed that some customers’ personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider.",
+   "why": ""
+  },
+  "cyber-7c5fd0e7ed": {
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
+   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T11:01:21-05:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications.",
+   "why": ""
+  },
+  "cyber-a6bc874820": {
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T10:26:55-05:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.",
+   "why": ""
+  },
+  "cyber-9d8bd0ab42": {
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T10:01:11-05:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations ca",
+   "why": ""
+  },
+  "cyber-968e133791": {
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T07:56:24-05:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million account",
+   "why": ""
+  },
+  "cyber-1ef1b889b7": {
+   "title": "European railway operator Eurostar discloses data breach",
+   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "source": "BleepingComputer",
+   "date": "2026-12-21T06:38:02-05:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers.",
+   "why": ""
+  },
+  "cyber-0812d86902": {
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "source": "BleepingComputer",
+   "date": "2026-12-20T22:53:54-05:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or",
+   "why": ""
+  },
+  "cyber-5b96921c30": {
+   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+   "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+   "source": "SecurityWeek",
+   "date": "2026-12-21T16:59:49+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeare",
+   "why": ""
+  },
+  "cyber-96a317ad0d": {
+   "title": "2026: The Year Cybersecurity Changed Speed",
+   "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+   "source": "SecurityWeek",
+   "date": "2026-12-21T14:00:00+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026:",
+   "why": ""
+  },
+  "cyber-8a8b81a7ee": {
+   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+   "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+   "source": "SecurityWeek",
+   "date": "2026-12-21T13:45:35+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on S",
+   "why": ""
+  },
+  "cyber-0345d049d2": {
+   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+   "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+   "source": "SecurityWeek",
+   "date": "2026-12-21T13:10:55+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "The post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on SecurityWeek .",
+   "why": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low."
+  },
+  "cyber-1c3ca854d5": {
+   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+   "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+   "source": "SecurityWeek",
+   "date": "2026-12-21T11:17:50+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities ap",
+   "why": ""
+  },
+  "cyber-11be911f8c": {
+   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+   "source": "SecurityWeek",
+   "date": "2026-12-21T10:40:10+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .",
+   "why": ""
+  },
+  "cyber-e8f7b789a0": {
+   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+   "source": "SecurityWeek",
+   "date": "2026-12-21T09:50:31+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on Securit",
+   "why": ""
+  },
+  "cyber-c10d0e4989": {
+   "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+   "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+   "source": "SecurityWeek",
+   "date": "2026-12-21T08:37:18+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations a",
+   "why": ""
+  },
+  "cyber-5d8175a47d": {
+   "title": "Konami Data Breach May Affect 2.2 Million Records",
+   "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+   "source": "SecurityWeek",
+   "date": "2026-12-21T08:26:35+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek .",
+   "why": ""
+  },
+  "cyber-27448f7f45": {
+   "title": "Meta Spies on Muse Conversations",
+   "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+   "source": "Schneier on Security",
+   "date": "2026-12-21T12:02:10+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Now they’ve made it official, with something called “ interests “: We are introducing Interests, an optiona",
+   "why": "Of course Meta is spying on your conversations with its AI models—how could they resist?"
+  },
+  "ai-6f66ab28bc": {
+   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+   "source": "The Verge AI",
+   "date": "2026-12-21T10:00:00-05:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program,",
+   "why": "This interview has been lightly edited by length and clarity."
+  },
+  "ai-130099018c": {
+   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "source": "The Verge AI",
+   "date": "2026-12-21T09:00:00-05:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon sh",
+   "why": ""
+  },
+  "ai-590a5bff97": {
+   "title": "When we look at AI all we see is ourselves",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+   "source": "The Verge AI",
+   "date": "2026-12-21T07:00:00-05:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that,",
+   "why": "Most of the time, when people talk about AI, the only thing they see is themselves."
+  },
+  "ai-305e0e084d": {
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "source": "The Verge AI",
+   "date": "2026-12-20T21:03:04-05:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"miscon",
+   "why": ""
+  },
+  "ai-5ac83c0881": {
+   "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+   "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+   "source": "Ars Technica AI",
+   "date": "2026-12-21T12:00:51+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+   "why": "Big AI questions loom for 2027 after Americans beat back data centers."
+  },
+  "ai-83ded02c4e": {
+   "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-21T16:42:11+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonom",
+   "why": ""
+  },
+  "ai-239a2d3d90": {
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-21T14:52:36+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+   "why": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop."
+  },
+  "ai-bc70442d24": {
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-21T14:34:10+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "why": ""
+  },
+  "ai-b5bc40303c": {
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-21T01:00:00+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "why": ""
+  },
+  "ai-bb3ff95e94": {
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-20T21:48:42+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "\"If it replaces human creativity, then there's a problem.\"",
+   "why": "\"If it replaces human creativity, then there's a problem.\""
+  },
+  "ai-bf6839663c": {
+   "title": "US Senate passes new chip export controls",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-20T21:05:06+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "The House could take up the bill on Monday.",
+   "why": "The House could take up the bill on Monday."
+  },
+  "ai-6c6bf9729b": {
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "source": "OpenAI News",
+   "date": "2026-12-21T14:00:00+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "why": ""
+  },
+  "ai-161319e6b5": {
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "source": "OpenAI News",
+   "date": "2026-12-21T06:00:00+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "why": ""
+  },
+  "ai-f63c4d8b71": {
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "source": "OpenAI News",
+   "date": "2026-12-21T05:44:00+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "why": "OpenAI used GPT-Ada to build two games in two weeks."
+  },
+  "crypto-725890e3ed": {
+   "title": "Generalized Batched Decomposition Key-Switching for CKKS",
+   "url": "https://eprint.iacr.org/2026/1340",
+   "source": "IACR ePrint",
+   "date": "2026-06-29T18:52:32+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "In lattice-based homomorphic encryption schemes, ciphertexts carry an inherent noise that grows as computation advances. The key-switching procedure of these schemes allows the homomorphic re-encryption of a ciphertext u",
+   "why": ""
+  },
+  "crypto-eabfdae80f": {
+   "title": "3T-DSS: Enabling Lattice-Based Homomorphic Signatures for Arithmetic Circuits with Standard Security and High Efficiency",
+   "url": "https://eprint.iacr.org/2026/3357",
+   "source": "IACR ePrint",
+   "date": "2026-12-14T09:54:02+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Existing lattice-based constructions mainly support two classes of functions: Boolean circuits and the more expressive arithmetic circuits.",
+   "why": "Homomorphic signatures (HS) enable verifiable computation over signed datasets."
+  },
+  "crypto-edd3eb30b0": {
+   "title": "MAYA: A Short Shuffle Argument With Fast Verification",
+   "url": "https://eprint.iacr.org/2026/941",
+   "source": "IACR ePrint",
+   "date": "2026-05-12T23:19:52+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Shuffle arguments account for the largest part of the audit data of end-to-end verifiable elections when simple homomorphic tallying cannot be applied. The mixnets that have been deployed in government or public election",
+   "why": ""
+  },
+  "crypto-436e3de807": {
+   "title": "Chord Reduction: Efficient Enumeration in Practical Lattice Attacks",
+   "url": "https://eprint.iacr.org/2026/3087",
+   "source": "IACR ePrint",
+   "date": "2026-11-27T20:03:44+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "To break such schemes, one must find short vectors of a lattice within a particular area. The majority of lattice attacks consider data in the infinity norm. S",
+   "why": "Lattices are used as a basis for post-quantum cryptosystems."
+  },
+  "crypto-7d1f655ad8": {
+   "title": "New Practical Collision Results for Step-Reduced RIPEMD-160",
+   "url": "https://eprint.iacr.org/2026/3360",
+   "source": "IACR ePrint",
+   "date": "2026-12-14T11:27:11+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "RIPEMD-160 is an ISO/IEC standard hash function based on the Merkle-Damgård construction with a double-branch compression function. By combining two message word difference structures, we obtain practical collisions for",
+   "why": ""
+  },
+  "crypto-e7ff834154": {
+   "title": "Isogeny-based Signatures with Randomizable Keys",
+   "url": "https://eprint.iacr.org/2026/1169",
+   "source": "IACR ePrint",
+   "date": "2026-06-04T11:07:18+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Digital signature schemes based on isogenies are among the most compact signatures achieving post-quantum security. Recent advances, especially those leveraging higher-dimensional isogenies, have also made such schemes p",
+   "why": ""
+  },
+  "crypto-327e3bfe91": {
+   "title": "Bulletproofs for R1CS: Bridging the Completeness-Soundness Gap and a ZK Extension",
+   "url": "https://eprint.iacr.org/2025/327",
+   "source": "IACR ePrint",
+   "date": "2025-02-23T09:31:40+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Bulletproofs, introduced by Bünz, Bootle, Boneh, Poelstra, Wuille and Maxwell (IEEE S&P, 2018), is a highly efficient non-interactive argument system that does not require a trusted setup. Recently, Bünz (PhD Thesis, 202",
+   "why": ""
+  },
+  "crypto-b10f9d75b6": {
+   "title": "Efficient Fair Data Exchange without In-Circuit Public-Key Operations",
+   "url": "https://eprint.iacr.org/2026/843",
+   "source": "IACR ePrint",
+   "date": "2026-04-30T07:16:54+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Code-based FDE offers near-plaintext communication, but the sampled-ElGamal baseline incurs costly in-circuit checks when low redun",
+   "why": "Fair data exchange (FDE) ties payment to recovery of data matching an agreed commitment."
+  },
+  "crypto-2700b404f7": {
+   "title": "From $\\textsf{TS-SUF-2}$ to $\\textsf{TS-SUF-4}$: Practical Security Enhancements for $\\textsf{FROST2}$ Threshold Signatures",
+   "url": "https://eprint.iacr.org/2026/075",
+   "source": "IACR ePrint",
+   "date": "2026-01-17T06:11:54+00:00",
+   "added": "2026-12-21T17:05:27.131717+00:00",
+   "summary": "Threshold signature schemes play a vital role in securing digital assets within blockchain and distributed systems. $\\textsf{FROST2}$ stands out as a practical threshold Schnorr signature scheme, noted for its efficiency",
+   "why": ""
   }
  },
  "order": {
@@ -9407,7 +9839,32 @@
    "cyber-e31a255f46",
    "cyber-9b26e0db57",
    "cyber-4821c12477",
-   "cyber-260c4238e7"
+   "cyber-260c4238e7",
+   "cyber-2bfa370fef",
+   "cyber-e28c0645ad",
+   "cyber-448dec40e6",
+   "cyber-993e626fc6",
+   "cyber-5d21b2cf1a",
+   "cyber-f22b26f961",
+   "cyber-facaf60185",
+   "cyber-52d266e151",
+   "cyber-4607a28f0d",
+   "cyber-7c5fd0e7ed",
+   "cyber-a6bc874820",
+   "cyber-9d8bd0ab42",
+   "cyber-968e133791",
+   "cyber-1ef1b889b7",
+   "cyber-0812d86902",
+   "cyber-5b96921c30",
+   "cyber-96a317ad0d",
+   "cyber-8a8b81a7ee",
+   "cyber-0345d049d2",
+   "cyber-1c3ca854d5",
+   "cyber-11be911f8c",
+   "cyber-e8f7b789a0",
+   "cyber-c10d0e4989",
+   "cyber-5d8175a47d",
+   "cyber-27448f7f45"
   ],
   "ai": [
    "ai-1",
@@ -9741,7 +10198,21 @@
    "ai-0e8074df34",
    "ai-c42d354102",
    "ai-42f62d9a91",
-   "ai-ca4e492657"
+   "ai-ca4e492657",
+   "ai-6f66ab28bc",
+   "ai-130099018c",
+   "ai-590a5bff97",
+   "ai-305e0e084d",
+   "ai-5ac83c0881",
+   "ai-83ded02c4e",
+   "ai-239a2d3d90",
+   "ai-bc70442d24",
+   "ai-b5bc40303c",
+   "ai-bb3ff95e94",
+   "ai-bf6839663c",
+   "ai-6c6bf9729b",
+   "ai-161319e6b5",
+   "ai-f63c4d8b71"
   ],
   "crypto": [
    "crypto-1",
@@ -9926,41 +10397,50 @@
    "crypto-ea05f304d2",
    "crypto-b1de00dd4c",
    "crypto-7a1c1305f2",
-   "crypto-4891af7748"
+   "crypto-4891af7748",
+   "crypto-725890e3ed",
+   "crypto-eabfdae80f",
+   "crypto-edd3eb30b0",
+   "crypto-436e3de807",
+   "crypto-7d1f655ad8",
+   "crypto-e7ff834154",
+   "crypto-327e3bfe91",
+   "crypto-b10f9d75b6",
+   "crypto-2700b404f7"
   ]
  },
  "top": [
   {
-   "ref": "cyber-e31a255f46",
+   "ref": "cyber-2bfa370fef",
    "topic": "Cybersecurity",
-   "title": "Senate approves FISA renewal, sending it to Trump",
-   "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
-   "source": "The Record",
-   "date": "2026-12-20T16:43:00+00:00",
-   "why": "",
-   "picked": "2026-12-20",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "source": "The Hacker News",
+   "date": "2026-12-21T20:40:41+05:30",
+   "why": "Somewhere in an old database, a security bug survived for 24 years.",
+   "picked": "2026-12-21",
    "id": "top-1"
   },
   {
-   "ref": "ai-42f62d9a91",
+   "ref": "ai-83ded02c4e",
    "topic": "AI",
-   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
    "source": "TechCrunch AI",
-   "date": "2026-12-20T16:10:00+00:00",
+   "date": "2026-12-21T16:42:11+00:00",
    "why": "",
-   "picked": "2026-12-20",
+   "picked": "2026-12-21",
    "id": "top-2"
   },
   {
-   "ref": "crypto-9d6c06599e",
+   "ref": "crypto-7d1f655ad8",
    "topic": "Cryptography",
-   "title": "AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents",
-   "url": "https://eprint.iacr.org/2026/3349",
+   "title": "New Practical Collision Results for Step-Reduced RIPEMD-160",
+   "url": "https://eprint.iacr.org/2026/3360",
    "source": "IACR ePrint",
-   "date": "2026-12-13T13:43:42+00:00",
-   "why": "AI agents increasingly act on users’ behalf.",
-   "picked": "2026-12-20",
+   "date": "2026-12-14T11:27:11+00:00",
+   "why": "",
+   "picked": "2026-12-21",
    "id": "top-3"
   }
  ],
@@ -10880,9 +11360,45 @@
    "picked": "2026-12-19",
    "id": "th-2026-12-19-3",
    "rank": 3
+  },
+  {
+   "ref": "cyber-e31a255f46",
+   "topic": "Cybersecurity",
+   "title": "Senate approves FISA renewal, sending it to Trump",
+   "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+   "source": "The Record",
+   "date": "2026-12-20T16:43:00+00:00",
+   "why": "",
+   "picked": "2026-12-20",
+   "id": "th-2026-12-20-1",
+   "rank": 1
+  },
+  {
+   "ref": "ai-42f62d9a91",
+   "topic": "AI",
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-20T16:10:00+00:00",
+   "why": "",
+   "picked": "2026-12-20",
+   "id": "th-2026-12-20-2",
+   "rank": 2
+  },
+  {
+   "ref": "crypto-9d6c06599e",
+   "topic": "Cryptography",
+   "title": "AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents",
+   "url": "https://eprint.iacr.org/2026/3349",
+   "source": "IACR ePrint",
+   "date": "2026-12-13T13:43:42+00:00",
+   "why": "AI agents increasingly act on users’ behalf.",
+   "picked": "2026-12-20",
+   "id": "th-2026-12-20-3",
+   "rank": 3
   }
  ],
  "meta": {
-  "updated": "2026-12-20T17:34:27.206955+00:00"
+  "updated": "2026-12-21T17:05:27.131717+00:00"
  }
 }
