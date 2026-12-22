@@ -1,0 +1,863 @@
+{
+ "date": "2026-12-22",
+ "added": [
+  {
+   "id": "cyber-7633dadf49",
+   "collection": "cyber",
+   "props": {
+    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+    "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "source": "The Hacker News",
+    "date": "2026-12-22T20:23:38+05:30",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, Sa",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-8823f98bd3",
+   "collection": "cyber",
+   "props": {
+    "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+    "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+    "source": "The Hacker News",
+    "date": "2026-12-22T17:31:04+05:30",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Cl",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-1d74cd3276",
+   "collection": "cyber",
+   "props": {
+    "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+    "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+    "source": "The Hacker News",
+    "date": "2026-12-22T17:30:00+05:30",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its M",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-6897a54dd1",
+   "collection": "cyber",
+   "props": {
+    "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+    "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+    "source": "The Hacker News",
+    "date": "2026-12-22T14:21:20+05:30",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server e",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-bc872b7ed5",
+   "collection": "cyber",
+   "props": {
+    "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+    "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+    "source": "The Hacker News",
+    "date": "2026-12-22T13:03:08+05:30",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 202",
+    "why": "The U.S."
+   }
+  },
+  {
+   "id": "cyber-faf1780da4",
+   "collection": "cyber",
+   "props": {
+    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "source": "The Hacker News",
+    "date": "2026-12-22T08:09:40+05:30",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-abccb1d5f0",
+   "collection": "cyber",
+   "props": {
+    "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+    "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+    "source": "The Hacker News",
+    "date": "2026-12-22T07:58:11+05:30",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-42169fa881",
+   "collection": "cyber",
+   "props": {
+    "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+    "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+    "source": "The Hacker News",
+    "date": "2026-12-22T07:56:28+05:30",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken ou",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-dfc95b7439",
+   "collection": "cyber",
+   "props": {
+    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+    "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+    "source": "The Hacker News",
+    "date": "2026-12-22T00:23:31+05:30",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-9adcd35687",
+   "collection": "cyber",
+   "props": {
+    "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+    "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+    "source": "The Hacker News",
+    "date": "2026-12-22T00:03:29+05:30",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-dfc21351ab",
+   "collection": "cyber",
+   "props": {
+    "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+    "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+    "source": "The Record",
+    "date": "2026-12-22T16:20:00+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-e492fc310c",
+   "collection": "cyber",
+   "props": {
+    "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+    "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+    "source": "The Record",
+    "date": "2026-12-22T15:30:00+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-57db85a035",
+   "collection": "cyber",
+   "props": {
+    "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
+    "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+    "source": "The Record",
+    "date": "2026-12-22T14:15:00+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-c13c539a86",
+   "collection": "cyber",
+   "props": {
+    "title": "AI agents used in hacking campaign targeting US, European defense industries",
+    "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+    "source": "The Record",
+    "date": "2026-12-22T12:19:00+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-cfa918e76a",
+   "collection": "cyber",
+   "props": {
+    "title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
+    "url": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
+    "source": "The Record",
+    "date": "2026-12-22T11:55:00+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "British lawmakers from three parties are criticizing the country’s tax agency, HM Revenue & Customs, over a 2023 hack that exposed 8.5 million people’s data and the agency’s subsequent decision not to tell them about the",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-980943415e",
+   "collection": "cyber",
+   "props": {
+    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+    "source": "BleepingComputer",
+    "date": "2026-12-22T11:32:08-05:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-a0983da677",
+   "collection": "cyber",
+   "props": {
+    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+    "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+    "source": "BleepingComputer",
+    "date": "2026-12-22T10:36:47-05:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-1b3e8ffd87",
+   "collection": "cyber",
+   "props": {
+    "title": "Archetyp dark web marketplace admin gets nine years in prison",
+    "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+    "source": "BleepingComputer",
+    "date": "2026-12-22T07:17:34-05:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-6ac419e911",
+   "collection": "cyber",
+   "props": {
+    "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+    "source": "BleepingComputer",
+    "date": "2026-12-22T06:11:31-05:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-71f7a71048",
+   "collection": "cyber",
+   "props": {
+    "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "source": "BleepingComputer",
+    "date": "2026-12-22T05:05:05-05:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-88bf2e7119",
+   "collection": "cyber",
+   "props": {
+    "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+    "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+    "source": "BleepingComputer",
+    "date": "2026-12-22T04:01:11-05:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-05fb84296e",
+   "collection": "cyber",
+   "props": {
+    "title": "Yazio data breach exposes personal data of 26.5 million users",
+    "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+    "source": "BleepingComputer",
+    "date": "2026-12-21T18:00:16-05:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-cbf911dbc6",
+   "collection": "cyber",
+   "props": {
+    "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+    "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+    "source": "BleepingComputer",
+    "date": "2026-12-21T16:02:55-05:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-de02612577",
+   "collection": "cyber",
+   "props": {
+    "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+    "source": "BleepingComputer",
+    "date": "2026-12-21T14:02:59-05:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "semiconductor makers, federal organizations, and media entities.",
+    "why": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S."
+   }
+  },
+  {
+   "id": "cyber-39300b36cb",
+   "collection": "cyber",
+   "props": {
+    "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+    "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+    "source": "SecurityWeek",
+    "date": "2026-12-22T16:33:51+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWee",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-b66634da1f",
+   "collection": "cyber",
+   "props": {
+    "title": "Game Over: Continue?",
+    "url": "https://www.securityweek.com/game-over-continue/",
+    "source": "SecurityWeek",
+    "date": "2026-12-22T14:30:00+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
+    "why": "Vulnerability discovery got cheap."
+   }
+  },
+  {
+   "id": "cyber-187700413f",
+   "collection": "cyber",
+   "props": {
+    "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+    "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+    "source": "SecurityWeek",
+    "date": "2026-12-22T13:47:29+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-6eeb0aba24",
+   "collection": "cyber",
+   "props": {
+    "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+    "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+    "source": "SecurityWeek",
+    "date": "2026-12-22T13:33:46+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors,",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-1b88488fbf",
+   "collection": "cyber",
+   "props": {
+    "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+    "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+    "source": "SecurityWeek",
+    "date": "2026-12-22T12:26:58+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-01ed924035",
+   "collection": "cyber",
+   "props": {
+    "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+    "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+    "source": "SecurityWeek",
+    "date": "2026-12-22T12:18:55+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared fi",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-c003471e96",
+   "collection": "cyber",
+   "props": {
+    "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+    "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+    "source": "SecurityWeek",
+    "date": "2026-12-22T11:52:33+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France app",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-0ea7dca70f",
+   "collection": "cyber",
+   "props": {
+    "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+    "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+    "source": "SecurityWeek",
+    "date": "2026-12-22T10:50:26+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appe",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-07e5e5875f",
+   "collection": "cyber",
+   "props": {
+    "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+    "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+    "source": "SecurityWeek",
+    "date": "2026-12-22T09:44:41+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-cd68666b2a",
+   "collection": "cyber",
+   "props": {
+    "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+    "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+    "source": "SecurityWeek",
+    "date": "2026-12-22T07:06:58+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-4f1781f0cc",
+   "collection": "ai",
+   "props": {
+    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+    "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+    "source": "The Verge AI",
+    "date": "2026-12-22T08:27:18-05:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spot",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-ea13722bb6",
+   "collection": "ai",
+   "props": {
+    "title": "Meta Muses can now talk to each other",
+    "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+    "source": "The Verge AI",
+    "date": "2026-12-22T05:41:22-05:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleag",
+    "why": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals."
+   }
+  },
+  {
+   "id": "ai-73718ec6f8",
+   "collection": "ai",
+   "props": {
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "source": "The Verge AI",
+    "date": "2026-12-21T18:05:26-05:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-60c0e7ed2f",
+   "collection": "ai",
+   "props": {
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "source": "The Verge AI",
+    "date": "2026-12-21T14:00:00-05:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-f1e5e454aa",
+   "collection": "ai",
+   "props": {
+    "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+    "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+    "source": "Ars Technica AI",
+    "date": "2026-12-21T21:44:38+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Developers are turning free data export into shareable cards.",
+    "why": "Developers are turning free data export into shareable cards."
+   }
+  },
+  {
+   "id": "ai-3a7e46b4e5",
+   "collection": "ai",
+   "props": {
+    "title": "When AI can outthink us, what still makes humans special?",
+    "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+    "source": "Ars Technica AI",
+    "date": "2026-12-21T21:08:03+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+    "why": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision."
+   }
+  },
+  {
+   "id": "ai-041cdce2b5",
+   "collection": "ai",
+   "props": {
+    "title": "Robots build solar farms as US solar power growth faces labor shortage",
+    "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+    "source": "Ars Technica AI",
+    "date": "2026-12-21T20:29:59+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+    "why": "One robot can install 600 solar panels per day in tandem with a human coworker."
+   }
+  },
+  {
+   "id": "ai-a69e19d160",
+   "collection": "ai",
+   "props": {
+    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+    "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-22T16:41:50+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-6c04f1d759",
+   "collection": "ai",
+   "props": {
+    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-22T15:45:15+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-520c04e3cc",
+   "collection": "ai",
+   "props": {
+    "title": "Are we in the middle of the next crypto war?",
+    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-22T15:00:00+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-8623c0de10",
+   "collection": "ai",
+   "props": {
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-22T13:33:18+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+    "why": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
+   }
+  },
+  {
+   "id": "ai-50c18b99e2",
+   "collection": "ai",
+   "props": {
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T21:55:48+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-6d7f51d51a",
+   "collection": "ai",
+   "props": {
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T21:35:40+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-803ea778c4",
+   "collection": "ai",
+   "props": {
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T20:14:47+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-353ec62059",
+   "collection": "ai",
+   "props": {
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T19:30:00+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Pricing will remain the same for both models.",
+    "why": "Pricing will remain the same for both models."
+   }
+  },
+  {
+   "id": "ai-054103a344",
+   "collection": "ai",
+   "props": {
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T18:13:37+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-4c66e0b85e",
+   "collection": "ai",
+   "props": {
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-21T18:05:35+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+    "why": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
+   }
+  },
+  {
+   "id": "ai-9b001f6d8a",
+   "collection": "ai",
+   "props": {
+    "title": "AI in science: 5 existential questions, answered",
+    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "source": "MIT Technology Review AI",
+    "date": "2026-12-22T10:00:00+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Ba",
+    "why": "The first robot designed to perform scientific research all on its own was called Adam."
+   }
+  },
+  {
+   "id": "ai-ca72581ccd",
+   "collection": "ai",
+   "props": {
+    "title": "Why biologists sense an AI reckoning ahead",
+    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+    "source": "MIT Technology Review AI",
+    "date": "2026-12-21T19:26:41+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unprov",
+    "why": "This story originally appeared in The Algorithm, our weekly newsletter on AI."
+   }
+  },
+  {
+   "id": "ai-28d968d7b7",
+   "collection": "ai",
+   "props": {
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "OpenAI News",
+    "date": "2026-12-22T00:00:00+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "See how Canadian companies use AI to manage inventory and review financial documents.",
+    "why": "OpenAI is opening an office in Toronto and hiring locally."
+   }
+  },
+  {
+   "id": "ai-1c9692f315",
+   "collection": "ai",
+   "props": {
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "source": "OpenAI News",
+    "date": "2026-12-21T00:00:00+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-996a2b0ffa",
+   "collection": "ai",
+   "props": {
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "source": "OpenAI News",
+    "date": "2026-12-21T00:00:00+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-b923a36c1c",
+   "collection": "crypto",
+   "props": {
+    "title": "Faster Post-Quantum zkSNARK Provers Using the LCH Polynomial Basis",
+    "url": "https://eprint.iacr.org/2026/1784",
+    "source": "IACR ePrint",
+    "date": "2026-08-23T19:00:18+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "An important class of plausibly post-quantum zkSNARKs uses univariate-polynomial interactive oracle proofs (IOPs) over binary extension fields $\\mathbb{F}_{2^k}$, relying on the Fast Reed--Solomon (RS) Interactive Oracle",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-1e2b331b98",
+   "collection": "crypto",
+   "props": {
+    "title": "Formal Semantics for the Tamarin Prover's Language in Lean, enabling Effective Proof Methods and Tamarin Proof Certification",
+    "url": "https://eprint.iacr.org/2026/3385",
+    "source": "IACR ePrint",
+    "date": "2026-12-15T09:41:42+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "The Tamarin Prover is a widely used tool for the analysis of security protocols, enabling both verification and falsification for intricate security properties of complex protocols. In this work, we formalize the semanti",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-c6db750925",
+   "collection": "crypto",
+   "props": {
+    "title": "Qlapoty: Improved analysis and efficiency for quaternionic ideal to isogeny transformation",
+    "url": "https://eprint.iacr.org/2026/1700",
+    "source": "IACR ePrint",
+    "date": "2026-08-15T21:47:52+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "While the Qlapoti algorithm by Borin, Invernizzi, Corte-Real Santos, Eriksen, Mula, Schaeffler and Vercauteren significantly simplifie",
+    "why": "The quaternionic ideal-to-isogeny translation is a central building block of SQIsign."
+   }
+  },
+  {
+   "id": "crypto-040f2d6e6c",
+   "collection": "crypto",
+   "props": {
+    "title": "SQUID: Efficient Verifiable FHE Beyond RNS",
+    "url": "https://eprint.iacr.org/2026/3455",
+    "source": "IACR ePrint",
+    "date": "2026-12-18T12:57:07+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Fully homomorphic encryption (FHE) lets a client outsource computations on its private data, but provides no guarantee that the server performs the requested computation honestly. While verifiable FHE closes this gap, re",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-b40f49e546",
+   "collection": "crypto",
+   "props": {
+    "title": "Chasing QuOCCAs in a Quantum World: Type-2 Oracles for CCA-Secure PKE",
+    "url": "https://eprint.iacr.org/2026/1746",
+    "source": "IACR ePrint",
+    "date": "2026-08-20T11:40:36+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "proposed at PQCrypto 2021 a qIND-qCPA security notion (a superposition-based analogue of the classical IND-CPA security notion), by using the theory of so-called type-2 u",
+    "why": "In the context of PKE schemes, Gagliardoni et al."
+   }
+  },
+  {
+   "id": "crypto-a5e2461fbe",
+   "collection": "crypto",
+   "props": {
+    "title": "Which Required Checks Can ACVP Detect? Mutation Analysis of the ML-KEM and ML-DSA Validation Vectors",
+    "url": "https://eprint.iacr.org/2026/3388",
+    "source": "IACR ePrint",
+    "date": "2026-12-15T10:45:47+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "federal standards for ML-KEM and ML-DSA, require an implementation to check the keys, ciphertexts and signatures it receives: for example, that every coefficient of an encapsulation key is",
+    "why": "FIPS 203 and FIPS 204, the U.S."
+   }
+  },
+  {
+   "id": "crypto-827b88d8b0",
+   "collection": "crypto",
+   "props": {
+    "title": "Private Set Intersection with Instance-Dependent Communication",
+    "url": "https://eprint.iacr.org/2026/3454",
+    "source": "IACR ePrint",
+    "date": "2026-12-18T12:45:47+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "Private set intersection (PSI) lets Alice and Bob compute the intersection $A \\cap B$ of their sets without revealing anything else. Communication linear in the set size $n$ is unavoidable in the worst case, but Ghosh an",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-945c614ca5",
+   "collection": "crypto",
+   "props": {
+    "title": "On the Statistical vs. Computational Security of the DKLs23 Multiparty ECDSA Protocol",
+    "url": "https://eprint.iacr.org/2026/929",
+    "source": "IACR ePrint",
+    "date": "2026-05-11T16:00:59+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "The DKLs23 protocol (Doerner, Kondi, Lee and shelat, IEEE S&P '24) is a state-of-the-art multiparty ECDSA signing protocol. Due to its exceptional combination of simplicity, efficiency, and statistical UC security within",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-aca92b8963",
+   "collection": "crypto",
+   "props": {
+    "title": "Lin2-Xor Lemma: an OR-proof that leads to the membership proof and signature",
+    "url": "https://eprint.iacr.org/2020/688",
+    "source": "IACR ePrint",
+    "date": "2020-06-09T23:46:22+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "This paper introduces Lin2-Tree, an (L+1)-round, logarithmic-size membership proof over a public list of n=2^L generator pairs. The protocol iterates a two-pair OR-reduction step, formalized as a standalone argument Lin2",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-9ce8088bb2",
+   "collection": "crypto",
+   "props": {
+    "title": "$\\textsf{Sluice}$: Prove-Phase Bounded-Memory Groth16 via Read-Write Streaming",
+    "url": "https://eprint.iacr.org/2026/1758",
+    "source": "IACR ePrint",
+    "date": "2026-08-21T04:30:40+00:00",
+    "added": "2026-12-22T17:08:30.945836+00:00",
+    "summary": "We present $\\textsf{Sluice}$, a read-write streaming Groth16 prover that reduces $\\textit{prove-phase}$ random-access working memory from $\\mathcal{O}(N)$ to $\\mathcal{O}(\\log N)$ once the CRS, QAP, and witness are mater",
+    "why": ""
+   }
+  }
+ ]
+}
