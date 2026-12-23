@@ -10448,6 +10448,15 @@
    "added": "2026-12-23T17:07:37.886135+00:00",
    "summary": "We present an improved soundness analysis of the DEEP technique for linear codes (after a minor modification), which, unlike its predecessor, results in negligible error bounds for parameters typically used in practice.",
    "why": ""
+  },
+  "ai-c5d3ce6850": {
+   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+   "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+   "source": "Ars Technica AI",
+   "date": "2026-12-23T17:22:03+00:00",
+   "added": "2026-12-23T17:28:06.967481+00:00",
+   "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+   "why": "Feared China crackdown on rare earths could slow chip production globally."
   }
  },
  "order": {
@@ -11405,7 +11414,8 @@
    "ai-f6ac4f9c56",
    "ai-47c8b33940",
    "ai-aeb6ccc70b",
-   "ai-c0efd3bb69"
+   "ai-c0efd3bb69",
+   "ai-c5d3ce6850"
   ],
   "crypto": [
    "crypto-1",
@@ -12681,6 +12691,6 @@
   }
  ],
  "meta": {
-  "updated": "2026-12-23T17:07:37.886135+00:00"
+  "updated": "2026-12-23T17:28:06.967481+00:00"
  }
 }
