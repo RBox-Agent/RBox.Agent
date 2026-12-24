@@ -1,0 +1,603 @@
+{
+ "date": "2026-12-24",
+ "added": [
+  {
+   "id": "cyber-c56c5ab286",
+   "collection": "cyber",
+   "props": {
+    "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "source": "The Hacker News",
+    "date": "2026-12-24T21:32:30+05:30",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has bee",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-36b882b9de",
+   "collection": "cyber",
+   "props": {
+    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "source": "The Hacker News",
+    "date": "2026-12-24T19:39:37+05:30",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eigh",
+    "why": "The card stealer that was discovered last month on dozens of U.S."
+   }
+  },
+  {
+   "id": "cyber-85146fb91c",
+   "collection": "cyber",
+   "props": {
+    "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+    "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+    "source": "The Hacker News",
+    "date": "2026-12-24T19:36:20+05:30",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office h",
+    "why": "A few government websites in Australia are getting Christmas off."
+   }
+  },
+  {
+   "id": "cyber-5d6d007f96",
+   "collection": "cyber",
+   "props": {
+    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "source": "The Hacker News",
+    "date": "2026-12-24T14:54:19+05:30",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog,",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-d888781c5a",
+   "collection": "cyber",
+   "props": {
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "source": "The Hacker News",
+    "date": "2026-12-24T14:54:16+05:30",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-1",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-380b317eaf",
+   "collection": "cyber",
+   "props": {
+    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+    "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "source": "The Hacker News",
+    "date": "2026-12-24T12:02:03+05:30",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a ses",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-c3b19866b4",
+   "collection": "cyber",
+   "props": {
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "source": "The Hacker News",
+    "date": "2026-12-24T11:18:28+05:30",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, cit",
+    "why": "The U.S."
+   }
+  },
+  {
+   "id": "cyber-81ab2af210",
+   "collection": "cyber",
+   "props": {
+    "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+    "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+    "source": "The Hacker News",
+    "date": "2026-12-24T01:06:16+05:30",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-ebb75d44fa",
+   "collection": "cyber",
+   "props": {
+    "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+    "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+    "source": "The Record",
+    "date": "2026-12-24T15:00:00+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-f9723d4f52",
+   "collection": "cyber",
+   "props": {
+    "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+    "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+    "source": "The Record",
+    "date": "2026-12-24T09:30:00+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested w",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-bbafc4e6bd",
+   "collection": "cyber",
+   "props": {
+    "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+    "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+    "source": "The Record",
+    "date": "2026-12-23T21:25:00+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-0754c25319",
+   "collection": "cyber",
+   "props": {
+    "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+    "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+    "source": "The Record",
+    "date": "2026-12-23T20:00:00+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-e63ea6c34b",
+   "collection": "cyber",
+   "props": {
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "source": "BleepingComputer",
+    "date": "2026-12-24T09:00:43-05:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-b1ca902f3a",
+   "collection": "cyber",
+   "props": {
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "source": "BleepingComputer",
+    "date": "2026-12-24T08:02:50-05:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-7c991b5d23",
+   "collection": "cyber",
+   "props": {
+    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "source": "BleepingComputer",
+    "date": "2026-12-24T05:50:25-05:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-0203818af4",
+   "collection": "cyber",
+   "props": {
+    "title": "MongoDB warns of critical flaw enabling admin password resets",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "source": "BleepingComputer",
+    "date": "2026-12-24T04:49:51-05:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-0a1559a83e",
+   "collection": "cyber",
+   "props": {
+    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+    "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+    "source": "BleepingComputer",
+    "date": "2026-12-23T15:56:29-05:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-788e74a03a",
+   "collection": "cyber",
+   "props": {
+    "title": "Australian agencies pause online services over holidays to thwart hackers",
+    "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+    "source": "BleepingComputer",
+    "date": "2026-12-23T15:19:22-05:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-6d996dbcbe",
+   "collection": "cyber",
+   "props": {
+    "title": "W3C resets all account passwords after hackers breach its systems",
+    "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+    "source": "BleepingComputer",
+    "date": "2026-12-23T13:33:14-05:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-f7a469d3b2",
+   "collection": "cyber",
+   "props": {
+    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+    "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+    "source": "BleepingComputer",
+    "date": "2026-12-23T12:40:49-05:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-54e55a37d2",
+   "collection": "cyber",
+   "props": {
+    "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+    "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+    "source": "SecurityWeek",
+    "date": "2026-12-24T12:34:14+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-fbb6686dca",
+   "collection": "cyber",
+   "props": {
+    "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+    "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+    "source": "SecurityWeek",
+    "date": "2026-12-24T12:25:47+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+    "why": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information."
+   }
+  },
+  {
+   "id": "cyber-c5bdf89a69",
+   "collection": "cyber",
+   "props": {
+    "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+    "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+    "source": "SecurityWeek",
+    "date": "2026-12-24T12:19:04+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on Se",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-692c418e45",
+   "collection": "cyber",
+   "props": {
+    "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+    "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+    "source": "SecurityWeek",
+    "date": "2026-12-24T08:59:53+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-769f950175",
+   "collection": "cyber",
+   "props": {
+    "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+    "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+    "source": "SecurityWeek",
+    "date": "2026-12-24T06:29:15+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-b72ee36511",
+   "collection": "cyber",
+   "props": {
+    "title": "Anthropic’s 222 Cryptography Research Results",
+    "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+    "source": "Schneier on Security",
+    "date": "2026-12-24T12:07:46+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for form",
+    "why": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers."
+   }
+  },
+  {
+   "id": "ai-ef080b5efb",
+   "collection": "ai",
+   "props": {
+    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "source": "The Verge AI",
+    "date": "2026-12-24T08:08:03-05:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-ec3aab4dd0",
+   "collection": "ai",
+   "props": {
+    "title": "The night sky is not your server farm",
+    "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+    "source": "The Verge AI",
+    "date": "2026-12-24T07:00:00-05:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is l",
+    "why": "Everyone hates data centers."
+   }
+  },
+  {
+   "id": "ai-59aa7564c3",
+   "collection": "ai",
+   "props": {
+    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "source": "The Verge AI",
+    "date": "2026-12-24T05:50:37-05:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-15e02a7a91",
+   "collection": "ai",
+   "props": {
+    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+    "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+    "source": "Ars Technica AI",
+    "date": "2026-12-23T18:30:32+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Without good prompts, AI writes too many words too quickly.",
+    "why": "Without good prompts, AI writes too many words too quickly."
+   }
+  },
+  {
+   "id": "ai-e1e483354d",
+   "collection": "ai",
+   "props": {
+    "title": "Why tech made us feel insane this year",
+    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-24T16:01:28+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-030bc2c4c8",
+   "collection": "ai",
+   "props": {
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-24T15:00:00+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-fa035a9450",
+   "collection": "ai",
+   "props": {
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-23T22:19:38+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+    "why": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+   }
+  },
+  {
+   "id": "ai-7961b417b7",
+   "collection": "ai",
+   "props": {
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-23T18:51:10+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-c5422d67a9",
+   "collection": "ai",
+   "props": {
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-23T18:12:10+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-6ef33df76d",
+   "collection": "ai",
+   "props": {
+    "title": "AI is giving people an extreme case of future shock",
+    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "source": "MIT Technology Review AI",
+    "date": "2026-12-24T10:00:00+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-11af01232a",
+   "collection": "ai",
+   "props": {
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "OpenAI News",
+    "date": "2026-12-23T00:00:00+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-32a89dd265",
+   "collection": "crypto",
+   "props": {
+    "title": "Cryptanalysis of Rotom",
+    "url": "https://eprint.iacr.org/2026/3517",
+    "source": "IACR ePrint",
+    "date": "2026-12-21T20:57:28+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Its tweakey schedule reuses the nonlinear and linear layers of the data-processing part. The designers introduce modular",
+    "why": "Rotom is a family of tweakable block ciphers for 32-bit microcontrollers, published in TCHES 2027."
+   }
+  },
+  {
+   "id": "crypto-2922de29fc",
+   "collection": "crypto",
+   "props": {
+    "title": "Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption",
+    "url": "https://eprint.iacr.org/2026/3555",
+    "source": "IACR ePrint",
+    "date": "2026-12-23T00:02:29+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Attribute-based encryption (ABE) is one of the central notions that emerged in cryptography in the last 20 years. Two challenging properties to achieve simultaneously in ABE for circuits are adaptive security and succinc",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-f21b347a7d",
+   "collection": "crypto",
+   "props": {
+    "title": "Exact Private Norm Verification via Low-Rank Directed Scores",
+    "url": "https://eprint.iacr.org/2026/3335",
+    "source": "IACR ePrint",
+    "date": "2026-12-12T17:42:23+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "They must check a Euclidean norm bound on the very shares they will aggregate. Reduction modulo a prime can hide an excessive sum of squares. We construct a nonne",
+    "why": "Two servers receive additive shares of an integer vector."
+   }
+  },
+  {
+   "id": "crypto-1783c3acd3",
+   "collection": "crypto",
+   "props": {
+    "title": "When to Sieve and What to Guess: Automated Differential Key Recovery on SPN Ciphers",
+    "url": "https://eprint.iacr.org/2026/3535",
+    "source": "IACR ePrint",
+    "date": "2026-12-22T11:39:14+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "In a differential attack, the cost of key recovery depends on the order in which key bits are guessed and candidate pairs are filtered. We automate the choice of this order for bit-oriented substitution–permutation netwo",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-cfbe53b3e6",
+   "collection": "crypto",
+   "props": {
+    "title": "Sub-Kilobyte X448 Implementations for ARM Cortex-M33",
+    "url": "https://eprint.iacr.org/2026/3386",
+    "source": "IACR ePrint",
+    "date": "2026-12-15T10:18:03+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "X448, the elliptic-curve Diffie–Hellman function specified in RFC 7748, offers a 224-bit security level and TLS 1.3 support, yet optimised implementations for low-cost microcontrollers remain rare compared to X25519. We",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-020d991596",
+   "collection": "crypto",
+   "props": {
+    "title": "One-Wayness of the Sponge in the Quantum Advice Model",
+    "url": "https://eprint.iacr.org/2026/3559",
+    "source": "IACR ePrint",
+    "date": "2026-12-23T02:43:17+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Its long-term reuse allows adversaries to preprocess the public permutation before a target is known. We study the one-wayness of the sponge when an unbounded preprocess",
+    "why": "The sponge construction underlies SHA-3 and SHAKE."
+   }
+  },
+  {
+   "id": "crypto-c8ece23cc4",
+   "collection": "crypto",
+   "props": {
+    "title": "MAGNET: MAsked Gaussian Now Efficient and Table-less",
+    "url": "https://eprint.iacr.org/2026/728",
+    "source": "IACR ePrint",
+    "date": "2026-04-14T12:32:34+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Discrete Gaussian sampling (DGS) is a fundamental method for generating random noise in various post-quantum cryptographic key generation and signature schemes. However, DGS has been shown to be highly susceptible to sid",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-c8c78eb7f3",
+   "collection": "crypto",
+   "props": {
+    "title": "Extract Discriminative Features: Profiled Side-Channel Analysis for Cryptosystems Based on Supervised Contrastive Learning",
+    "url": "https://eprint.iacr.org/2025/1697",
+    "source": "IACR ePrint",
+    "date": "2025-09-18T12:18:16+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "Deep metric learning offers an effective way to improve key recovery performance in profiled SCA by enhancing",
+    "why": "Deep learning-based profiled side-channel analysis (SCA) has attracted considerable attention in recent years."
+   }
+  },
+  {
+   "id": "crypto-c14430b660",
+   "collection": "crypto",
+   "props": {
+    "title": "A Key-Recovery Attack on the GTLN Knapsack Cryptosystem via Continued Fractions",
+    "url": "https://eprint.iacr.org/2026/2543",
+    "source": "IACR ePrint",
+    "date": "2026-10-19T08:05:25+00:00",
+    "added": "2026-12-24T17:05:09.627439+00:00",
+    "summary": "We present a continued-fraction key-recovery attack on the knapsack-based public-key cryptosystem proposed by Gómez-Torrecillas, Lobillo, and Navarro (GTLN). The key observation is that ratios of public-key differences c",
+    "why": ""
+   }
+  }
+ ]
+}
