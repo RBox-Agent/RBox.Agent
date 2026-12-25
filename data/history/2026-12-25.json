@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-25",
+ "added": [
+  {
+   "id": "cyber-e0673355fb",
+   "collection": "cyber",
+   "props": {
+    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "source": "The Hacker News",
+    "date": "2026-12-25T21:23:47+05:30",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL co",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-ae09608f5f",
+   "collection": "cyber",
+   "props": {
+    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "source": "The Hacker News",
+    "date": "2026-12-25T15:31:01+05:30",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 20",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-97f72a1908",
+   "collection": "cyber",
+   "props": {
+    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "source": "The Hacker News",
+    "date": "2026-12-25T14:45:38+05:30",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-7c88228240",
+   "collection": "cyber",
+   "props": {
+    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "source": "The Hacker News",
+    "date": "2026-12-25T12:23:34+05:30",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. A",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-352d4106f9",
+   "collection": "cyber",
+   "props": {
+    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+    "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "source": "The Hacker News",
+    "date": "2026-12-25T11:39:38+05:30",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four mi",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-ed64ef5091",
+   "collection": "cyber",
+   "props": {
+    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+    "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "source": "The Hacker News",
+    "date": "2026-12-25T11:16:28+05:30",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in De",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-e6998bf9b3",
+   "collection": "cyber",
+   "props": {
+    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "source": "BleepingComputer",
+    "date": "2026-12-25T10:21:32-05:00",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-97bb972378",
+   "collection": "cyber",
+   "props": {
+    "title": "Singapore healthcare data breach impacts 1.1 million people",
+    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "source": "BleepingComputer",
+    "date": "2026-12-24T15:35:45-05:00",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-87fb8dfb78",
+   "collection": "cyber",
+   "props": {
+    "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+    "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+    "source": "SecurityWeek",
+    "date": "2026-12-25T12:33:46+00:00",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polis",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-c1091c5560",
+   "collection": "ai",
+   "props": {
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "source": "The Verge AI",
+    "date": "2026-12-25T07:00:00-05:00",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-dd87d41dc2",
+   "collection": "ai",
+   "props": {
+    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "source": "The Verge AI",
+    "date": "2026-12-24T13:00:00-05:00",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arriv",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-95c68ee570",
+   "collection": "ai",
+   "props": {
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-24T22:32:42+00:00",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-34b535bc94",
+   "collection": "crypto",
+   "props": {
+    "title": "A requiem for cryptography research",
+    "url": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/",
+    "source": "Cryptography Engineering",
+    "date": "2026-12-24T18:32:26+00:00",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "It was seventeen years ago, almost exactly to the day, and it was our first holiday in a new house. My daughter was about two months from be",
+    "why": "I remember the first time I discovered something surprising about the universe."
+   }
+  },
+  {
+   "id": "crypto-de93b0ae94",
+   "collection": "crypto",
+   "props": {
+    "title": "Wrap-Around Attacks on Private Neural Network Inference",
+    "url": "https://eprint.iacr.org/2026/3508",
+    "source": "IACR ePrint",
+    "date": "2026-12-21T11:41:44+00:00",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "To protect client inputs during cloud inference, private inference systems widely deploy hybrid protocols combining homomorphic encryption (HE)",
+    "why": "Deep neural network parameters constitute high-value intellectual property."
+   }
+  },
+  {
+   "id": "crypto-69cc866989",
+   "collection": "crypto",
+   "props": {
+    "title": "Early-Stopping Dishonest Majority Broadcast with Linear Rounds and Polynomial Communication",
+    "url": "https://eprint.iacr.org/2026/2923",
+    "source": "IACR ePrint",
+    "date": "2026-11-17T14:09:10+00:00",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "Early-stopping Byzantine broadcast protocols adapt their round complexity to the number $f\\le t$ of parties that are actually corrupted in an execution, where $t<n$ is the corruption threshold known to the protocol. For",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-3cbf47a0e9",
+   "collection": "crypto",
+   "props": {
+    "title": "Ring Hashing with Memoryless Side Information and the Privacy of Aggregate Openings",
+    "url": "https://eprint.iacr.org/2026/3579",
+    "source": "IACR ePrint",
+    "date": "2026-12-23T11:06:52+00:00",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "Opening additively homomorphic commitments in aggregate reveals the sum of the random masks together with the message total. We study the randomness available to hide individual messages after this disclosure. For indepe",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-d7f732a6e6",
+   "collection": "crypto",
+   "props": {
+    "title": "Practical Semi-Free-Start Collisions on Step-Reduced SHA-2 (Preliminary Version)",
+    "url": "https://eprint.iacr.org/2026/3586",
+    "source": "IACR ePrint",
+    "date": "2026-12-23T14:04:04+00:00",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "SHA-256 and SHA-512 are NIST-standardized cryptographic hash functions built upon 64-step and 80-step Davies--Meyer compression functions, respectively. In this preliminary report, we present practical semi-free-start (S",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-847eb1846c",
+   "collection": "crypto",
+   "props": {
+    "title": "Birds of a Feather Fold Together",
+    "url": "https://eprint.iacr.org/2026/3585",
+    "source": "IACR ePrint",
+    "date": "2026-12-23T13:39:36+00:00",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "Post-quantum polynomial commitments currently trade gigabytes of Reed-Solomon codeword memory in hash-based schemes against slow recursive verification, structured non-standard assumptions, offline folding schedules, or",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-c23ec5eda8",
+   "collection": "crypto",
+   "props": {
+    "title": "Proving Integral Divisibility from Cipher Structure",
+    "url": "https://eprint.iacr.org/2026/3558",
+    "source": "IACR ePrint",
+    "date": "2026-12-23T02:25:19+00:00",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "In integral cryptanalysis, a zero-sum property means that the number of times a chosen Boolean function of the output bits equals $1$ over an input structure is divisible by $2$. We use cipher structure to prove divisibi",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-10f5612f28",
+   "collection": "crypto",
+   "props": {
+    "title": "There Is No Tower to Climb: Approximate Fully Homomorphic Encryption over Root Subset Fields via RS-SIMD Encoding",
+    "url": "https://eprint.iacr.org/2026/3369",
+    "source": "IACR ePrint",
+    "date": "2026-12-14T16:41:50+00:00",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "Anthropic and Kim exploit field towers in quantum attacks on certain instances of Ring Learning with Errors (RLWE). Their results motivate the design of fully homomorphic encryption (FHE) schemes over fields without such",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-2eb4c8aa63",
+   "collection": "crypto",
+   "props": {
+    "title": "Limits on the Power of Indistinguishability Obfuscation and Functional Encryption",
+    "url": "https://eprint.iacr.org/2015/341",
+    "source": "IACR ePrint",
+    "date": "2015-04-20T01:43:34+00:00",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "Recent breakthroughs in cryptography have positioned indistinguishability obfuscation as a ``central hub'' for almost all known cryptographic tasks, and as an extremely powerful building block for new cryptographic tasks",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-0bbda83bdf",
+   "collection": "crypto",
+   "props": {
+    "title": "Multi-Party Distributed Point Functions, Revisited",
+    "url": "https://eprint.iacr.org/2026/1970",
+    "source": "IACR ePrint",
+    "date": "2026-09-10T17:09:38+00:00",
+    "added": "2026-12-25T16:58:46.817515+00:00",
+    "summary": "In this paper, we revisit the design of multi-party distributed point functions (DPFs) and make several new contributions that advance the state of the art. We begin by revisiting security amplification, a fundamental to",
+    "why": ""
+   }
+  }
+ ]
+}
