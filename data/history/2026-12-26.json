@@ -247,6 +247,19 @@
     "summary": "A long-standing open problem in lattice-based cryptography is constructing broadcast encryption from the plain learning with errors (LWE) assumption. In this work, we give the first such scheme from LWE. To encrypt to a",
     "why": ""
    }
+  },
+  {
+   "id": "crypto-546379544b",
+   "collection": "crypto",
+   "props": {
+    "title": "Argand: Graph Compilation and Level-Aware Key-Switching for Complex-Packed CKKS Nonlinear Evaluation",
+    "url": "https://eprint.iacr.org/2026/3271",
+    "source": "IACR ePrint",
+    "date": "2026-12-09T02:16:21+00:00",
+    "added": "2026-12-26T17:13:31.181830+00:00",
+    "summary": "The CKKS fully homomorphic encryption (FHE) scheme natively supports approximate SIMD arithmetic over complex vectors. In encrypted inference, placing two independent real streams into the real and imaginary parts of eac",
+    "why": ""
+   }
   }
  ]
 }
