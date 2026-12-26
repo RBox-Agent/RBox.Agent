@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-26",
+ "added": [
+  {
+   "id": "cyber-b9394972bc",
+   "collection": "cyber",
+   "props": {
+    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+    "source": "The Hacker News",
+    "date": "2026-12-26T14:17:44+05:30",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, whic",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-90da9cebf1",
+   "collection": "cyber",
+   "props": {
+    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+    "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+    "source": "The Hacker News",
+    "date": "2026-12-26T12:16:11+05:30",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to AB",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-c160a64b50",
+   "collection": "cyber",
+   "props": {
+    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+    "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+    "source": "The Hacker News",
+    "date": "2026-12-26T03:40:54+05:30",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long e",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-e24ba72ff7",
+   "collection": "cyber",
+   "props": {
+    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "source": "The Hacker News",
+    "date": "2026-12-25T23:58:52+05:30",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"T",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-89c144aa73",
+   "collection": "cyber",
+   "props": {
+    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "source": "The Hacker News",
+    "date": "2026-12-25T22:49:21+05:30",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-e298ed032d",
+   "collection": "cyber",
+   "props": {
+    "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "source": "BleepingComputer",
+    "date": "2026-12-26T11:49:38-05:00",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-12b161a32d",
+   "collection": "cyber",
+   "props": {
+    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "source": "BleepingComputer",
+    "date": "2026-12-26T10:32:34-05:00",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency wi",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-e8edcacaff",
+   "collection": "cyber",
+   "props": {
+    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "source": "BleepingComputer",
+    "date": "2026-12-26T09:31:40-05:00",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [..",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-5bc7e765c6",
+   "collection": "cyber",
+   "props": {
+    "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+    "source": "Schneier on Security",
+    "date": "2026-12-25T22:01:41+00:00",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.",
+    "why": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast."
+   }
+  },
+  {
+   "id": "ai-c29ce0efef",
+   "collection": "ai",
+   "props": {
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-25T23:25:29+00:00",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-185185b749",
+   "collection": "crypto",
+   "props": {
+    "title": "Blind Spots in Blind Signatures: A Security Analysis of Keyset-Claim Attacks in Deployed Chaumian Ecash",
+    "url": "https://eprint.iacr.org/2026/2174",
+    "source": "IACR ePrint",
+    "date": "2026-09-23T10:45:58+00:00",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "Mints issue blind-signature tokens against Bitcoin deposits, and wallets recover them from a seed phrase with deterministic secrets. Its crypto",
+    "why": "Cashu is a Chaumian ecash system with a public ecosystem of dozens of mints."
+   }
+  },
+  {
+   "id": "crypto-114daa88e3",
+   "collection": "crypto",
+   "props": {
+    "title": "A Review of Lattice Attacks Applied to Two Types of RSA Variants",
+    "url": "https://eprint.iacr.org/2026/1137",
+    "source": "IACR ePrint",
+    "date": "2026-06-02T10:15:43+00:00",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "In recent years, various RSA variants based on diverse algebraic structures have been proposed with the aim of enhancing its security. In this paper, we focus on type-A and type-B variants, which generalize RSA-type cons",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-bb9bd94024",
+   "collection": "crypto",
+   "props": {
+    "title": "Qlapoti+ and More: Optimizing Isogeny-based Signatures",
+    "url": "https://eprint.iacr.org/2026/1640",
+    "source": "IACR ePrint",
+    "date": "2026-08-08T18:53:00+00:00",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "This paper presents several optimizations to Qlapoti (Asiacrypt'25), an ideal-finding procedure at the heart of modern isogeny-based signature schemes. We apply these optimizations to the Qlapoti-based NIST Round-2 SQIsi",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-5ab1ec3e89",
+   "collection": "crypto",
+   "props": {
+    "title": "Performance Analysis of Additional Signatures for Post-Quantum Cryptography",
+    "url": "https://eprint.iacr.org/2026/3596",
+    "source": "IACR ePrint",
+    "date": "2026-12-23T21:26:43+00:00",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "At present, three main post-quantum digital signature methods have evolved: ML-DSA (FIPS 204), SLH-DSA (FIPS 205), and FN-DSA (FIPS 206). These assessments normally involve understanding the balance between key-generatio",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-5ffbec00e2",
+   "collection": "crypto",
+   "props": {
+    "title": "Binius64+1: Zero Knowledge and Straight-Line Extraction in the QROM, with Smaller Proofs",
+    "url": "https://eprint.iacr.org/2026/3591",
+    "source": "IACR ePrint",
+    "date": "2026-12-23T16:22:12+00:00",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "Recent proposals for post-quantum authentication of wallets use it as a NIZK, and their security proofs need statistical zero knowledge and straight-line tr",
+    "why": "Binius64 is a transparent succinct argument over binary fields."
+   }
+  },
+  {
+   "id": "crypto-249f0e5b21",
+   "collection": "crypto",
+   "props": {
+    "title": "Partial Exposure Attacks Against a Family of RSA-like Cryptosystems",
+    "url": "https://eprint.iacr.org/2024/2065",
+    "source": "IACR ePrint",
+    "date": "2024-12-23T13:56:18+00:00",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "This scheme was further extended by Cotan and Teșeleanu to Galois fields of order $n \\geq 1$. In this generalize",
+    "why": "An RSA generalization using complex integers was introduced by Elkamchouchi, Elshenawy, and Shaban in 2002."
+   }
+  },
+  {
+   "id": "crypto-51c3b0d1d0",
+   "collection": "crypto",
+   "props": {
+    "title": "Fixed-Depth Lucas Primality Testing with Near-MR Soundness",
+    "url": "https://eprint.iacr.org/2026/3590",
+    "source": "IACR ePrint",
+    "date": "2026-12-23T15:53:25+00:00",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "Secure prime generation underlies RSA and appears in cryptographic protocols such as zero-knowledge proofs and verifiable delay functions. It traditionally relies on the Miller--Rabin (MR) test, whose evaluation uses the",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-fdc1bb0ac6",
+   "collection": "crypto",
+   "props": {
+    "title": "Meet-in-the-Middle Preimage and Key-Recovery Attacks on AES",
+    "url": "https://eprint.iacr.org/2026/3425",
+    "source": "IACR ePrint",
+    "date": "2026-12-17T04:59:11+00:00",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "We present classical meet-in-the-middle (MITM) attacks on AES hashing in Davies-Meyer (DM), Matyas-Meyer-Oseas (MMO), and Miyaguchi-Preneel (MP) modes, together with single-key key-recovery attacks on AES-192 and AES-256",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-30847b6dbf",
+   "collection": "crypto",
+   "props": {
+    "title": "Broadcast Encryption from Plain Learning with Errors",
+    "url": "https://eprint.iacr.org/2026/3383",
+    "source": "IACR ePrint",
+    "date": "2026-12-15T06:43:35+00:00",
+    "added": "2026-12-26T16:55:17.696378+00:00",
+    "summary": "A long-standing open problem in lattice-based cryptography is constructing broadcast encryption from the plain learning with errors (LWE) assumption. In this work, we give the first such scheme from LWE. To encrypt to a",
+    "why": ""
+   }
+  }
+ ]
+}
