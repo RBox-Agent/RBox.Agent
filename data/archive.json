@@ -11249,6 +11249,123 @@
    "added": "2026-12-26T17:13:31.181830+00:00",
    "summary": "The CKKS fully homomorphic encryption (FHE) scheme natively supports approximate SIMD arithmetic over complex vectors. In encrypted inference, placing two independent real streams into the real and imaginary parts of eac",
    "why": ""
+  },
+  "cyber-16a70c9f32": {
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-27T11:40:59-05:00",
+   "added": "2026-12-27T16:55:16.680659+00:00",
+   "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.",
+   "why": ""
+  },
+  "cyber-6f46d6998f": {
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-27T10:37:46-05:00",
+   "added": "2026-12-27T16:55:16.680659+00:00",
+   "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.",
+   "why": ""
+  },
+  "ai-91b43cc492": {
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-26T21:30:32+00:00",
+   "added": "2026-12-27T16:55:16.680659+00:00",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "why": ""
+  },
+  "ai-fc0b80cb7d": {
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-26T18:25:12+00:00",
+   "added": "2026-12-27T16:55:16.680659+00:00",
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "why": ""
+  },
+  "crypto-47f1d727de": {
+   "title": "Two-Sided Full-Round Erasure on Poseidon2: Collision, Preimage, Gröbner-Basis, and Fiat-Shamir Correlation Intractability Attacks on Poseidon2-256, Poseidon2-64, and Poseidon2-31",
+   "url": "https://eprint.iacr.org/2026/3510",
+   "source": "IACR ePrint",
+   "date": "2026-12-21T13:27:35+00:00",
+   "added": "2026-12-27T16:55:16.680659+00:00",
+   "summary": "We identify a general zero-degree-of-freedom algebraic weakness in the block-circulant external linear layer $M_E = P_k \\otimes M_4 = (I_k + \\mathbf{1}_k\\mathbf{1}_k^\\top) \\otimes M_4$ of Poseidon2 across all widths $t =",
+   "why": ""
+  },
+  "crypto-abb67e82ba": {
+   "title": "Communication Limits and Privacy Guarantees for Secure Aggregation with Independent Pairwise Keys",
+   "url": "https://eprint.iacr.org/2026/3416",
+   "source": "IACR ePrint",
+   "date": "2026-12-16T15:35:32+00:00",
+   "added": "2026-12-27T16:55:16.680659+00:00",
+   "summary": "How much must clients upload to release several linear functions of the same private rows using independent pairwise keys and public interaction? We require exact answers and per-input simulation within total variation $",
+   "why": ""
+  },
+  "crypto-a6b5e23563": {
+   "title": "Iris: Asymmetric Two-Party ML-DSA Protocol",
+   "url": "https://eprint.iacr.org/2026/3589",
+   "source": "IACR ePrint",
+   "date": "2026-12-23T15:24:34+00:00",
+   "added": "2026-12-27T16:55:16.680659+00:00",
+   "summary": "The Module-Lattice-based Digital Signature Algorithm (ML-DSA) has been standardized by NIST in the FIPS 204 standard. Threshold ML-DSA protocols allow a set of parties to jointly sign a message without revealing the info",
+   "why": ""
+  },
+  "crypto-39afd8f165": {
+   "title": "The Price of Geometry for Private Distance-Sensitive Filters: $\\ell_\\infty$ versus $\\ell_2$",
+   "url": "https://eprint.iacr.org/2026/2871",
+   "source": "IACR ePrint",
+   "date": "2026-11-11T20:42:58+00:00",
+   "added": "2026-12-27T16:55:16.680659+00:00",
+   "summary": "A distance-sensitive set representation stores a set $S$ in a metric space and must accept points within distance $r$ of $S$ and reject points farther than $cr$, each with error probability at most $\\alpha$. Under differ",
+   "why": ""
+  },
+  "crypto-3d39033748": {
+   "title": "Differentially Private Distance-Sensitive Representations for General Metrics",
+   "url": "https://eprint.iacr.org/2026/2788",
+   "source": "IACR ePrint",
+   "date": "2026-11-05T17:43:10+00:00",
+   "added": "2026-12-27T16:55:16.680659+00:00",
+   "summary": "Many settings call for publishing a data set in a form that lets anyone check whether a point of interest is close to it—a resident checking proximity to confirmed infections, a laboratory checking a sample against a coh",
+   "why": ""
+  },
+  "crypto-e59ab6aafa": {
+   "title": "Structural and Practical Cryptanalysis of GRAFHEN",
+   "url": "https://eprint.iacr.org/2026/1460",
+   "source": "IACR ePrint",
+   "date": "2026-07-17T09:41:58+00:00",
+   "added": "2026-12-27T16:55:16.680659+00:00",
+   "summary": "GRAFHEN is a proposed noise-free fully homomorphic encryption scheme that encodes plaintexts in a finite group and hides the secret group representation behind a public string-rewriting system, arguing security from its",
+   "why": ""
+  },
+  "crypto-a1ceb38e4f": {
+   "title": "Malicious Private Set Union with Two-Sided Output",
+   "url": "https://eprint.iacr.org/2026/204",
+   "source": "IACR ePrint",
+   "date": "2026-02-09T07:23:18+00:00",
+   "added": "2026-12-27T16:55:16.680659+00:00",
+   "summary": "Private Set Union (PSU) allows two parties to compute the union of their private sets without revealing any additional information---in particular, it hides their common elements (the intersection). Although recent years",
+   "why": ""
+  },
+  "crypto-5c7db0dfb3": {
+   "title": "How to Guess in Key-Recovery Attacks",
+   "url": "https://eprint.iacr.org/2026/3633",
+   "source": "IACR ePrint",
+   "date": "2026-12-25T13:17:53+00:00",
+   "added": "2026-12-27T16:55:16.680659+00:00",
+   "summary": "Key-recovery attacks prepend or append rounds to a distinguisher, and the recovery cost often determines how many rounds an attack covers. Designing it raises two questions. The first is which key bits to guess. Recent w",
+   "why": ""
+  },
+  "crypto-5bc216f2fb": {
+   "title": "Secret-Key CP-ABE for Unbounded Circuits from Plain LWE",
+   "url": "https://eprint.iacr.org/2026/3530",
+   "source": "IACR ePrint",
+   "date": "2026-12-22T09:47:21+00:00",
+   "added": "2026-12-27T16:55:16.680659+00:00",
+   "summary": "From decisional LWE without circular security, we construct secret-key ciphertext-policy attribute-based encryption for circuits of unbounded depth, width and input length. We achieve selective security with adaptive key",
+   "why": ""
   }
  },
  "order": {
@@ -11861,7 +11978,9 @@
    "cyber-e298ed032d",
    "cyber-12b161a32d",
    "cyber-e8edcacaff",
-   "cyber-5bc7e765c6"
+   "cyber-5bc7e765c6",
+   "cyber-16a70c9f32",
+   "cyber-6f46d6998f"
   ],
   "ai": [
    "ai-1",
@@ -12266,7 +12385,9 @@
    "ai-c1091c5560",
    "ai-dd87d41dc2",
    "ai-95c68ee570",
-   "ai-c29ce0efef"
+   "ai-c29ce0efef",
+   "ai-91b43cc492",
+   "ai-fc0b80cb7d"
   ],
   "crypto": [
    "crypto-1",
@@ -12506,41 +12627,50 @@
    "crypto-51c3b0d1d0",
    "crypto-fdc1bb0ac6",
    "crypto-30847b6dbf",
-   "crypto-546379544b"
+   "crypto-546379544b",
+   "crypto-47f1d727de",
+   "crypto-abb67e82ba",
+   "crypto-a6b5e23563",
+   "crypto-39afd8f165",
+   "crypto-3d39033748",
+   "crypto-e59ab6aafa",
+   "crypto-a1ceb38e4f",
+   "crypto-5c7db0dfb3",
+   "crypto-5bc216f2fb"
   ]
  },
  "top": [
   {
-   "ref": "cyber-b9394972bc",
+   "ref": "cyber-16a70c9f32",
    "topic": "Cybersecurity",
-   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-   "source": "The Hacker News",
-   "date": "2026-12-26T14:17:44+05:30",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-27T11:40:59-05:00",
    "why": "",
-   "picked": "2026-12-26",
+   "picked": "2026-12-27",
    "id": "top-1"
   },
   {
-   "ref": "ai-c29ce0efef",
+   "ref": "ai-91b43cc492",
    "topic": "AI",
-   "title": "2026 was the year AI pace-quitting became a thing",
-   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
    "source": "TechCrunch AI",
-   "date": "2026-12-25T23:25:29+00:00",
+   "date": "2026-12-26T21:30:32+00:00",
    "why": "",
-   "picked": "2026-12-26",
+   "picked": "2026-12-27",
    "id": "top-2"
   },
   {
-   "ref": "crypto-34b535bc94",
+   "ref": "crypto-5c7db0dfb3",
    "topic": "Cryptography",
-   "title": "A requiem for cryptography research",
-   "url": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/",
-   "source": "Cryptography Engineering",
-   "date": "2026-12-24T18:32:26+00:00",
-   "why": "I remember the first time I discovered something surprising about the universe.",
-   "picked": "2026-12-26",
+   "title": "How to Guess in Key-Recovery Attacks",
+   "url": "https://eprint.iacr.org/2026/3633",
+   "source": "IACR ePrint",
+   "date": "2026-12-25T13:17:53+00:00",
+   "why": "",
+   "picked": "2026-12-27",
    "id": "top-3"
   }
  ],
@@ -13676,9 +13806,45 @@
    "picked": "2026-12-25",
    "id": "th-2026-12-25-3",
    "rank": 3
+  },
+  {
+   "ref": "cyber-b9394972bc",
+   "topic": "Cybersecurity",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "source": "The Hacker News",
+   "date": "2026-12-26T14:17:44+05:30",
+   "why": "",
+   "picked": "2026-12-26",
+   "id": "th-2026-12-26-1",
+   "rank": 1
+  },
+  {
+   "ref": "ai-c29ce0efef",
+   "topic": "AI",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-25T23:25:29+00:00",
+   "why": "",
+   "picked": "2026-12-26",
+   "id": "th-2026-12-26-2",
+   "rank": 2
+  },
+  {
+   "ref": "crypto-34b535bc94",
+   "topic": "Cryptography",
+   "title": "A requiem for cryptography research",
+   "url": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/",
+   "source": "Cryptography Engineering",
+   "date": "2026-12-24T18:32:26+00:00",
+   "why": "I remember the first time I discovered something surprising about the universe.",
+   "picked": "2026-12-26",
+   "id": "th-2026-12-26-3",
+   "rank": 3
   }
  ],
  "meta": {
-  "updated": "2026-12-26T17:13:31.181830+00:00"
+  "updated": "2026-12-27T16:55:16.680659+00:00"
  }
 }

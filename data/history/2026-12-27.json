@@ -1,0 +1,174 @@
+{
+ "date": "2026-12-27",
+ "added": [
+  {
+   "id": "cyber-16a70c9f32",
+   "collection": "cyber",
+   "props": {
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "source": "BleepingComputer",
+    "date": "2026-12-27T11:40:59-05:00",
+    "added": "2026-12-27T16:55:16.680659+00:00",
+    "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-6f46d6998f",
+   "collection": "cyber",
+   "props": {
+    "title": "Rogers warns of data breach impacting internet and TV customers",
+    "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "source": "BleepingComputer",
+    "date": "2026-12-27T10:37:46-05:00",
+    "added": "2026-12-27T16:55:16.680659+00:00",
+    "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-91b43cc492",
+   "collection": "ai",
+   "props": {
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-26T21:30:32+00:00",
+    "added": "2026-12-27T16:55:16.680659+00:00",
+    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-fc0b80cb7d",
+   "collection": "ai",
+   "props": {
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-26T18:25:12+00:00",
+    "added": "2026-12-27T16:55:16.680659+00:00",
+    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-47f1d727de",
+   "collection": "crypto",
+   "props": {
+    "title": "Two-Sided Full-Round Erasure on Poseidon2: Collision, Preimage, Gröbner-Basis, and Fiat-Shamir Correlation Intractability Attacks on Poseidon2-256, Poseidon2-64, and Poseidon2-31",
+    "url": "https://eprint.iacr.org/2026/3510",
+    "source": "IACR ePrint",
+    "date": "2026-12-21T13:27:35+00:00",
+    "added": "2026-12-27T16:55:16.680659+00:00",
+    "summary": "We identify a general zero-degree-of-freedom algebraic weakness in the block-circulant external linear layer $M_E = P_k \\otimes M_4 = (I_k + \\mathbf{1}_k\\mathbf{1}_k^\\top) \\otimes M_4$ of Poseidon2 across all widths $t =",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-abb67e82ba",
+   "collection": "crypto",
+   "props": {
+    "title": "Communication Limits and Privacy Guarantees for Secure Aggregation with Independent Pairwise Keys",
+    "url": "https://eprint.iacr.org/2026/3416",
+    "source": "IACR ePrint",
+    "date": "2026-12-16T15:35:32+00:00",
+    "added": "2026-12-27T16:55:16.680659+00:00",
+    "summary": "How much must clients upload to release several linear functions of the same private rows using independent pairwise keys and public interaction? We require exact answers and per-input simulation within total variation $",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-a6b5e23563",
+   "collection": "crypto",
+   "props": {
+    "title": "Iris: Asymmetric Two-Party ML-DSA Protocol",
+    "url": "https://eprint.iacr.org/2026/3589",
+    "source": "IACR ePrint",
+    "date": "2026-12-23T15:24:34+00:00",
+    "added": "2026-12-27T16:55:16.680659+00:00",
+    "summary": "The Module-Lattice-based Digital Signature Algorithm (ML-DSA) has been standardized by NIST in the FIPS 204 standard. Threshold ML-DSA protocols allow a set of parties to jointly sign a message without revealing the info",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-39afd8f165",
+   "collection": "crypto",
+   "props": {
+    "title": "The Price of Geometry for Private Distance-Sensitive Filters: $\\ell_\\infty$ versus $\\ell_2$",
+    "url": "https://eprint.iacr.org/2026/2871",
+    "source": "IACR ePrint",
+    "date": "2026-11-11T20:42:58+00:00",
+    "added": "2026-12-27T16:55:16.680659+00:00",
+    "summary": "A distance-sensitive set representation stores a set $S$ in a metric space and must accept points within distance $r$ of $S$ and reject points farther than $cr$, each with error probability at most $\\alpha$. Under differ",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-3d39033748",
+   "collection": "crypto",
+   "props": {
+    "title": "Differentially Private Distance-Sensitive Representations for General Metrics",
+    "url": "https://eprint.iacr.org/2026/2788",
+    "source": "IACR ePrint",
+    "date": "2026-11-05T17:43:10+00:00",
+    "added": "2026-12-27T16:55:16.680659+00:00",
+    "summary": "Many settings call for publishing a data set in a form that lets anyone check whether a point of interest is close to it—a resident checking proximity to confirmed infections, a laboratory checking a sample against a coh",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-e59ab6aafa",
+   "collection": "crypto",
+   "props": {
+    "title": "Structural and Practical Cryptanalysis of GRAFHEN",
+    "url": "https://eprint.iacr.org/2026/1460",
+    "source": "IACR ePrint",
+    "date": "2026-07-17T09:41:58+00:00",
+    "added": "2026-12-27T16:55:16.680659+00:00",
+    "summary": "GRAFHEN is a proposed noise-free fully homomorphic encryption scheme that encodes plaintexts in a finite group and hides the secret group representation behind a public string-rewriting system, arguing security from its",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-a1ceb38e4f",
+   "collection": "crypto",
+   "props": {
+    "title": "Malicious Private Set Union with Two-Sided Output",
+    "url": "https://eprint.iacr.org/2026/204",
+    "source": "IACR ePrint",
+    "date": "2026-02-09T07:23:18+00:00",
+    "added": "2026-12-27T16:55:16.680659+00:00",
+    "summary": "Private Set Union (PSU) allows two parties to compute the union of their private sets without revealing any additional information---in particular, it hides their common elements (the intersection). Although recent years",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-5c7db0dfb3",
+   "collection": "crypto",
+   "props": {
+    "title": "How to Guess in Key-Recovery Attacks",
+    "url": "https://eprint.iacr.org/2026/3633",
+    "source": "IACR ePrint",
+    "date": "2026-12-25T13:17:53+00:00",
+    "added": "2026-12-27T16:55:16.680659+00:00",
+    "summary": "Key-recovery attacks prepend or append rounds to a distinguisher, and the recovery cost often determines how many rounds an attack covers. Designing it raises two questions. The first is which key bits to guess. Recent w",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-5bc216f2fb",
+   "collection": "crypto",
+   "props": {
+    "title": "Secret-Key CP-ABE for Unbounded Circuits from Plain LWE",
+    "url": "https://eprint.iacr.org/2026/3530",
+    "source": "IACR ePrint",
+    "date": "2026-12-22T09:47:21+00:00",
+    "added": "2026-12-27T16:55:16.680659+00:00",
+    "summary": "From decisional LWE without circular security, we construct secret-key ciphertext-policy attribute-based encryption for circuits of unbounded depth, width and input length. We achieve selective security with adaptive key",
+    "why": ""
+   }
+  }
+ ]
+}
