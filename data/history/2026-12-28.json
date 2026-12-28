@@ -416,6 +416,19 @@
     "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
     "why": ""
    }
+  },
+  {
+   "id": "cyber-cc79437144",
+   "collection": "cyber",
+   "props": {
+    "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+    "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+    "source": "The Record",
+    "date": "2026-12-28T17:15:00+00:00",
+    "added": "2026-12-28T17:28:54.047502+00:00",
+    "summary": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
+    "why": ""
+   }
   }
  ]
 }
