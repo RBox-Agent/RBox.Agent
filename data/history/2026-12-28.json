@@ -1,0 +1,421 @@
+{
+ "date": "2026-12-28",
+ "added": [
+  {
+   "id": "cyber-9a1e48027e",
+   "collection": "cyber",
+   "props": {
+    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+    "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+    "source": "The Hacker News",
+    "date": "2026-12-28T21:57:40+05:30",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal creden",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-9b7b9b9f1b",
+   "collection": "cyber",
+   "props": {
+    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+    "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "source": "The Hacker News",
+    "date": "2026-12-28T21:39:24+05:30",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took pl",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-79314947bb",
+   "collection": "cyber",
+   "props": {
+    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+    "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "source": "The Hacker News",
+    "date": "2026-12-28T21:34:50+05:30",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-ef7a1a5b4d",
+   "collection": "cyber",
+   "props": {
+    "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+    "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+    "source": "The Hacker News",
+    "date": "2026-12-28T21:17:05+05:30",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves b",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-ebbd21dbb8",
+   "collection": "cyber",
+   "props": {
+    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+    "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+    "source": "The Hacker News",
+    "date": "2026-12-28T11:16:55+05:30",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-b8ecf05da1",
+   "collection": "cyber",
+   "props": {
+    "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+    "source": "The Hacker News",
+    "date": "2026-12-28T10:04:56+05:30",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-28c1c0e386",
+   "collection": "cyber",
+   "props": {
+    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "source": "The Hacker News",
+    "date": "2026-12-28T09:46:20+05:30",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 a",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-e0e651f89c",
+   "collection": "cyber",
+   "props": {
+    "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+    "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+    "source": "The Hacker News",
+    "date": "2026-12-28T09:19:24+05:30",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security compan",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-1535b36aa7",
+   "collection": "cyber",
+   "props": {
+    "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+    "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+    "source": "The Hacker News",
+    "date": "2026-12-28T08:34:29+05:30",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict model",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-d9a283849d",
+   "collection": "cyber",
+   "props": {
+    "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+    "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+    "source": "The Record",
+    "date": "2026-12-28T16:45:00+00:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "Coinbase suffered a security incident on Christmas that involved the theft of more than $80 million worth of cryptocurrency.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-777d214dbe",
+   "collection": "cyber",
+   "props": {
+    "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+    "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+    "source": "The Record",
+    "date": "2026-12-28T14:45:00+00:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claime",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-1b31355d54",
+   "collection": "cyber",
+   "props": {
+    "title": "Cyberattack on Krakow disrupts parking payments, municipal services",
+    "url": "https://therecord.media/krakow-poland-cyberattack-outages",
+    "source": "The Record",
+    "date": "2026-12-28T13:00:00+00:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "A cyberattack on city hall in Krakow, Poland’s second-largest city, has disrupted most of the municipal administration’s electronic services, leaving residents struggling to obtain official documents, make payments and a",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-56bbb72aef",
+   "collection": "cyber",
+   "props": {
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "source": "BleepingComputer",
+    "date": "2026-12-28T10:45:22-05:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-910e7be0ef",
+   "collection": "cyber",
+   "props": {
+    "title": "Anthropic removes Claude app system scanner after privacy backlash",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "source": "BleepingComputer",
+    "date": "2026-12-28T10:23:54-05:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-72532303c9",
+   "collection": "cyber",
+   "props": {
+    "title": "Microsoft to disable Exchange Online basic auth by default in January",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+    "source": "BleepingComputer",
+    "date": "2026-12-28T09:39:18-05:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-bc9a940b67",
+   "collection": "cyber",
+   "props": {
+    "title": "Microsoft Teams now lets admins block custom file extensions",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+    "source": "BleepingComputer",
+    "date": "2026-12-28T08:28:56-05:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-70c82b26d1",
+   "collection": "cyber",
+   "props": {
+    "title": "Academic publishing giant Springer Nature hit by cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "source": "BleepingComputer",
+    "date": "2026-12-28T07:23:41-05:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-62d4b6553a",
+   "collection": "cyber",
+   "props": {
+    "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+    "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+    "source": "SecurityWeek",
+    "date": "2026-12-28T12:15:22+00:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on Sec",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-c112095b17",
+   "collection": "cyber",
+   "props": {
+    "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+    "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+    "source": "SecurityWeek",
+    "date": "2026-12-28T09:57:23+00:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared fir",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-0d1d9dadc5",
+   "collection": "cyber",
+   "props": {
+    "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+    "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+    "source": "SecurityWeek",
+    "date": "2026-12-28T09:04:53+00:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appear",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-bf229be5eb",
+   "collection": "cyber",
+   "props": {
+    "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+    "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+    "source": "SecurityWeek",
+    "date": "2026-12-28T07:50:08+00:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appear",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-edcdd6404e",
+   "collection": "cyber",
+   "props": {
+    "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+    "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+    "source": "SecurityWeek",
+    "date": "2026-12-28T07:27:09+00:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
+    "why": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28."
+   }
+  },
+  {
+   "id": "cyber-b9487b5210",
+   "collection": "cyber",
+   "props": {
+    "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+    "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+    "source": "SecurityWeek",
+    "date": "2026-12-28T05:41:08+00:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared firs",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-ef8ecf3107",
+   "collection": "cyber",
+   "props": {
+    "title": "Backdoor in Debian Linux",
+    "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+    "source": "Schneier on Security",
+    "date": "2026-12-28T12:03:41+00:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload m",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-15b7a4e9af",
+   "collection": "ai",
+   "props": {
+    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "source": "The Verge AI",
+    "date": "2026-12-28T10:13:10-05:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-a996544897",
+   "collection": "ai",
+   "props": {
+    "title": "I’m ready to hand my inbox over to AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "source": "The Verge AI",
+    "date": "2026-12-28T08:00:00-05:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chor",
+    "why": "I never want to look directly into my email inbox ever again."
+   }
+  },
+  {
+   "id": "ai-ceb80ababb",
+   "collection": "ai",
+   "props": {
+    "title": "The year AI broke our faith in the written world",
+    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "source": "The Verge AI",
+    "date": "2026-12-28T07:30:00-05:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been c",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-24aa254149",
+   "collection": "ai",
+   "props": {
+    "title": "The AI race to where?",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "source": "The Verge AI",
+    "date": "2026-12-28T07:00:00-05:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of",
+    "why": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough."
+   }
+  },
+  {
+   "id": "ai-c312559509",
+   "collection": "ai",
+   "props": {
+    "title": "2026 was the year that AI changed security forever",
+    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+    "source": "Ars Technica AI",
+    "date": "2026-12-28T13:00:38+00:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+    "why": "The good, the bad, and the hype of AI's role in today's security regimens."
+   }
+  },
+  {
+   "id": "ai-d8e8d9067c",
+   "collection": "ai",
+   "props": {
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-27T22:15:00+00:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-ee7dbe5863",
+   "collection": "ai",
+   "props": {
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-27T19:32:22+00:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "why": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+   }
+  },
+  {
+   "id": "ai-1048b41701",
+   "collection": "ai",
+   "props": {
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-27T17:00:00+00:00",
+    "added": "2026-12-28T17:11:50.942921+00:00",
+    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+    "why": ""
+   }
+  }
+ ]
+}
