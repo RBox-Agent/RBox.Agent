@@ -12032,6 +12032,15 @@
    "added": "2026-12-29T17:08:03.141318+00:00",
    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
    "why": ""
+  },
+  "cyber-f6d0bd6af9": {
+   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+   "url": "https://therecord.media/starlink-hack-vienna-students",
+   "source": "The Record",
+   "date": "2026-12-29T16:45:00+00:00",
+   "added": "2026-12-29T17:28:30.876881+00:00",
+   "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
+   "why": ""
   }
  },
  "order": {
@@ -12703,7 +12712,8 @@
    "cyber-882b561cc9",
    "cyber-0ee2f368f6",
    "cyber-3241a7e0bc",
-   "cyber-9301480915"
+   "cyber-9301480915",
+   "cyber-f6d0bd6af9"
   ],
   "ai": [
    "ai-1",
@@ -14657,6 +14667,6 @@
   }
  ],
  "meta": {
-  "updated": "2026-12-29T17:08:03.141318+00:00"
+  "updated": "2026-12-29T17:28:30.876881+00:00"
  }
 }
