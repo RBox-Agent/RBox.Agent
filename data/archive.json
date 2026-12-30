@@ -12041,6 +12041,357 @@
    "added": "2026-12-29T17:28:30.876881+00:00",
    "summary": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
    "why": ""
+  },
+  "cyber-88041659ff": {
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T20:48:58+05:30",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on Decemb",
+   "why": ""
+  },
+  "cyber-d134f9abde": {
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T20:37:26+05:30",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-seve",
+   "why": ""
+  },
+  "cyber-1f9dbd873b": {
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T17:12:48+05:30",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat",
+   "why": ""
+  },
+  "cyber-4881809690": {
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T13:27:59+05:30",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and terr",
+   "why": ""
+  },
+  "cyber-0def7276f8": {
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T10:48:45+05:30",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities",
+   "why": "The U.S."
+  },
+  "cyber-00f96adf43": {
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T08:08:42+05:30",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo o",
+   "why": ""
+  },
+  "cyber-2508678e31": {
+   "title": "Slovakia confirms cyberattack on government systems",
+   "url": "https://therecord.media/slovakia-cyberattack-government-office",
+   "source": "The Record",
+   "date": "2026-12-30T13:15:00+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+   "why": ""
+  },
+  "cyber-7468673957": {
+   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+   "source": "The Record",
+   "date": "2026-12-30T13:00:00+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
+   "why": ""
+  },
+  "cyber-0a99f45f02": {
+   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+   "source": "The Record",
+   "date": "2026-12-29T21:19:00+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+   "why": ""
+  },
+  "cyber-748fd4c248": {
+   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+   "url": "https://therecord.media/playstation-privacy-policy-ai",
+   "source": "The Record",
+   "date": "2026-12-29T19:45:00+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
+   "why": ""
+  },
+  "cyber-3c46abc65a": {
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T11:31:42-05:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information.",
+   "why": ""
+  },
+  "cyber-e022e78f22": {
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T10:26:18-05:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes.",
+   "why": ""
+  },
+  "cyber-d21997aa0a": {
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T08:58:29-05:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident.",
+   "why": ""
+  },
+  "cyber-c7aa40407e": {
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T08:10:18-05:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose.",
+   "why": "Attackers don't always need to steal passwords to compromise corporate accounts."
+  },
+  "cyber-86ce1c0c47": {
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T07:51:52-05:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions.",
+   "why": ""
+  },
+  "cyber-e50b63582a": {
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T04:16:32-05:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds.",
+   "why": ""
+  },
+  "cyber-bdc61e6feb": {
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T03:14:11-05:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly",
+   "why": ""
+  },
+  "cyber-8d36156278": {
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T15:36:45-05:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers.",
+   "why": ""
+  },
+  "cyber-e3cdec87d9": {
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "source": "BleepingComputer",
+   "date": "2026-12-29T14:17:32-05:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.",
+   "why": ""
+  },
+  "cyber-e7d6ab8e64": {
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "source": "SecurityWeek",
+   "date": "2026-12-30T09:06:43+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+   "why": ""
+  },
+  "cyber-1028d179c6": {
+   "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+   "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+   "source": "SecurityWeek",
+   "date": "2026-12-30T09:03:21+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first o",
+   "why": ""
+  },
+  "cyber-ab59924124": {
+   "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "date": "2026-12-30T08:22:42+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+   "why": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM."
+  },
+  "cyber-fd3a96e691": {
+   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "source": "SecurityWeek",
+   "date": "2026-12-30T07:23:20+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+   "why": "ezTaxReturn provides online services for preparing and filing federal and state tax returns."
+  },
+  "cyber-f2898c1b72": {
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "source": "SecurityWeek",
+   "date": "2026-12-29T17:58:28+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
+   "why": ""
+  },
+  "ai-cbb9f8e25f": {
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "source": "The Verge AI",
+   "date": "2026-12-30T09:28:47-05:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports t",
+   "why": ""
+  },
+  "ai-14b2d58091": {
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "source": "The Verge AI",
+   "date": "2026-12-30T08:00:00-05:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The ch",
+   "why": ""
+  },
+  "ai-8914a7e818": {
+   "title": "The year AI hacked it all",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "source": "The Verge AI",
+   "date": "2026-12-30T07:00:00-05:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in",
+   "why": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run."
+  },
+  "ai-b038338197": {
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "source": "The Verge AI",
+   "date": "2026-12-30T06:00:48-05:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automat",
+   "why": ""
+  },
+  "ai-f8c877cc7f": {
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "source": "The Verge AI",
+   "date": "2026-12-29T17:44:41-05:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, report",
+   "why": ""
+  },
+  "ai-d415fc49f8": {
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-30T15:27:00+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "why": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+  },
+  "ai-674dbfc108": {
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-30T00:02:26+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "why": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+  },
+  "ai-9344b62c8f": {
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-29T23:23:56+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "why": ""
+  },
+  "ai-3893ff1c07": {
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-29T20:15:00+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "why": ""
+  },
+  "crypto-fe87dd85e6": {
+   "title": "$\\mathsf{TalonG}$: Bandwidth-Efficient Two-Round Threshold Signatures from Lattices",
+   "url": "https://eprint.iacr.org/2026/303",
+   "source": "IACR ePrint",
+   "date": "2026-02-18T06:21:59+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "Threshold signatures split the secret key among $n$ parties, where any subset of at least $t$ parties can collaboratively produce a valid signature. They have been widely deployed in applications such as blockchain syste",
+   "why": ""
+  },
+  "crypto-97d1f7e032": {
+   "title": "Post-Quantum Security of the Sum of Even-Mansour",
+   "url": "https://eprint.iacr.org/2025/2274",
+   "source": "IACR ePrint",
+   "date": "2025-12-18T02:53:45+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "The Sum of Even-Mansour (SoEM) construction, introduced at Crypto 2019, implements a pseudorandom function via the XOR sum of independent Even-Mansour structures and serves as the core design for symmetric schemes like C",
+   "why": ""
+  },
+  "crypto-0ad45b5ee2": {
+   "title": "SboxSCHED: S-box layers for diffusion and related-key strength in the PRESENT-128 key schedule",
+   "url": "https://eprint.iacr.org/2024/1450",
+   "source": "IACR ePrint",
+   "date": "2024-09-17T12:49:55+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "The key schedule of PRESENT-128 passes only eight key bits per round through S-boxes and has a related-key characteristic of probability 1 over 16 updates. We propose SboxSCHED, an invertible key update that adds 5-bit S",
+   "why": ""
+  },
+  "crypto-b0fad3244e": {
+   "title": "MatRange: Scrutinizing the Succinctness of Range Proofs via Matrix Commitments",
+   "url": "https://eprint.iacr.org/2026/3165",
+   "source": "IACR ePrint",
+   "date": "2026-12-02T06:58:25+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "Recent pairing-based range proofs achieve constant proof size and verifier complexity for batched range proofs, but these asymptotic guarantees do not capture their concrete communication and verification costs. This dis",
+   "why": ""
+  },
+  "crypto-bcde66fa55": {
+   "title": "MPlookup: A Quasilinear Multi-Party Lookup Argument in Collaborative zkSNARKs via Four Sorts and a Multi-Point Evaluation",
+   "url": "https://eprint.iacr.org/2026/844",
+   "source": "IACR ePrint",
+   "date": "2026-04-30T08:57:44+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "A lookup argument is a cryptographic primitive that allows a prover to convince verifiers that every element of a private query vector belongs to a public table vector without disclosing the underlying data. It can enfor",
+   "why": ""
+  },
+  "crypto-ec26507842": {
+   "title": "A Polynomial-Time Quantum Algorithm for the Dihedral Coset Problem",
+   "url": "https://eprint.iacr.org/2026/1591",
+   "source": "IACR ePrint",
+   "date": "2026-08-03T20:17:09+00:00",
+   "added": "2026-12-30T17:04:47.979381+00:00",
+   "summary": "The algorithm is based on Regev's polynomial-time reduction of the Dihedral Subgroup Problem (DSP) to the modular subset sum problem, b",
+   "why": "We present a polynomial-time quantum algorithm for the Dihedral Coset Problem (DCP)."
   }
  },
  "order": {
@@ -12713,7 +13064,31 @@
    "cyber-0ee2f368f6",
    "cyber-3241a7e0bc",
    "cyber-9301480915",
-   "cyber-f6d0bd6af9"
+   "cyber-f6d0bd6af9",
+   "cyber-88041659ff",
+   "cyber-d134f9abde",
+   "cyber-1f9dbd873b",
+   "cyber-4881809690",
+   "cyber-0def7276f8",
+   "cyber-00f96adf43",
+   "cyber-2508678e31",
+   "cyber-7468673957",
+   "cyber-0a99f45f02",
+   "cyber-748fd4c248",
+   "cyber-3c46abc65a",
+   "cyber-e022e78f22",
+   "cyber-d21997aa0a",
+   "cyber-c7aa40407e",
+   "cyber-86ce1c0c47",
+   "cyber-e50b63582a",
+   "cyber-bdc61e6feb",
+   "cyber-8d36156278",
+   "cyber-e3cdec87d9",
+   "cyber-e7d6ab8e64",
+   "cyber-1028d179c6",
+   "cyber-ab59924124",
+   "cyber-fd3a96e691",
+   "cyber-f2898c1b72"
   ],
   "ai": [
    "ai-1",
@@ -13137,7 +13512,16 @@
    "ai-6f15d55e03",
    "ai-c9f18b4d6a",
    "ai-0b23b08d87",
-   "ai-85c63f7564"
+   "ai-85c63f7564",
+   "ai-cbb9f8e25f",
+   "ai-14b2d58091",
+   "ai-8914a7e818",
+   "ai-b038338197",
+   "ai-f8c877cc7f",
+   "ai-d415fc49f8",
+   "ai-674dbfc108",
+   "ai-9344b62c8f",
+   "ai-3893ff1c07"
   ],
   "crypto": [
    "crypto-1",
@@ -13386,30 +13770,36 @@
    "crypto-e59ab6aafa",
    "crypto-a1ceb38e4f",
    "crypto-5c7db0dfb3",
-   "crypto-5bc216f2fb"
+   "crypto-5bc216f2fb",
+   "crypto-fe87dd85e6",
+   "crypto-97d1f7e032",
+   "crypto-0ad45b5ee2",
+   "crypto-b0fad3244e",
+   "crypto-bcde66fa55",
+   "crypto-ec26507842"
   ]
  },
  "top": [
   {
-   "ref": "cyber-248e80a20b",
+   "ref": "cyber-88041659ff",
    "topic": "Cybersecurity",
-   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
    "source": "The Hacker News",
-   "date": "2026-12-29T21:41:48+05:30",
+   "date": "2026-12-30T20:48:58+05:30",
    "why": "",
-   "picked": "2026-12-29",
+   "picked": "2026-12-30",
    "id": "top-1"
   },
   {
-   "ref": "ai-55697b2014",
+   "ref": "ai-d415fc49f8",
    "topic": "AI",
-   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
    "source": "TechCrunch AI",
-   "date": "2026-12-29T16:05:00+00:00",
-   "why": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups.",
-   "picked": "2026-12-29",
+   "date": "2026-12-30T15:27:00+00:00",
+   "why": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "picked": "2026-12-30",
    "id": "top-2"
   },
   {
@@ -13420,7 +13810,7 @@
    "source": "IACR ePrint",
    "date": "2026-12-25T13:17:53+00:00",
    "why": "",
-   "picked": "2026-12-29",
+   "picked": "2026-12-30",
    "id": "top-3"
   }
  ],
@@ -14664,9 +15054,45 @@
    "picked": "2026-12-28",
    "id": "th-2026-12-28-3",
    "rank": 3
+  },
+  {
+   "ref": "cyber-248e80a20b",
+   "topic": "Cybersecurity",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "source": "The Hacker News",
+   "date": "2026-12-29T21:41:48+05:30",
+   "why": "",
+   "picked": "2026-12-29",
+   "id": "th-2026-12-29-1",
+   "rank": 1
+  },
+  {
+   "ref": "ai-55697b2014",
+   "topic": "AI",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-29T16:05:00+00:00",
+   "why": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups.",
+   "picked": "2026-12-29",
+   "id": "th-2026-12-29-2",
+   "rank": 2
+  },
+  {
+   "ref": "crypto-5c7db0dfb3",
+   "topic": "Cryptography",
+   "title": "How to Guess in Key-Recovery Attacks",
+   "url": "https://eprint.iacr.org/2026/3633",
+   "source": "IACR ePrint",
+   "date": "2026-12-25T13:17:53+00:00",
+   "why": "",
+   "picked": "2026-12-29",
+   "id": "th-2026-12-29-3",
+   "rank": 3
   }
  ],
  "meta": {
-  "updated": "2026-12-29T17:28:30.876881+00:00"
+  "updated": "2026-12-30T17:04:47.979381+00:00"
  }
 }
