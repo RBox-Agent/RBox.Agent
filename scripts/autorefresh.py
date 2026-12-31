@@ -241,12 +241,17 @@ def main():
         return out
     news = {"cyber": emit("cyber"), "ai": emit("ai"), "crypto": emit("crypto"),
             "top": arch["top"], "tophist": arch["tophist"]}
+    # Out of the Box Security carries security and cryptography only (no AI feed).
+    security = dict(news, ai=[], securityOnly=True,
+                    top=[t for t in news["top"] if t.get("topic") != "AI"],
+                    tophist=[t for t in news["tophist"] if t.get("topic") != "AI"])
     total = sum(len(news[c]) for c in ("cyber", "ai", "crypto"))
+    sec_total = sum(len(security[c]) for c in ("cyber", "crypto"))
     stamp = now.astimezone(PT).strftime("%Y-%m-%d %H:%M PT")
     for sub in ("", "security"):
         tgt = os.path.join(DOCS, sub) if sub else DOCS
         with open(os.path.join(tgt, "news.js"), "w") as f:
-            f.write("window.NEWS=" + json.dumps(news, ensure_ascii=False) + ";\n")
+            f.write("window.NEWS=" + json.dumps(security if sub else news, ensure_ascii=False) + ";\n")
     assets = os.path.join(ROOT, "assets")
     shutil.copy(os.path.join(assets, "app.js"), os.path.join(DOCS, "app.js"))
     shutil.copy(os.path.join(assets, "boxbrief.css"), os.path.join(DOCS, "style.css"))
@@ -273,8 +278,8 @@ def main():
                             other_href="security/index.html", other="Out of the Box Security"))
     with open(os.path.join(DOCS, "security", "index.html"), "w") as f:
         f.write(page.format(title="Out of the Box Security",
-                            desc="What changed in security, AI and crypto today. Every story comes with the why.",
-                            total=total, stamp=stamp,
+                            desc="What changed in security and cryptography today. Every story comes with the why.",
+                            total=sec_total, stamp=stamp,
                             other_href="../index.html", other="The Box Brief"))
 
     print(f"NEW {len(new_items)} stories, archive total {total}, top picked {arch['top'][0]['picked'] if arch['top'] else 'none'}")
