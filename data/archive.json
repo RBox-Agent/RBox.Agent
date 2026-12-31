@@ -12392,6 +12392,249 @@
    "added": "2026-12-30T17:04:47.979381+00:00",
    "summary": "The algorithm is based on Regev's polynomial-time reduction of the Dihedral Subgroup Problem (DSP) to the modular subset sum problem, b",
    "why": "We present a polynomial-time quantum algorithm for the Dihedral Coset Problem (DCP)."
+  },
+  "cyber-e18599940c": {
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T14:21:31+05:30",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breac",
+   "why": ""
+  },
+  "cyber-1ac00fd234": {
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T14:18:35+05:30",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilitie",
+   "why": "The U.S."
+  },
+  "cyber-b0f0f1532c": {
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T14:04:19+05:30",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid pos",
+   "why": ""
+  },
+  "cyber-d5dcffe004": {
+   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T07:47:50+05:30",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establis",
+   "why": "The U.S."
+  },
+  "cyber-f4e48ab6d4": {
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T06:48:44+05:30",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker sa",
+   "why": ""
+  },
+  "cyber-928245ecb2": {
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "source": "The Hacker News",
+   "date": "2026-12-31T06:44:13+05:30",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness tha",
+   "why": ""
+  },
+  "cyber-419584889c": {
+   "title": "European banks shut off online services as cyberattacks surge",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "source": "The Record",
+   "date": "2026-12-31T00:00:00+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches while others as a precaution — amid growing concerns that AI-enabled cyberattacks c",
+   "why": ""
+  },
+  "cyber-baa8130d8f": {
+   "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+   "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+   "source": "The Record",
+   "date": "2026-12-30T22:00:00+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
+   "why": ""
+  },
+  "cyber-9328bc3880": {
+   "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+   "url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+   "source": "The Record",
+   "date": "2026-12-30T20:52:00+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
+   "why": ""
+  },
+  "cyber-a0d692c871": {
+   "title": "Rhode Island cancels New Year court dates after cyberattack",
+   "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+   "source": "The Record",
+   "date": "2026-12-30T19:55:00+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+   "why": ""
+  },
+  "cyber-11bc0e57f9": {
+   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+   "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+   "source": "The Record",
+   "date": "2026-12-30T18:30:00+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting t",
+   "why": ""
+  },
+  "cyber-bd3c600038": {
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+   "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "source": "BleepingComputer",
+   "date": "2026-12-31T03:15:23-05:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files.",
+   "why": ""
+  },
+  "cyber-96baec53a3": {
+   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "source": "BleepingComputer",
+   "date": "2026-12-30T17:47:28-05:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote log",
+   "why": ""
+  },
+  "cyber-c0c0a380ee": {
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "source": "SecurityWeek",
+   "date": "2026-12-31T10:47:21+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils",
+   "why": ""
+  },
+  "cyber-ba80044b76": {
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "source": "SecurityWeek",
+   "date": "2026-12-31T10:30:44+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on S",
+   "why": ""
+  },
+  "cyber-a11a4c8de9": {
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "source": "SecurityWeek",
+   "date": "2026-12-31T10:11:07+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
+   "why": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems."
+  },
+  "cyber-71d4f39512": {
+   "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+   "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+   "source": "SecurityWeek",
+   "date": "2026-12-31T08:33:19+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first",
+   "why": ""
+  },
+  "cyber-b6636b67e9": {
+   "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "source": "SecurityWeek",
+   "date": "2026-12-30T17:34:33+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared fir",
+   "why": ""
+  },
+  "crypto-f5a203d002": {
+   "title": "RESAD: Round-Efficient Secure Autoregressive Decoding Scheme for Transformer Inference",
+   "url": "https://eprint.iacr.org/2026/3452",
+   "source": "IACR ePrint",
+   "date": "2026-12-18T09:03:34+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "Secure Transformer inference for generative large language models can protect both user inputs and model parameters. Existing secure Transformer inference schemes based on secure multi-party computation suffer from high",
+   "why": ""
+  },
+  "crypto-1dc5848c4e": {
+   "title": "Decoding-Enforced Verification in Code-Based Digital Signatures",
+   "url": "https://eprint.iacr.org/2026/3677",
+   "source": "IACR ePrint",
+   "date": "2026-12-30T06:33:30+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "Code-based cryptography is a well-established candidate for post-quantum security, with the McEliece cryptosystem offering decades of resistance against both classical and quantum attacks. However, the design of efficien",
+   "why": ""
+  },
+  "crypto-6ea00d0eec": {
+   "title": "Verifiable Outsourced BTE with Silent Setup: Achieving Constant-Rate Batched Delegation",
+   "url": "https://eprint.iacr.org/2026/1558",
+   "source": "IACR ePrint",
+   "date": "2026-07-30T06:01:15+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "Batched threshold encryption (BTE) is a novel public-key paradigm in which, once a batch of $B$ ciphertexts is designated, a decrypter evaluates them using decryption key shares generated by decryption committee nodes vi",
+   "why": ""
+  },
+  "crypto-a2cf5c56ff": {
+   "title": "Rewind and Replay: Updatable and Time-Travel PIR from a Stale Hint",
+   "url": "https://eprint.iacr.org/2026/3717",
+   "source": "IACR ePrint",
+   "date": "2026-12-31T03:30:26+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "Rewind and Replay let a FrodoPIR or SimplePIR client keep one hint while the database changes and read any record at any recent version, revealing neither. A hint describes one database; its entry-level patch from increm",
+   "why": ""
+  },
+  "crypto-2c940d4ebb": {
+   "title": "LanePIR: Keyword PIR at the Cost of One Index PIR Query",
+   "url": "https://eprint.iacr.org/2026/3716",
+   "source": "IACR ePrint",
+   "date": "2026-12-31T03:28:01+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "LanePIR looks up a key with one FrodoPIR or SimplePIR query, on an array measured at about 1.01 cells per key-value pair, with no client map. Keyword private information retrieval (PIR) hides which key a client looks up.",
+   "why": ""
+  },
+  "crypto-59e21d74ea": {
+   "title": "Near-Optimal One-Way Functions, Direct Product Hardness and Hash Functions from iO and NP versus coNP",
+   "url": "https://eprint.iacr.org/2026/3715",
+   "source": "IACR ePrint",
+   "date": "2026-12-31T03:11:10+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "We show that the mild co-nondeterministic hardness assumption $\\mathsf{NP}\\not\\subset \\text{i.o.}\\mathsf{coAM}$ (or $\\mathsf{NP}\\not\\subset \\text{i.o.}\\mathsf{coNP}/\\mathsf{poly}$) suffices to overcome several barriers i",
+   "why": ""
+  },
+  "crypto-f29921ffd7": {
+   "title": "Practical-Memory Algebraic Preimage Analysis of 6- and 7-Round SHA3-384 and 6-Round SHA3-512",
+   "url": "https://eprint.iacr.org/2026/3714",
+   "source": "IACR ePrint",
+   "date": "2026-12-31T02:25:54+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "Existing preimage constructions on round-reduced NIST FIPS 202 SHA3-384 and SHA3-512 either reach at most 4 rounds with modest memory or extend to 6--9 rounds via high-degree polynomial evaluation at the expense of unins",
+   "why": ""
+  },
+  "crypto-43300effa3": {
+   "title": "Improved Conditional Cube Attacks on Ascon AEADs in Nonce-Respecting Settings -- with a Break-Fix Strategy",
+   "url": "https://eprint.iacr.org/2024/743",
+   "source": "IACR ePrint",
+   "date": "2024-05-15T23:14:23+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "The best-known distinguisher on 7-round Ascon-128 and Ascon-128a AEAD uses a 60-dimensional cube where the nonce bits are set to be equal in the third and fourth rows of the Ascon state during initialization (Rohit et al",
+   "why": ""
+  },
+  "crypto-ce0b4597e6": {
+   "title": "An exhaustive census of power functions of low differential uniformity over small finite fields of odd characteristic",
+   "url": "https://eprint.iacr.org/2026/3713",
+   "source": "IACR ePrint",
+   "date": "2026-12-30T23:28:23+00:00",
+   "added": "2026-12-31T11:27:42.180960+00:00",
+   "summary": "We compute the full differential spectrum of every power function $x^d$ over $\\mathbb{F}_{p^n}$, up to the Frobenius equivalence $d\\mapsto pd$, for 35 fields of odd characteristic with orders up to $1\\,953\\,125$ ($822\\,5",
+   "why": ""
   }
  },
  "order": {
@@ -13088,7 +13331,25 @@
    "cyber-1028d179c6",
    "cyber-ab59924124",
    "cyber-fd3a96e691",
-   "cyber-f2898c1b72"
+   "cyber-f2898c1b72",
+   "cyber-e18599940c",
+   "cyber-1ac00fd234",
+   "cyber-b0f0f1532c",
+   "cyber-d5dcffe004",
+   "cyber-f4e48ab6d4",
+   "cyber-928245ecb2",
+   "cyber-419584889c",
+   "cyber-baa8130d8f",
+   "cyber-9328bc3880",
+   "cyber-a0d692c871",
+   "cyber-11bc0e57f9",
+   "cyber-bd3c600038",
+   "cyber-96baec53a3",
+   "cyber-c0c0a380ee",
+   "cyber-ba80044b76",
+   "cyber-a11a4c8de9",
+   "cyber-71d4f39512",
+   "cyber-b6636b67e9"
   ],
   "ai": [
    "ai-1",
@@ -13776,19 +14037,28 @@
    "crypto-0ad45b5ee2",
    "crypto-b0fad3244e",
    "crypto-bcde66fa55",
-   "crypto-ec26507842"
+   "crypto-ec26507842",
+   "crypto-f5a203d002",
+   "crypto-1dc5848c4e",
+   "crypto-6ea00d0eec",
+   "crypto-a2cf5c56ff",
+   "crypto-2c940d4ebb",
+   "crypto-59e21d74ea",
+   "crypto-f29921ffd7",
+   "crypto-43300effa3",
+   "crypto-ce0b4597e6"
   ]
  },
  "top": [
   {
-   "ref": "cyber-88041659ff",
+   "ref": "cyber-e18599940c",
    "topic": "Cybersecurity",
-   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
    "source": "The Hacker News",
-   "date": "2026-12-30T20:48:58+05:30",
+   "date": "2026-12-31T14:21:31+05:30",
    "why": "",
-   "picked": "2026-12-30",
+   "picked": "2026-12-31",
    "id": "top-1"
   },
   {
@@ -13799,18 +14069,18 @@
    "source": "TechCrunch AI",
    "date": "2026-12-30T15:27:00+00:00",
    "why": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-   "picked": "2026-12-30",
+   "picked": "2026-12-31",
    "id": "top-2"
   },
   {
-   "ref": "crypto-5c7db0dfb3",
+   "ref": "crypto-a2cf5c56ff",
    "topic": "Cryptography",
-   "title": "How to Guess in Key-Recovery Attacks",
-   "url": "https://eprint.iacr.org/2026/3633",
+   "title": "Rewind and Replay: Updatable and Time-Travel PIR from a Stale Hint",
+   "url": "https://eprint.iacr.org/2026/3717",
    "source": "IACR ePrint",
-   "date": "2026-12-25T13:17:53+00:00",
+   "date": "2026-12-31T03:30:26+00:00",
    "why": "",
-   "picked": "2026-12-30",
+   "picked": "2026-12-31",
    "id": "top-3"
   }
  ],
@@ -15090,9 +15360,45 @@
    "picked": "2026-12-29",
    "id": "th-2026-12-29-3",
    "rank": 3
+  },
+  {
+   "ref": "cyber-88041659ff",
+   "topic": "Cybersecurity",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "source": "The Hacker News",
+   "date": "2026-12-30T20:48:58+05:30",
+   "why": "",
+   "picked": "2026-12-30",
+   "id": "th-2026-12-30-1",
+   "rank": 1
+  },
+  {
+   "ref": "ai-d415fc49f8",
+   "topic": "AI",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-30T15:27:00+00:00",
+   "why": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "picked": "2026-12-30",
+   "id": "th-2026-12-30-2",
+   "rank": 2
+  },
+  {
+   "ref": "crypto-5c7db0dfb3",
+   "topic": "Cryptography",
+   "title": "How to Guess in Key-Recovery Attacks",
+   "url": "https://eprint.iacr.org/2026/3633",
+   "source": "IACR ePrint",
+   "date": "2026-12-25T13:17:53+00:00",
+   "why": "",
+   "picked": "2026-12-30",
+   "id": "th-2026-12-30-3",
+   "rank": 3
   }
  ],
  "meta": {
-  "updated": "2026-12-30T17:26:45.589298+00:00"
+  "updated": "2026-12-31T11:27:42.180960+00:00"
  }
 }
