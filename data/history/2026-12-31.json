@@ -351,6 +351,214 @@
     "summary": "We compute the full differential spectrum of every power function $x^d$ over $\\mathbb{F}_{p^n}$, up to the Frobenius equivalence $d\\mapsto pd$, for 35 fields of odd characteristic with orders up to $1\\,953\\,125$ ($822\\,5",
     "why": ""
    }
+  },
+  {
+   "id": "cyber-96396d344e",
+   "collection": "cyber",
+   "props": {
+    "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+    "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "source": "The Hacker News",
+    "date": "2026-12-31T20:47:26+05:30",
+    "added": "2026-12-31T17:07:24.766343+00:00",
+    "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions p",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-c925fe82a2",
+   "collection": "cyber",
+   "props": {
+    "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+    "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "source": "The Hacker News",
+    "date": "2026-12-31T17:24:01+05:30",
+    "added": "2026-12-31T17:07:24.766343+00:00",
+    "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential se",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-d5f6fd2bba",
+   "collection": "cyber",
+   "props": {
+    "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+    "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+    "source": "The Record",
+    "date": "2026-12-31T14:37:00+00:00",
+    "added": "2026-12-31T17:07:24.766343+00:00",
+    "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Ita",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-c2f91f5b1a",
+   "collection": "cyber",
+   "props": {
+    "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+    "url": "https://therecord.media/france-cyberattacks-website-offline",
+    "source": "The Record",
+    "date": "2026-12-31T14:15:00+00:00",
+    "added": "2026-12-31T17:07:24.766343+00:00",
+    "summary": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disr",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-d16b2ade6a",
+   "collection": "cyber",
+   "props": {
+    "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+    "url": "https://therecord.media/spain-football-rfef-cyberattack",
+    "source": "The Record",
+    "date": "2026-12-31T13:15:00+00:00",
+    "added": "2026-12-31T17:07:24.766343+00:00",
+    "summary": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-02131063d5",
+   "collection": "cyber",
+   "props": {
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "source": "BleepingComputer",
+    "date": "2026-12-31T11:14:11-05:00",
+    "added": "2026-12-31T17:07:24.766343+00:00",
+    "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-e5e990ce78",
+   "collection": "cyber",
+   "props": {
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "source": "BleepingComputer",
+    "date": "2026-12-31T10:49:47-05:00",
+    "added": "2026-12-31T17:07:24.766343+00:00",
+    "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-399793517e",
+   "collection": "cyber",
+   "props": {
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "source": "BleepingComputer",
+    "date": "2026-12-31T09:45:30-05:00",
+    "added": "2026-12-31T17:07:24.766343+00:00",
+    "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-f5263fca12",
+   "collection": "cyber",
+   "props": {
+    "title": "Dutch Court Bans Meta Smart Glasses",
+    "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
+    "source": "Schneier on Security",
+    "date": "2026-12-31T17:03:09+00:00",
+    "added": "2026-12-31T17:07:24.766343+00:00",
+    "summary": "A Dutch court banned Meta’s smart glasses in Netherlands on privacy grounds.",
+    "why": "A Dutch court banned Meta’s smart glasses in Netherlands on privacy grounds."
+   }
+  },
+  {
+   "id": "ai-c6effd7a31",
+   "collection": "ai",
+   "props": {
+    "title": "2026’s biggest power play",
+    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "source": "The Verge AI",
+    "date": "2026-12-31T07:00:00-05:00",
+    "added": "2026-12-31T17:07:24.766343+00:00",
+    "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three ne",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-f9dbff0603",
+   "collection": "crypto",
+   "props": {
+    "title": "Revisiting AES Key Wrap: Cryptanalysis and Recommendations for NIST SP 800-38F",
+    "url": "https://eprint.iacr.org/2026/2636",
+    "source": "IACR ePrint",
+    "date": "2026-10-25T12:05:31+00:00",
+    "added": "2026-12-31T17:07:24.766343+00:00",
+    "summary": "The AES Key Wrap modes KW and KWP, specified in NIST SP~800\\nobreakdash-38F, RFC~3394, and RFC~5649, are widely deployed, yet they have received little public cryptanalysis. We analyze their wrapping function $W$ and the",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-021f88f96c",
+   "collection": "crypto",
+   "props": {
+    "title": "Hiding the Edges: Homomorphically Encrypted Graph Routing for Private Pathfinding",
+    "url": "https://eprint.iacr.org/2026/3270",
+    "source": "IACR ePrint",
+    "date": "2026-12-09T02:08:05+00:00",
+    "added": "2026-12-31T17:07:24.766343+00:00",
+    "summary": "Data is traditionally encrypted in transit but must be decrypted by outsourced servers to perform computations. This hinders data confidentiality as outsourced servers can store and use this data for various purposes suc",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-a6de7976aa",
+   "collection": "crypto",
+   "props": {
+    "title": "Efficient NTRU+ Implementations on Cortex-M",
+    "url": "https://eprint.iacr.org/2026/2568",
+    "source": "IACR ePrint",
+    "date": "2026-10-20T14:55:38+00:00",
+    "added": "2026-12-31T17:07:24.766343+00:00",
+    "summary": "Post-quantum cryptography on embedded devices requires implementations that perform cryptographic operations efficiently within limited computation and memory. Most lattice-based KEMs use radix-2 NTTs over power-of-two c",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-85c0b8ee8b",
+   "collection": "crypto",
+   "props": {
+    "title": "Waltz: Three-Round Maliciously Secure Two-Party ML-DSA with the Exact FIPS 204 Law",
+    "url": "https://eprint.iacr.org/2026/3576",
+    "source": "IACR ePrint",
+    "date": "2026-12-23T09:26:24+00:00",
+    "added": "2026-12-31T17:07:24.766343+00:00",
+    "summary": "Two-party ML-DSA signing between phone and server must resist a malicious peer without a helper while preserving the exact FIPS 204 law and verifier. Rejection sampling tests thousands of secret coefficients per attempt",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-a55c536730",
+   "collection": "crypto",
+   "props": {
+    "title": "Capacity of Statistically Non-Malleable Threshold Secret Sharing",
+    "url": "https://eprint.iacr.org/2026/3647",
+    "source": "IACR ePrint",
+    "date": "2026-12-26T16:49:37+00:00",
+    "added": "2026-12-31T17:07:24.766343+00:00",
+    "summary": "We determine the capacity of statistically non-malleable threshold secret sharing with perfect privacy and exact reconstruction. Measured against the longest share, the optimal asymptotic rate under individual tampering",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-4002ba0600",
+   "collection": "crypto",
+   "props": {
+    "title": "Incrementally Verifiable Computation in the Random Oracle Model",
+    "url": "https://eprint.iacr.org/2026/3552",
+    "source": "IACR ePrint",
+    "date": "2026-12-22T21:34:19+00:00",
+    "added": "2026-12-31T17:07:24.766343+00:00",
+    "summary": "Incrementally verifiable computation (IVC), introduced by Valiant (2008), allows a verifier to check a long computation without replaying it. At each step, the prover updates a short proof that the current state is reach",
+    "why": ""
+   }
   }
  ]
 }
