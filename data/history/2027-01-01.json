@@ -260,6 +260,19 @@
     "summary": "We introduce Single-Permutation INterleaved (SPIN) codes, a family of binary linear codes that achieve large minimum distance while limiting both local computation and random memory accesses. The encoder makes two linear",
     "why": ""
    }
+  },
+  {
+   "id": "ai-953292800c",
+   "collection": "ai",
+   "props": {
+    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "source": "The Verge AI",
+    "date": "2027-01-01T11:56:47-05:00",
+    "added": "2027-01-01T17:24:25.101835+00:00",
+    "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need a",
+    "why": ""
+   }
   }
  ]
 }
