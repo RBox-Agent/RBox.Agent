@@ -1,0 +1,265 @@
+{
+ "date": "2027-01-01",
+ "added": [
+  {
+   "id": "cyber-7eb745acd8",
+   "collection": "cyber",
+   "props": {
+    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+    "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+    "source": "The Hacker News",
+    "date": "2027-01-01T17:00:00+05:30",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise se",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-90eb99858e",
+   "collection": "cyber",
+   "props": {
+    "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+    "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+    "source": "The Hacker News",
+    "date": "2027-01-01T16:50:28+05:30",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI securit",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-0897eed15c",
+   "collection": "cyber",
+   "props": {
+    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+    "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+    "source": "The Hacker News",
+    "date": "2027-01-01T16:02:44+05:30",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-e11e4fb4ad",
+   "collection": "cyber",
+   "props": {
+    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+    "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+    "source": "The Hacker News",
+    "date": "2027-01-01T12:32:29+05:30",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers e",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-2d88ff376e",
+   "collection": "cyber",
+   "props": {
+    "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+    "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "source": "The Hacker News",
+    "date": "2027-01-01T12:24:38+05:30",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain ac",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-8b38d9f6c3",
+   "collection": "cyber",
+   "props": {
+    "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+    "source": "The Hacker News",
+    "date": "2027-01-01T11:17:13+05:30",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160",
+    "why": "The U.S."
+   }
+  },
+  {
+   "id": "cyber-888326b900",
+   "collection": "cyber",
+   "props": {
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "source": "The Hacker News",
+    "date": "2027-01-01T07:33:26+05:30",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgr",
+    "why": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for."
+   }
+  },
+  {
+   "id": "cyber-ddc0c2c9a1",
+   "collection": "cyber",
+   "props": {
+    "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "source": "BleepingComputer",
+    "date": "2027-01-01T08:31:39-05:00",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-a3b9c2037c",
+   "collection": "cyber",
+   "props": {
+    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "source": "BleepingComputer",
+    "date": "2026-12-31T15:56:54-05:00",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence.",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-c6fd94d540",
+   "collection": "ai",
+   "props": {
+    "title": "Meet the new tech laws of 2027",
+    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "source": "The Verge AI",
+    "date": "2027-01-01T08:00:00-05:00",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic",
+    "why": ""
+   }
+  },
+  {
+   "id": "ai-5085c48145",
+   "collection": "ai",
+   "props": {
+    "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+    "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+    "source": "Ars Technica AI",
+    "date": "2027-01-01T12:00:59+00:00",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+    "why": "Physical AI trends to watch are remaking work, war, and robotics supply chains."
+   }
+  },
+  {
+   "id": "ai-c0d9030908",
+   "collection": "ai",
+   "props": {
+    "title": "AI is coming up with math that even experts find strange",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-31T19:27:58+00:00",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+    "why": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+   }
+  },
+  {
+   "id": "ai-41d836294a",
+   "collection": "ai",
+   "props": {
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "source": "TechCrunch AI",
+    "date": "2026-12-31T18:30:00+00:00",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-44a68a588a",
+   "collection": "crypto",
+   "props": {
+    "title": "DORCIS: Depth Optimized Quantum Implementation of Substitution Boxes",
+    "url": "https://eprint.iacr.org/2023/286",
+    "source": "IACR ePrint",
+    "date": "2023-02-25T22:11:32+00:00",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "In this paper, we present the ``DORCIS'' tool, which finds depth-optimized quantum circuit implementations for arbitrary 3- and 4-bit S-boxes. It follows up from the previous LIGHTER-R tool (which only works for 4-bit S-",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-b0a54d878d",
+   "collection": "crypto",
+   "props": {
+    "title": "Side-Channel Analysis of Exclusive-OR (Featuring CHASKEY)",
+    "url": "https://eprint.iacr.org/2026/3639",
+    "source": "IACR ePrint",
+    "date": "2026-12-25T19:41:35+00:00",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "We study the initial Exclusive-OR of the message with the key as a side-channel target. The standard correlation power analysis recovers each su",
+    "why": "An Add-Rotate-Xor cipher places its only non-linearity in modular addition."
+   }
+  },
+  {
+   "id": "crypto-e92d1080bc",
+   "collection": "crypto",
+   "props": {
+    "title": "Big Brother Is Watching You: A Closer Look At Backdoor Construction",
+    "url": "https://eprint.iacr.org/2022/953",
+    "source": "IACR ePrint",
+    "date": "2022-07-23T20:05:48+00:00",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "With the advent of Malicious (Peyrin and Wang, Crypto'20), the question of a cipher with an intentional weakness which is only known to its designer has gained its momentum. In their work, the authors discuss how an othe",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-0af159f413",
+   "collection": "crypto",
+   "props": {
+    "title": "Anamorphic NIZK: Definition, Construction and More",
+    "url": "https://eprint.iacr.org/2026/2866",
+    "source": "IACR ePrint",
+    "date": "2026-11-11T10:44:17+00:00",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "Persiano, Phan, and Yung (EUROCRYPT 2022) introduce anamorphic encryption, enabling covert communication despite disclosure of ordinary decryption keys. Kutyłowski et al. (CRYPTO 2023) extend this capability to signature",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-bb85ee15d5",
+   "collection": "crypto",
+   "props": {
+    "title": "Gust: Rate-Shifting Polynomial Commitments from General Linear Codes",
+    "url": "https://eprint.iacr.org/2026/3570",
+    "source": "IACR ePrint",
+    "date": "2026-12-23T07:38:10+00:00",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "STIR (CRYPTO 2024) and WHIR (EUROCRYPT 2025) demonstrate that decreasing the code rate during opening can subst",
+    "why": "Hash-based multilinear polynomial commitments provide transparent setup and plausibly post-quantum security."
+   }
+  },
+  {
+   "id": "crypto-3a0e047662",
+   "collection": "crypto",
+   "props": {
+    "title": "Pretzel: Compact Lattice Signatures from Module-LWE and Module-SIS",
+    "url": "https://eprint.iacr.org/2026/2970",
+    "source": "IACR ePrint",
+    "date": "2026-11-21T00:32:21+00:00",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "Across parameter sets targeting NIST security categories 2, 3, and 5, its signatures are 53–61% smaller than ML-DSA's, its public keys are smal",
+    "why": "We present Pretzel, a lattice-based signature scheme in the style of ML-DSA."
+   }
+  },
+  {
+   "id": "crypto-2df4329d3b",
+   "collection": "crypto",
+   "props": {
+    "title": "SPIN: Fast Codes for Correlation Generation and Polynomial Commitments",
+    "url": "https://eprint.iacr.org/2026/2317",
+    "source": "IACR ePrint",
+    "date": "2026-10-02T23:06:44+00:00",
+    "added": "2027-01-01T17:01:44.136858+00:00",
+    "summary": "We introduce Single-Permutation INterleaved (SPIN) codes, a family of binary linear codes that achieve large minimum distance while limiting both local computation and random memory accesses. The encoder makes two linear",
+    "why": ""
+   }
+  }
+ ]
+}
