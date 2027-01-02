@@ -1,0 +1,252 @@
+{
+ "date": "2027-01-02",
+ "added": [
+  {
+   "id": "cyber-37b7c4e7b2",
+   "collection": "cyber",
+   "props": {
+    "title": "Foxit Breach May Have Exposed Identity Provider Credentials for Up to 5,000 Organizations",
+    "url": "https://thehackernews.com/2027/01/foxit-breach-may-have-exposed-identity.html",
+    "source": "The Hacker News",
+    "date": "2027-01-02T21:04:53+05:30",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "Foxit is recommending that users change their Foxit Account password immediately, as an ongoing investigation has identified unauthorized activity involving a number of its products, including Foxit eSign, Foxit Account,",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-13b462a739",
+   "collection": "cyber",
+   "props": {
+    "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+    "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+    "source": "The Hacker News",
+    "date": "2027-01-02T18:00:52+05:30",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-8a7c0776a5",
+   "collection": "cyber",
+   "props": {
+    "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+    "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+    "source": "The Hacker News",
+    "date": "2027-01-02T17:55:16+05:30",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersec",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-aff5ac26ca",
+   "collection": "cyber",
+   "props": {
+    "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+    "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+    "source": "The Hacker News",
+    "date": "2027-01-02T17:30:38+05:30",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-6f107b622a",
+   "collection": "cyber",
+   "props": {
+    "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+    "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "source": "The Hacker News",
+    "date": "2027-01-02T07:22:58+05:30",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "The first known exploit chain targeting iOS 27 has emerged, and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit cod",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-533a41aa62",
+   "collection": "cyber",
+   "props": {
+    "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+    "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+    "source": "BleepingComputer",
+    "date": "2027-01-02T11:04:44-05:00",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and installing malware.",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-034026afaa",
+   "collection": "cyber",
+   "props": {
+    "title": "The biggest cybersecurity and cyberattack stories of 2026",
+    "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+    "source": "BleepingComputer",
+    "date": "2027-01-02T10:11:21-05:00",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulne",
+    "why": ""
+   }
+  },
+  {
+   "id": "cyber-eeada64388",
+   "collection": "cyber",
+   "props": {
+    "title": "I Was on Lex Fridman’s Podcast",
+    "url": "https://www.schneier.com/blog/archives/2027/01/i-was-on-lex-fridmans-podcast.html",
+    "source": "Schneier on Security",
+    "date": "2027-01-02T15:56:14+00:00",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "It’s been published (transcript here ). We talked about cryptography, AI, hacking…many of the topics I have written about over the decades.",
+    "why": "Late last year I sat down with Lex Fridman for a 3+ hour interview."
+   }
+  },
+  {
+   "id": "cyber-5183465130",
+   "collection": "cyber",
+   "props": {
+    "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+    "url": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+    "source": "Schneier on Security",
+    "date": "2027-01-01T22:01:41+00:00",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
+    "why": "Interesting article."
+   }
+  },
+  {
+   "id": "ai-51d23a277c",
+   "collection": "ai",
+   "props": {
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "source": "The Verge AI",
+    "date": "2027-01-01T16:08:31-05:00",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where",
+    "why": "Has someone ever recorded you with a Plaud AI voice recorder?"
+   }
+  },
+  {
+   "id": "ai-ade22c93c6",
+   "collection": "ai",
+   "props": {
+    "title": "How to regain control of your feed if you’re sticking with social media",
+    "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "source": "TechCrunch AI",
+    "date": "2027-01-01T18:00:00+00:00",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+    "why": "Quitting social media is easier said than done."
+   }
+  },
+  {
+   "id": "crypto-4648106e32",
+   "collection": "crypto",
+   "props": {
+    "title": "Plotkin Attacks! On the (Mis)use of Raptor Codes in Asynchronous Verifiable Information Dispersal",
+    "url": "https://eprint.iacr.org/2026/2338",
+    "source": "IACR ePrint",
+    "date": "2026-10-04T22:04:59+00:00",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "We consider asynchronous verifiable information dispersal (AVID) among $n=3f+1$ parties, at most $f$ of them Byzantine. Some protocols certify availability once $2f+1$ parties attest that they hold their assigned encodin",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-d948fde0f0",
+   "collection": "crypto",
+   "props": {
+    "title": "Ariadne: Fuzzy PSI Secure Against Both Parties",
+    "url": "https://eprint.iacr.org/2026/3623",
+    "source": "IACR ePrint",
+    "date": "2026-12-25T06:15:56+00:00",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "Fuzzy private set intersection (fuzzy PSI) lets a receiver learn which of its points lie close to the points of a sender, while the sender learns nothing. The parties that need it, such as banks looking for transfers wit",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-f5cdf6c922",
+   "collection": "crypto",
+   "props": {
+    "title": "Glapoty and gt-Pegasis: Gram Matrix Methods for Constant-Time-Friendly Ideal-to-Isogeny Translation with Short Chains",
+    "url": "https://eprint.iacr.org/2026/3657",
+    "source": "IACR ePrint",
+    "date": "2026-12-27T11:59:31+00:00",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "Many isogeny-based schemes perform computations with ideals in a quaternion algebra and then translate them into isogenies. For an input ideal $I$, recent algorithms such as Qlapoti, Qlapoti+ and Qlapoty seek ideals $I_1",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-e7ba1e483e",
+   "collection": "crypto",
+   "props": {
+    "title": "Trust, but Verify! Proofs of Authorized Data Lineage in Two-layer Exchange-assisted Data Marketplaces",
+    "url": "https://eprint.iacr.org/2026/3667",
+    "source": "IACR ePrint",
+    "date": "2026-12-30T03:44:23+00:00",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "Exchange-assisted data marketplaces play a pivotal role in unleashing the economic value of data through a two-layer trading paradigm: in the primary layer, data brokers purchase raw datasets from multiple sellers under",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-c095de7529",
+   "collection": "crypto",
+   "props": {
+    "title": "One-Bit-per-Gate Distributed Garbling and Constant-Round Malicious MPC",
+    "url": "https://eprint.iacr.org/2026/3052",
+    "source": "IACR ePrint",
+    "date": "2026-11-26T00:13:39+00:00",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "Distributed garbling, introduced by Beaver, Micali, and Rogaway (BMR), lets $N$ mutually distrustful parties jointly run the garbling algorithm. As long as at least one of them is honest, the resulting garbled circuit an",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-b0e6a9b100",
+   "collection": "crypto",
+   "props": {
+    "title": "The Problem of Half Round Key XOR",
+    "url": "https://eprint.iacr.org/2023/730",
+    "source": "IACR ePrint",
+    "date": "2023-05-21T20:22:08+00:00",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "This leads to the undesired consequence that the security against the differential/linear attacks are overestimated. This comes from the observation that; in the usual D",
+    "why": "In the design of GIFT, half round key XOR is used."
+   }
+  },
+  {
+   "id": "crypto-37dc6a7098",
+   "collection": "crypto",
+   "props": {
+    "title": "Lowering Depth for Large Substitution Boxes: Depth-9 Record for AES over {AND, XOR, XNOR}",
+    "url": "https://eprint.iacr.org/2026/3520",
+    "source": "IACR ePrint",
+    "date": "2026-12-21T22:40:55+00:00",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "Substitution boxes (SBoxes) are the non-linear part of many ciphers, and a circuit of low depth for an SBox is desirable for overall faster execution of the cipher. We propose a framework that returns a circuit of AND, X",
+    "why": ""
+   }
+  },
+  {
+   "id": "crypto-7f8a84ddde",
+   "collection": "crypto",
+   "props": {
+    "title": "Eliminating Self-Target Assumptions with Linear Loss: Direct QROM Reductions to MLWE for Lattice Signatures",
+    "url": "https://eprint.iacr.org/2026/3637",
+    "source": "IACR ePrint",
+    "date": "2026-12-25T17:20:27+00:00",
+    "added": "2027-01-02T16:55:01.853512+00:00",
+    "summary": "In the standardization and concrete parameter selection of lattice-based Fiat–Shamir signatures—such as ML-DSA (Dilithium), HAETAE, Gärtner's schemes, and Shuttle—security analyses routinely treat self-target assumptions",
+    "why": ""
+   }
+  }
+ ]
+}
